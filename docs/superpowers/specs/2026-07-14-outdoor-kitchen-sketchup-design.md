@@ -7,6 +7,18 @@
 
 ---
 
+## 0. Revision 2 (2026-07-15)
+
+Layout revised after review against the reference photo:
+- **Orientation corrected** to match the photo exactly: griddle + side burner on the LEFT return leg, oven at the junction, grill + farmhouse sink along the back wall to the RIGHT, island centered in front, fire pit front-left. (A stray X-mirror in the Blender render step had inverted the beauty shot; the spec/plan were already correct.)
+- **Pizza oven moved into the inside corner and rotated 45°**, mouth facing diagonally into the room (`OVEN_ROT = -45°`, pivot at the oven center). Internal oven dimensions unchanged (source of truth). Geometry core now supports per-part Z-rotation (`params.rot_deg`/`pivot`) and a single global X-mirror control, with face generation centralized in `spec/geometry.part_faces`.
+- **Sink is now a true farmhouse sink** — apron panel drops 9" below the counter and protrudes to the counter face (`sink_apron`).
+- Runs shifted to flank the corner oven: back run grill `X60–93`, sink `X112–142` (`BACK_END_X=168`); left leg griddle `Y60–100`, side burner `Y100–113`. Island centered `X72–152 × Y82–112`. All design-rule checks (aisles ≥42", diagonal oven peel zone ≥42", sink/grill landings) pass.
+
+The sections below describe the original design; §0 supersedes layout coordinates and the oven where they differ.
+
+---
+
 ## 1. Goal & Success Criteria
 
 Build a beautifully-designed, true-to-scale 3D SketchUp model of Tom's outdoor kitchen. All dimensions are driven by the real products purchased (plus a found sink/faucet), and the arrangement matches the reference photo (`reference/reference-kitchen.png`) with these explicit modifications:

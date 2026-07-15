@@ -1,65 +1,44 @@
 import os
+import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.patches import Rectangle, Circle
+from matplotlib.patches import Polygon
 from mpl_toolkits.mplot3d.art3d import Poly3DCollection
-from spec.geometry import (
-    MATERIALS, bbox_xy, box_faces, ellipsoid_dome_faces,
-    arch_prism_faces, frustum_faces,
-)
+from scipy.spatial import ConvexHull
+from spec.geometry import MATERIALS, part_faces
 
 def _rgb(name): return tuple(c / 255 for c in MATERIALS[name])
 
 def _all_faces(part):
-    s = part.shape
-    if s == "box":
-        return box_faces(part.origin, part.size)
-    if s == "dome":
-        cx, cy, z0 = part.origin
-        pr = part.params
-        verts, faces = ellipsoid_dome_faces(cx, cy, z0, pr["rx"], pr["ry"],
-                                             pr["height"], pr.get("nlat", 12),
-                                             pr.get("nlong", 24))
-        return [[verts[i] for i in f] for f in faces]
-    if s in ("arch_niche",):
-        x, y0, z0 = part.origin
-        pr = part.params
-        verts, faces = arch_prism_faces(x, y0, z0, pr["w"], pr["depth"],
-                                        pr["rect_h"], pr["arch_h"])
-        return [[verts[i] for i in f] for f in faces]
-    if s == "frustum":
-        cx, cy, z0 = part.origin
-        pr = part.params
-        verts, faces = frustum_faces(cx, cy, z0, pr["w0"], pr["d0"],
-                                     pr["w1"], pr["d1"], pr["height"])
-        return [[verts[i] for i in f] for f in faces]
-    if s == "cylinder":
-        cx, cy, z0 = part.origin
-        w, d, h = part.size
-        return box_faces((cx - w / 2, cy - d / 2, z0), (w, d, h))
-    return []
+    return part_faces(part)
+
+def _plan_hull(part):
+    """Convex-hull outline (XY) of a part's projected vertices, for the plan."""
+    pts = np.array([[v[0], v[1]] for f in part_faces(part) for v in f])
+    if len(pts) < 3:
+        return None
+    try:
+        h = ConvexHull(pts)
+        return pts[h.vertices]
+    except Exception:
+        return None
 
 def _skip_context(part): return part.tag in ("Pergola (context)", "Dining (context)")
 
 def _plan(parts, path):
     fig, ax = plt.subplots(figsize=(11, 9))
-    for p in parts:
-        c = _rgb(p.color)
-        if p.shape == "dome":
-            cx, cy, _ = p.origin
-            ax.add_patch(Circle((cx, cy), p.params["rx"], facecolor=c,
-                                edgecolor="k", lw=0.4, alpha=0.9))
-        else:
-            x0, y0, x1, y1 = bbox_xy(p)
-            ax.add_patch(Rectangle((x0, y0), x1 - x0, y1 - y0, facecolor=c,
-                                   edgecolor="k", lw=0.4, alpha=0.9))
+    for p in sorted(parts, key=lambda q: q.origin[2]):
+        hull = _plan_hull(p)
+        if hull is None:
+            continue
+        ax.add_patch(Polygon(hull, closed=True, facecolor=_rgb(p.color),
+                             edgecolor="k", lw=0.4, alpha=0.85))
         if p.label:
-            cx = (p.origin[0] + p.size[0] / 2)
-            cy = (p.origin[1] + p.size[1] / 2)
+            cx = hull[:, 0].mean(); cy = hull[:, 1].mean()
             ax.text(cx, cy, p.name, fontsize=5, ha="center", va="center")
     ax.set_xlim(-40, 200); ax.set_ylim(190, -15)
-    ax.set_aspect("equal"); ax.set_title("PLAN (top-down)")
+    ax.set_aspect("equal"); ax.set_title("PLAN (top-down — back wall at top, front at bottom)")
     fig.savefig(path, dpi=130, bbox_inches="tight"); plt.close(fig)
 
 def _elevation(parts, path, haxis, title):

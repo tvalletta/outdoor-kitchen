@@ -29,10 +29,9 @@ for o in meshes:
             mins[i] = min(mins[i], w[i]); maxs[i] = max(maxs[i], w[i])
 center = (mins + maxs) / 2
 size = maxs - mins
-
-# glTF import lands mirrored in X vs the source model (verified against the
-# model-viewer preview, which has correct handedness). Mirror back about the
-# center and flip normals so shading stays outward-facing.
+# Empirically the Blender camera view of the glb is mirrored in X vs. the
+# authoritative plan/photo (griddle/oven left, sink right, fire pit front-left).
+# Mirror about center X and flip normals so shading stays outward-facing.
 mirror = (mathutils.Matrix.Translation((center.x, 0, 0)) @
           mathutils.Matrix.Diagonal((-1, 1, 1, 1)) @
           mathutils.Matrix.Translation((-center.x, 0, 0)))

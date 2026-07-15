@@ -53,141 +53,99 @@ layers.add('Dimensions & Labels') unless layers['Dimensions & Labels']
 model.set_attribute('units','length','inches') rescue nil
 begin
   g = ents.add_group
-  g.name = 'north_cab_a_toe'
+  g.name = 'back_cab_toe'
   g.layer = layers['Cabinets']
   ge = g.entities
-  begin; fc = ge.add_face([[25.5000,3.0000,0.0000],[27.0000,3.0000,0.0000],[27.0000,24.0000,0.0000],[25.5000,24.0000,0.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[25.5000,3.0000,4.0000],[27.0000,3.0000,4.0000],[27.0000,24.0000,4.0000],[25.5000,24.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[25.5000,3.0000,0.0000],[27.0000,3.0000,0.0000],[27.0000,3.0000,4.0000],[25.5000,3.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[27.0000,24.0000,0.0000],[25.5000,24.0000,0.0000],[25.5000,24.0000,4.0000],[27.0000,24.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[27.0000,3.0000,0.0000],[27.0000,24.0000,0.0000],[27.0000,24.0000,4.0000],[27.0000,3.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[25.5000,24.0000,0.0000],[25.5000,3.0000,0.0000],[25.5000,3.0000,4.0000],[25.5000,24.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[56.0000,3.0000,0.0000],[168.0000,3.0000,0.0000],[168.0000,24.0000,0.0000],[56.0000,24.0000,0.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[56.0000,3.0000,4.0000],[168.0000,3.0000,4.0000],[168.0000,24.0000,4.0000],[56.0000,24.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[56.0000,3.0000,0.0000],[168.0000,3.0000,0.0000],[168.0000,3.0000,4.0000],[56.0000,3.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[168.0000,24.0000,0.0000],[56.0000,24.0000,0.0000],[56.0000,24.0000,4.0000],[168.0000,24.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[168.0000,3.0000,0.0000],[168.0000,24.0000,0.0000],[168.0000,24.0000,4.0000],[168.0000,3.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[56.0000,24.0000,0.0000],[56.0000,3.0000,0.0000],[56.0000,3.0000,4.0000],[56.0000,24.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
 rescue => e
-  puts 'skip north_cab_a_toe: ' + e.message
+  puts 'skip back_cab_toe: ' + e.message
 end
 begin
   g = ents.add_group
-  g.name = 'north_cab_a_box'
+  g.name = 'back_cab_box'
   g.layer = layers['Cabinets']
   ge = g.entities
-  begin; fc = ge.add_face([[25.5000,0.0000,4.0000],[27.0000,0.0000,4.0000],[27.0000,24.0000,4.0000],[25.5000,24.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[25.5000,0.0000,34.0000],[27.0000,0.0000,34.0000],[27.0000,24.0000,34.0000],[25.5000,24.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[25.5000,0.0000,4.0000],[27.0000,0.0000,4.0000],[27.0000,0.0000,34.0000],[25.5000,0.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[27.0000,24.0000,4.0000],[25.5000,24.0000,4.0000],[25.5000,24.0000,34.0000],[27.0000,24.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[27.0000,0.0000,4.0000],[27.0000,24.0000,4.0000],[27.0000,24.0000,34.0000],[27.0000,0.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[25.5000,24.0000,4.0000],[25.5000,0.0000,4.0000],[25.5000,0.0000,34.0000],[25.5000,24.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[56.0000,0.0000,4.0000],[168.0000,0.0000,4.0000],[168.0000,24.0000,4.0000],[56.0000,24.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[56.0000,0.0000,34.0000],[168.0000,0.0000,34.0000],[168.0000,24.0000,34.0000],[56.0000,24.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[56.0000,0.0000,4.0000],[168.0000,0.0000,4.0000],[168.0000,0.0000,34.0000],[56.0000,0.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[168.0000,24.0000,4.0000],[56.0000,24.0000,4.0000],[56.0000,24.0000,34.0000],[168.0000,24.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[168.0000,0.0000,4.0000],[168.0000,24.0000,4.0000],[168.0000,24.0000,34.0000],[168.0000,0.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[56.0000,24.0000,4.0000],[56.0000,0.0000,4.0000],[56.0000,0.0000,34.0000],[56.0000,24.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
 rescue => e
-  puts 'skip north_cab_a_box: ' + e.message
+  puts 'skip back_cab_box: ' + e.message
 end
 begin
   g = ents.add_group
-  g.name = 'north_cab_b_toe'
-  g.layer = layers['Cabinets']
-  ge = g.entities
-  begin; fc = ge.add_face([[69.0000,3.0000,0.0000],[186.0000,3.0000,0.0000],[186.0000,24.0000,0.0000],[69.0000,24.0000,0.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[69.0000,3.0000,4.0000],[186.0000,3.0000,4.0000],[186.0000,24.0000,4.0000],[69.0000,24.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[69.0000,3.0000,0.0000],[186.0000,3.0000,0.0000],[186.0000,3.0000,4.0000],[69.0000,3.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[186.0000,24.0000,0.0000],[69.0000,24.0000,0.0000],[69.0000,24.0000,4.0000],[186.0000,24.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[186.0000,3.0000,0.0000],[186.0000,24.0000,0.0000],[186.0000,24.0000,4.0000],[186.0000,3.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[69.0000,24.0000,0.0000],[69.0000,3.0000,0.0000],[69.0000,3.0000,4.0000],[69.0000,24.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-rescue => e
-  puts 'skip north_cab_b_toe: ' + e.message
-end
-begin
-  g = ents.add_group
-  g.name = 'north_cab_b_box'
-  g.layer = layers['Cabinets']
-  ge = g.entities
-  begin; fc = ge.add_face([[69.0000,0.0000,4.0000],[186.0000,0.0000,4.0000],[186.0000,24.0000,4.0000],[69.0000,24.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[69.0000,0.0000,34.0000],[186.0000,0.0000,34.0000],[186.0000,24.0000,34.0000],[69.0000,24.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[69.0000,0.0000,4.0000],[186.0000,0.0000,4.0000],[186.0000,0.0000,34.0000],[69.0000,0.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[186.0000,24.0000,4.0000],[69.0000,24.0000,4.0000],[69.0000,24.0000,34.0000],[186.0000,24.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[186.0000,0.0000,4.0000],[186.0000,24.0000,4.0000],[186.0000,24.0000,34.0000],[186.0000,0.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[69.0000,24.0000,4.0000],[69.0000,0.0000,4.0000],[69.0000,0.0000,34.0000],[69.0000,24.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-rescue => e
-  puts 'skip north_cab_b_box: ' + e.message
-end
-begin
-  g = ents.add_group
-  g.name = 'north_counter_top'
+  g.name = 'back_counter_top'
   g.layer = layers['Concrete Counters']
   ge = g.entities
-  begin; fc = ge.add_face([[0.0000,0.0000,34.0000],[27.0000,0.0000,34.0000],[27.0000,25.5000,34.0000],[0.0000,25.5000,34.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[0.0000,0.0000,36.0000],[27.0000,0.0000,36.0000],[27.0000,25.5000,36.0000],[0.0000,25.5000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[0.0000,0.0000,34.0000],[27.0000,0.0000,34.0000],[27.0000,0.0000,36.0000],[0.0000,0.0000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[27.0000,25.5000,34.0000],[0.0000,25.5000,34.0000],[0.0000,25.5000,36.0000],[27.0000,25.5000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[27.0000,0.0000,34.0000],[27.0000,25.5000,34.0000],[27.0000,25.5000,36.0000],[27.0000,0.0000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[0.0000,25.5000,34.0000],[0.0000,0.0000,34.0000],[0.0000,0.0000,36.0000],[0.0000,25.5000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[56.0000,0.0000,34.0000],[168.0000,0.0000,34.0000],[168.0000,25.5000,34.0000],[56.0000,25.5000,34.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[56.0000,0.0000,36.0000],[168.0000,0.0000,36.0000],[168.0000,25.5000,36.0000],[56.0000,25.5000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[56.0000,0.0000,34.0000],[168.0000,0.0000,34.0000],[168.0000,0.0000,36.0000],[56.0000,0.0000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[168.0000,25.5000,34.0000],[56.0000,25.5000,34.0000],[56.0000,25.5000,36.0000],[168.0000,25.5000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[168.0000,0.0000,34.0000],[168.0000,25.5000,34.0000],[168.0000,25.5000,36.0000],[168.0000,0.0000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[56.0000,25.5000,34.0000],[56.0000,0.0000,34.0000],[56.0000,0.0000,36.0000],[56.0000,25.5000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
 rescue => e
-  puts 'skip north_counter_top: ' + e.message
+  puts 'skip back_counter_top: ' + e.message
 end
 begin
   g = ents.add_group
-  g.name = 'north_counter_top_r'
-  g.layer = layers['Concrete Counters']
-  ge = g.entities
-  begin; fc = ge.add_face([[69.0000,0.0000,34.0000],[186.0000,0.0000,34.0000],[186.0000,25.5000,34.0000],[69.0000,25.5000,34.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[69.0000,0.0000,36.0000],[186.0000,0.0000,36.0000],[186.0000,25.5000,36.0000],[69.0000,25.5000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[69.0000,0.0000,34.0000],[186.0000,0.0000,34.0000],[186.0000,0.0000,36.0000],[69.0000,0.0000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[186.0000,25.5000,34.0000],[69.0000,25.5000,34.0000],[69.0000,25.5000,36.0000],[186.0000,25.5000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[186.0000,0.0000,34.0000],[186.0000,25.5000,34.0000],[186.0000,25.5000,36.0000],[186.0000,0.0000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[69.0000,25.5000,34.0000],[69.0000,0.0000,34.0000],[69.0000,0.0000,36.0000],[69.0000,25.5000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-rescue => e
-  puts 'skip north_counter_top_r: ' + e.message
-end
-begin
-  g = ents.add_group
-  g.name = 'west_cab_toe'
+  g.name = 'left_cab_toe'
   g.layer = layers['Cabinets']
   ge = g.entities
-  begin; fc = ge.add_face([[0.0000,28.5000,0.0000],[24.0000,28.5000,0.0000],[24.0000,99.0000,0.0000],[0.0000,99.0000,0.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[0.0000,28.5000,4.0000],[24.0000,28.5000,4.0000],[24.0000,99.0000,4.0000],[0.0000,99.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[0.0000,28.5000,0.0000],[24.0000,28.5000,0.0000],[24.0000,28.5000,4.0000],[0.0000,28.5000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[24.0000,99.0000,0.0000],[0.0000,99.0000,0.0000],[0.0000,99.0000,4.0000],[24.0000,99.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[24.0000,28.5000,0.0000],[24.0000,99.0000,0.0000],[24.0000,99.0000,4.0000],[24.0000,28.5000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[0.0000,99.0000,0.0000],[0.0000,28.5000,0.0000],[0.0000,28.5000,4.0000],[0.0000,99.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[0.0000,59.0000,0.0000],[24.0000,59.0000,0.0000],[24.0000,128.0000,0.0000],[0.0000,128.0000,0.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[0.0000,59.0000,4.0000],[24.0000,59.0000,4.0000],[24.0000,128.0000,4.0000],[0.0000,128.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[0.0000,59.0000,0.0000],[24.0000,59.0000,0.0000],[24.0000,59.0000,4.0000],[0.0000,59.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[24.0000,128.0000,0.0000],[0.0000,128.0000,0.0000],[0.0000,128.0000,4.0000],[24.0000,128.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[24.0000,59.0000,0.0000],[24.0000,128.0000,0.0000],[24.0000,128.0000,4.0000],[24.0000,59.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[0.0000,128.0000,0.0000],[0.0000,59.0000,0.0000],[0.0000,59.0000,4.0000],[0.0000,128.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
 rescue => e
-  puts 'skip west_cab_toe: ' + e.message
+  puts 'skip left_cab_toe: ' + e.message
 end
 begin
   g = ents.add_group
-  g.name = 'west_cab_box'
+  g.name = 'left_cab_box'
   g.layer = layers['Cabinets']
   ge = g.entities
-  begin; fc = ge.add_face([[0.0000,25.5000,4.0000],[24.0000,25.5000,4.0000],[24.0000,99.0000,4.0000],[0.0000,99.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[0.0000,25.5000,34.0000],[24.0000,25.5000,34.0000],[24.0000,99.0000,34.0000],[0.0000,99.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[0.0000,25.5000,4.0000],[24.0000,25.5000,4.0000],[24.0000,25.5000,34.0000],[0.0000,25.5000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[24.0000,99.0000,4.0000],[0.0000,99.0000,4.0000],[0.0000,99.0000,34.0000],[24.0000,99.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[24.0000,25.5000,4.0000],[24.0000,99.0000,4.0000],[24.0000,99.0000,34.0000],[24.0000,25.5000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
-  begin; fc = ge.add_face([[0.0000,99.0000,4.0000],[0.0000,25.5000,4.0000],[0.0000,25.5000,34.0000],[0.0000,99.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[0.0000,56.0000,4.0000],[24.0000,56.0000,4.0000],[24.0000,128.0000,4.0000],[0.0000,128.0000,4.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[0.0000,56.0000,34.0000],[24.0000,56.0000,34.0000],[24.0000,128.0000,34.0000],[0.0000,128.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[0.0000,56.0000,4.0000],[24.0000,56.0000,4.0000],[24.0000,56.0000,34.0000],[0.0000,56.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[24.0000,128.0000,4.0000],[0.0000,128.0000,4.0000],[0.0000,128.0000,34.0000],[24.0000,128.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[24.0000,56.0000,4.0000],[24.0000,128.0000,4.0000],[24.0000,128.0000,34.0000],[24.0000,56.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[0.0000,128.0000,4.0000],[0.0000,56.0000,4.0000],[0.0000,56.0000,34.0000],[0.0000,128.0000,34.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
 rescue => e
-  puts 'skip west_cab_box: ' + e.message
+  puts 'skip left_cab_box: ' + e.message
 end
 begin
   g = ents.add_group
-  g.name = 'west_counter_top'
+  g.name = 'left_counter_top'
   g.layer = layers['Concrete Counters']
   ge = g.entities
-  begin; fc = ge.add_face([[0.0000,0.0000,34.0000],[25.5000,0.0000,34.0000],[25.5000,99.0000,34.0000],[0.0000,99.0000,34.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[0.0000,0.0000,36.0000],[25.5000,0.0000,36.0000],[25.5000,99.0000,36.0000],[0.0000,99.0000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[0.0000,0.0000,34.0000],[25.5000,0.0000,34.0000],[25.5000,0.0000,36.0000],[0.0000,0.0000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[25.5000,99.0000,34.0000],[0.0000,99.0000,34.0000],[0.0000,99.0000,36.0000],[25.5000,99.0000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[25.5000,0.0000,34.0000],[25.5000,99.0000,34.0000],[25.5000,99.0000,36.0000],[25.5000,0.0000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[0.0000,99.0000,34.0000],[0.0000,0.0000,34.0000],[0.0000,0.0000,36.0000],[0.0000,99.0000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[0.0000,56.0000,34.0000],[25.5000,56.0000,34.0000],[25.5000,128.0000,34.0000],[0.0000,128.0000,34.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[0.0000,56.0000,36.0000],[25.5000,56.0000,36.0000],[25.5000,128.0000,36.0000],[0.0000,128.0000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[0.0000,56.0000,34.0000],[25.5000,56.0000,34.0000],[25.5000,56.0000,36.0000],[0.0000,56.0000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[25.5000,128.0000,34.0000],[0.0000,128.0000,34.0000],[0.0000,128.0000,36.0000],[25.5000,128.0000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[25.5000,56.0000,34.0000],[25.5000,128.0000,34.0000],[25.5000,128.0000,36.0000],[25.5000,56.0000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[0.0000,128.0000,34.0000],[0.0000,56.0000,34.0000],[0.0000,56.0000,36.0000],[0.0000,128.0000,36.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
 rescue => e
-  puts 'skip west_counter_top: ' + e.message
+  puts 'skip left_counter_top: ' + e.message
 end
 begin
   g = ents.add_group
   g.name = 'back_wall_north'
   g.layer = layers['Back Walls & Niches']
   ge = g.entities
-  begin; fc = ge.add_face([[0.0000,-6.0000,0.0000],[186.0000,-6.0000,0.0000],[186.0000,0.0000,0.0000],[0.0000,0.0000,0.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[0.0000,-6.0000,46.0000],[186.0000,-6.0000,46.0000],[186.0000,0.0000,46.0000],[0.0000,0.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[0.0000,-6.0000,0.0000],[186.0000,-6.0000,0.0000],[186.0000,-6.0000,46.0000],[0.0000,-6.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[186.0000,0.0000,0.0000],[0.0000,0.0000,0.0000],[0.0000,0.0000,46.0000],[186.0000,0.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[186.0000,-6.0000,0.0000],[186.0000,0.0000,0.0000],[186.0000,0.0000,46.0000],[186.0000,-6.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[0.0000,0.0000,0.0000],[0.0000,-6.0000,0.0000],[0.0000,-6.0000,46.0000],[0.0000,0.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,-6.0000,0.0000],[168.0000,-6.0000,0.0000],[168.0000,0.0000,0.0000],[-6.0000,0.0000,0.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,-6.0000,46.0000],[168.0000,-6.0000,46.0000],[168.0000,0.0000,46.0000],[-6.0000,0.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,-6.0000,0.0000],[168.0000,-6.0000,0.0000],[168.0000,-6.0000,46.0000],[-6.0000,-6.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[168.0000,0.0000,0.0000],[-6.0000,0.0000,0.0000],[-6.0000,0.0000,46.0000],[168.0000,0.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[168.0000,-6.0000,0.0000],[168.0000,0.0000,0.0000],[168.0000,0.0000,46.0000],[168.0000,-6.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,0.0000,0.0000],[-6.0000,-6.0000,0.0000],[-6.0000,-6.0000,46.0000],[-6.0000,0.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
 rescue => e
   puts 'skip back_wall_north: ' + e.message
 end
@@ -196,12 +154,12 @@ begin
   g.name = 'back_wall_west'
   g.layer = layers['Back Walls & Niches']
   ge = g.entities
-  begin; fc = ge.add_face([[-6.0000,0.0000,0.0000],[0.0000,0.0000,0.0000],[0.0000,99.0000,0.0000],[-6.0000,99.0000,0.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[-6.0000,0.0000,46.0000],[0.0000,0.0000,46.0000],[0.0000,99.0000,46.0000],[-6.0000,99.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,0.0000,0.0000],[0.0000,0.0000,0.0000],[0.0000,128.0000,0.0000],[-6.0000,128.0000,0.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,0.0000,46.0000],[0.0000,0.0000,46.0000],[0.0000,128.0000,46.0000],[-6.0000,128.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
   begin; fc = ge.add_face([[-6.0000,0.0000,0.0000],[0.0000,0.0000,0.0000],[0.0000,0.0000,46.0000],[-6.0000,0.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[0.0000,99.0000,0.0000],[-6.0000,99.0000,0.0000],[-6.0000,99.0000,46.0000],[0.0000,99.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[0.0000,0.0000,0.0000],[0.0000,99.0000,0.0000],[0.0000,99.0000,46.0000],[0.0000,0.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[-6.0000,99.0000,0.0000],[-6.0000,0.0000,0.0000],[-6.0000,0.0000,46.0000],[-6.0000,99.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[0.0000,128.0000,0.0000],[-6.0000,128.0000,0.0000],[-6.0000,128.0000,46.0000],[0.0000,128.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[0.0000,0.0000,0.0000],[0.0000,128.0000,0.0000],[0.0000,128.0000,46.0000],[0.0000,0.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,128.0000,0.0000],[-6.0000,0.0000,0.0000],[-6.0000,0.0000,46.0000],[-6.0000,128.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
 rescue => e
   puts 'skip back_wall_west: ' + e.message
 end
@@ -210,12 +168,12 @@ begin
   g.name = 'niche_1'
   g.layer = layers['Back Walls & Niches']
   ge = g.entities
-  begin; fc = ge.add_face([[95.0000,-2.0000,28.0000],[119.0000,-2.0000,28.0000],[119.0000,0.0000,28.0000],[95.0000,0.0000,28.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[95.0000,-2.0000,40.0000],[119.0000,-2.0000,40.0000],[119.0000,0.0000,40.0000],[95.0000,0.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[95.0000,-2.0000,28.0000],[119.0000,-2.0000,28.0000],[119.0000,-2.0000,40.0000],[95.0000,-2.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[119.0000,0.0000,28.0000],[95.0000,0.0000,28.0000],[95.0000,0.0000,40.0000],[119.0000,0.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[119.0000,-2.0000,28.0000],[119.0000,0.0000,28.0000],[119.0000,0.0000,40.0000],[119.0000,-2.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[95.0000,0.0000,28.0000],[95.0000,-2.0000,28.0000],[95.0000,-2.0000,40.0000],[95.0000,0.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[70.0000,-2.0000,28.0000],[92.0000,-2.0000,28.0000],[92.0000,0.0000,28.0000],[70.0000,0.0000,28.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[70.0000,-2.0000,40.0000],[92.0000,-2.0000,40.0000],[92.0000,0.0000,40.0000],[70.0000,0.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[70.0000,-2.0000,28.0000],[92.0000,-2.0000,28.0000],[92.0000,-2.0000,40.0000],[70.0000,-2.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[92.0000,0.0000,28.0000],[70.0000,0.0000,28.0000],[70.0000,0.0000,40.0000],[92.0000,0.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[92.0000,-2.0000,28.0000],[92.0000,0.0000,28.0000],[92.0000,0.0000,40.0000],[92.0000,-2.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[70.0000,0.0000,28.0000],[70.0000,-2.0000,28.0000],[70.0000,-2.0000,40.0000],[70.0000,0.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
 rescue => e
   puts 'skip niche_1: ' + e.message
 end
@@ -224,12 +182,12 @@ begin
   g.name = 'niche_2'
   g.layer = layers['Back Walls & Niches']
   ge = g.entities
-  begin; fc = ge.add_face([[140.0000,-2.0000,28.0000],[164.0000,-2.0000,28.0000],[164.0000,0.0000,28.0000],[140.0000,0.0000,28.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[140.0000,-2.0000,40.0000],[164.0000,-2.0000,40.0000],[164.0000,0.0000,40.0000],[140.0000,0.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[140.0000,-2.0000,28.0000],[164.0000,-2.0000,28.0000],[164.0000,-2.0000,40.0000],[140.0000,-2.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[164.0000,0.0000,28.0000],[140.0000,0.0000,28.0000],[140.0000,0.0000,40.0000],[164.0000,0.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[164.0000,-2.0000,28.0000],[164.0000,0.0000,28.0000],[164.0000,0.0000,40.0000],[164.0000,-2.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[140.0000,0.0000,28.0000],[140.0000,-2.0000,28.0000],[140.0000,-2.0000,40.0000],[140.0000,0.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[112.0000,-2.0000,28.0000],[136.0000,-2.0000,28.0000],[136.0000,0.0000,28.0000],[112.0000,0.0000,28.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[112.0000,-2.0000,40.0000],[136.0000,-2.0000,40.0000],[136.0000,0.0000,40.0000],[112.0000,0.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[112.0000,-2.0000,28.0000],[136.0000,-2.0000,28.0000],[136.0000,-2.0000,40.0000],[112.0000,-2.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[136.0000,0.0000,28.0000],[112.0000,0.0000,28.0000],[112.0000,0.0000,40.0000],[136.0000,0.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[136.0000,-2.0000,28.0000],[136.0000,0.0000,28.0000],[136.0000,0.0000,40.0000],[136.0000,-2.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[112.0000,0.0000,28.0000],[112.0000,-2.0000,28.0000],[112.0000,-2.0000,40.0000],[112.0000,0.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
 rescue => e
   puts 'skip niche_2: ' + e.message
 end
@@ -238,13 +196,13 @@ begin
   g.name = 'grill'
   g.layer = layers['Grill']
   ge = g.entities
-  begin; fc = ge.add_face([[87.2500,0.5000,36.0000],[119.7500,0.5000,36.0000],[119.7500,26.2500,36.0000],[87.2500,26.2500,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[87.2500,0.5000,57.2500],[119.7500,0.5000,57.2500],[119.7500,26.2500,57.2500],[87.2500,26.2500,57.2500]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[87.2500,0.5000,36.0000],[119.7500,0.5000,36.0000],[119.7500,0.5000,57.2500],[87.2500,0.5000,57.2500]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[119.7500,26.2500,36.0000],[87.2500,26.2500,36.0000],[87.2500,26.2500,57.2500],[119.7500,26.2500,57.2500]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[119.7500,0.5000,36.0000],[119.7500,26.2500,36.0000],[119.7500,26.2500,57.2500],[119.7500,0.5000,57.2500]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[87.2500,26.2500,36.0000],[87.2500,0.5000,36.0000],[87.2500,0.5000,57.2500],[87.2500,26.2500,57.2500]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  t = ents.add_text('Blaze LTE+ 32in Grill BLZ-4LTE3 (32.5x25.75x21.25)', [87.25,0.50,36.00]) rescue nil
+  begin; fc = ge.add_face([[60.2500,0.5000,36.0000],[92.7500,0.5000,36.0000],[92.7500,26.2500,36.0000],[60.2500,26.2500,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[60.2500,0.5000,57.2500],[92.7500,0.5000,57.2500],[92.7500,26.2500,57.2500],[60.2500,26.2500,57.2500]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[60.2500,0.5000,36.0000],[92.7500,0.5000,36.0000],[92.7500,0.5000,57.2500],[60.2500,0.5000,57.2500]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[92.7500,26.2500,36.0000],[60.2500,26.2500,36.0000],[60.2500,26.2500,57.2500],[92.7500,26.2500,57.2500]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[92.7500,0.5000,36.0000],[92.7500,26.2500,36.0000],[92.7500,26.2500,57.2500],[92.7500,0.5000,57.2500]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[60.2500,26.2500,36.0000],[60.2500,0.5000,36.0000],[60.2500,0.5000,57.2500],[60.2500,26.2500,57.2500]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  t = ents.add_text('Blaze LTE+ 32in Grill BLZ-4LTE3 (32.5x25.75x21.25)', [60.25,0.50,36.00]) rescue nil
   t.layer = layers['Dimensions & Labels'] if t
 rescue => e
   puts 'skip grill: ' + e.message
@@ -254,13 +212,13 @@ begin
   g.name = 'griddle'
   g.layer = layers['Griddle']
   ge = g.entities
-  begin; fc = ge.add_face([[0.5000,27.0000,36.0000],[29.5000,27.0000,36.0000],[29.5000,67.0000,36.0000],[0.5000,67.0000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[0.5000,27.0000,52.3125],[29.5000,27.0000,52.3125],[29.5000,67.0000,52.3125],[0.5000,67.0000,52.3125]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[0.5000,27.0000,36.0000],[29.5000,27.0000,36.0000],[29.5000,27.0000,52.3125],[0.5000,27.0000,52.3125]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[29.5000,67.0000,36.0000],[0.5000,67.0000,36.0000],[0.5000,67.0000,52.3125],[29.5000,67.0000,52.3125]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[29.5000,27.0000,36.0000],[29.5000,67.0000,36.0000],[29.5000,67.0000,52.3125],[29.5000,27.0000,52.3125]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[0.5000,67.0000,36.0000],[0.5000,27.0000,36.0000],[0.5000,27.0000,52.3125],[0.5000,67.0000,52.3125]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  t = ents.add_text('Blaze LTE PRO 40in Griddle BLZ-GRIDDLE40 (40x29x16.3)', [0.50,27.00,36.00]) rescue nil
+  begin; fc = ge.add_face([[0.5000,60.0000,36.0000],[29.5000,60.0000,36.0000],[29.5000,100.0000,36.0000],[0.5000,100.0000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[0.5000,60.0000,52.3125],[29.5000,60.0000,52.3125],[29.5000,100.0000,52.3125],[0.5000,100.0000,52.3125]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[0.5000,60.0000,36.0000],[29.5000,60.0000,36.0000],[29.5000,60.0000,52.3125],[0.5000,60.0000,52.3125]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[29.5000,100.0000,36.0000],[0.5000,100.0000,36.0000],[0.5000,100.0000,52.3125],[29.5000,100.0000,52.3125]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[29.5000,60.0000,36.0000],[29.5000,100.0000,36.0000],[29.5000,100.0000,52.3125],[29.5000,60.0000,52.3125]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[0.5000,100.0000,36.0000],[0.5000,60.0000,36.0000],[0.5000,60.0000,52.3125],[0.5000,100.0000,52.3125]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  t = ents.add_text('Blaze LTE PRO 40in Griddle BLZ-GRIDDLE40 (40x29x16.3)', [0.50,60.00,36.00]) rescue nil
   t.layer = layers['Dimensions & Labels'] if t
 rescue => e
   puts 'skip griddle: ' + e.message
@@ -270,44 +228,58 @@ begin
   g.name = 'side_burner'
   g.layer = layers['Side Burner']
   ge = g.entities
-  begin; fc = ge.add_face([[0.5000,68.2500,36.0000],[20.0000,68.2500,36.0000],[20.0000,80.7500,36.0000],[0.5000,80.7500,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[0.5000,68.2500,40.5000],[20.0000,68.2500,40.5000],[20.0000,80.7500,40.5000],[0.5000,80.7500,40.5000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[0.5000,68.2500,36.0000],[20.0000,68.2500,36.0000],[20.0000,68.2500,40.5000],[0.5000,68.2500,40.5000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[20.0000,80.7500,36.0000],[0.5000,80.7500,36.0000],[0.5000,80.7500,40.5000],[20.0000,80.7500,40.5000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[20.0000,68.2500,36.0000],[20.0000,80.7500,36.0000],[20.0000,80.7500,40.5000],[20.0000,68.2500,40.5000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[0.5000,80.7500,36.0000],[0.5000,68.2500,36.0000],[0.5000,68.2500,40.5000],[0.5000,80.7500,40.5000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  t = ents.add_text('Blaze LTE+ Side Burner BLZ-SB1 (12.5x19.5x4.5)', [0.50,68.25,36.00]) rescue nil
+  begin; fc = ge.add_face([[0.5000,100.2500,36.0000],[20.0000,100.2500,36.0000],[20.0000,112.7500,36.0000],[0.5000,112.7500,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[0.5000,100.2500,40.5000],[20.0000,100.2500,40.5000],[20.0000,112.7500,40.5000],[0.5000,112.7500,40.5000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[0.5000,100.2500,36.0000],[20.0000,100.2500,36.0000],[20.0000,100.2500,40.5000],[0.5000,100.2500,40.5000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.0000,112.7500,36.0000],[0.5000,112.7500,36.0000],[0.5000,112.7500,40.5000],[20.0000,112.7500,40.5000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.0000,100.2500,36.0000],[20.0000,112.7500,36.0000],[20.0000,112.7500,40.5000],[20.0000,100.2500,40.5000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[0.5000,112.7500,36.0000],[0.5000,100.2500,36.0000],[0.5000,100.2500,40.5000],[0.5000,112.7500,40.5000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  t = ents.add_text('Blaze LTE+ Side Burner BLZ-SB1 (12.5x19.5x4.5)', [0.50,100.25,36.00]) rescue nil
   t.layer = layers['Dimensions & Labels'] if t
 rescue => e
   puts 'skip side_burner: ' + e.message
 end
 begin
   g = ents.add_group
-  g.name = 'sink'
+  g.name = 'sink_apron'
   g.layer = layers['Sink & Faucet']
   ge = g.entities
-  begin; fc = ge.add_face([[138.0000,2.0000,28.7500],[168.0000,2.0000,28.7500],[168.0000,20.0000,28.7500],[138.0000,20.0000,28.7500]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[138.0000,2.0000,38.0000],[168.0000,2.0000,38.0000],[168.0000,20.0000,38.0000],[138.0000,20.0000,38.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[138.0000,2.0000,28.7500],[168.0000,2.0000,28.7500],[168.0000,2.0000,38.0000],[138.0000,2.0000,38.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[168.0000,20.0000,28.7500],[138.0000,20.0000,28.7500],[138.0000,20.0000,38.0000],[168.0000,20.0000,38.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[168.0000,2.0000,28.7500],[168.0000,20.0000,28.7500],[168.0000,20.0000,38.0000],[168.0000,2.0000,38.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[138.0000,20.0000,28.7500],[138.0000,2.0000,28.7500],[138.0000,2.0000,38.0000],[138.0000,20.0000,38.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  t = ents.add_text('Karran FCP30SBWH Farmhouse (30x18x9.25)', [138.00,2.00,28.75]) rescue nil
+  begin; fc = ge.add_face([[113.0000,23.0000,27.0000],[141.0000,23.0000,27.0000],[141.0000,25.5000,27.0000],[113.0000,25.5000,27.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[113.0000,23.0000,36.0000],[141.0000,23.0000,36.0000],[141.0000,25.5000,36.0000],[113.0000,25.5000,36.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[113.0000,23.0000,27.0000],[141.0000,23.0000,27.0000],[141.0000,23.0000,36.0000],[113.0000,23.0000,36.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[141.0000,25.5000,27.0000],[113.0000,25.5000,27.0000],[113.0000,25.5000,36.0000],[141.0000,25.5000,36.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[141.0000,23.0000,27.0000],[141.0000,25.5000,27.0000],[141.0000,25.5000,36.0000],[141.0000,23.0000,36.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[113.0000,25.5000,27.0000],[113.0000,23.0000,27.0000],[113.0000,23.0000,36.0000],[113.0000,25.5000,36.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  t = ents.add_text('Karran FCP30SBWH Farmhouse (30x18x9.25)', [113.00,23.00,27.00]) rescue nil
   t.layer = layers['Dimensions & Labels'] if t
 rescue => e
-  puts 'skip sink: ' + e.message
+  puts 'skip sink_apron: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'sink_deck'
+  g.layer = layers['Sink & Faucet']
+  ge = g.entities
+  begin; fc = ge.add_face([[112.0000,1.0000,36.0000],[142.0000,1.0000,36.0000],[142.0000,19.0000,36.0000],[112.0000,19.0000,36.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[112.0000,1.0000,36.7500],[142.0000,1.0000,36.7500],[142.0000,19.0000,36.7500],[112.0000,19.0000,36.7500]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[112.0000,1.0000,36.0000],[142.0000,1.0000,36.0000],[142.0000,1.0000,36.7500],[112.0000,1.0000,36.7500]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[142.0000,19.0000,36.0000],[112.0000,19.0000,36.0000],[112.0000,19.0000,36.7500],[142.0000,19.0000,36.7500]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[142.0000,1.0000,36.0000],[142.0000,19.0000,36.0000],[142.0000,19.0000,36.7500],[142.0000,1.0000,36.7500]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[112.0000,19.0000,36.0000],[112.0000,1.0000,36.0000],[112.0000,1.0000,36.7500],[112.0000,19.0000,36.7500]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+rescue => e
+  puts 'skip sink_deck: ' + e.message
 end
 begin
   g = ents.add_group
   g.name = 'sink_bowl'
   g.layer = layers['Sink & Faucet']
   ge = g.entities
-  begin; fc = ge.add_face([[139.2500,3.2500,29.0000],[166.7500,3.2500,29.0000],[166.7500,18.7500,29.0000],[139.2500,18.7500,29.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[139.2500,3.2500,36.0000],[166.7500,3.2500,36.0000],[166.7500,18.7500,36.0000],[139.2500,18.7500,36.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[139.2500,3.2500,29.0000],[166.7500,3.2500,29.0000],[166.7500,3.2500,36.0000],[139.2500,3.2500,36.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[166.7500,18.7500,29.0000],[139.2500,18.7500,29.0000],[139.2500,18.7500,36.0000],[166.7500,18.7500,36.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[166.7500,3.2500,29.0000],[166.7500,18.7500,29.0000],[166.7500,18.7500,36.0000],[166.7500,3.2500,36.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[139.2500,18.7500,29.0000],[139.2500,3.2500,29.0000],[139.2500,3.2500,36.0000],[139.2500,18.7500,36.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[113.5000,3.0000,28.0000],[140.5000,3.0000,28.0000],[140.5000,17.5000,28.0000],[113.5000,17.5000,28.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[113.5000,3.0000,36.0000],[140.5000,3.0000,36.0000],[140.5000,17.5000,36.0000],[113.5000,17.5000,36.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[113.5000,3.0000,28.0000],[140.5000,3.0000,28.0000],[140.5000,3.0000,36.0000],[113.5000,3.0000,36.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[140.5000,17.5000,28.0000],[113.5000,17.5000,28.0000],[113.5000,17.5000,36.0000],[140.5000,17.5000,36.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[140.5000,3.0000,28.0000],[140.5000,17.5000,28.0000],[140.5000,17.5000,36.0000],[140.5000,3.0000,36.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[113.5000,17.5000,28.0000],[113.5000,3.0000,28.0000],[113.5000,3.0000,36.0000],[113.5000,17.5000,36.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
 rescue => e
   puts 'skip sink_bowl: ' + e.message
 end
@@ -316,13 +288,13 @@ begin
   g.name = 'faucet'
   g.layer = layers['Sink & Faucet']
   ge = g.entities
-  begin; fc = ge.add_face([[152.0000,2.0000,36.0000],[154.0000,2.0000,36.0000],[154.0000,4.0000,36.0000],[152.0000,4.0000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[152.0000,2.0000,52.6250],[154.0000,2.0000,52.6250],[154.0000,4.0000,52.6250],[152.0000,4.0000,52.6250]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[152.0000,2.0000,36.0000],[154.0000,2.0000,36.0000],[154.0000,2.0000,52.6250],[152.0000,2.0000,52.6250]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[154.0000,4.0000,36.0000],[152.0000,4.0000,36.0000],[152.0000,4.0000,52.6250],[154.0000,4.0000,52.6250]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[154.0000,2.0000,36.0000],[154.0000,4.0000,36.0000],[154.0000,4.0000,52.6250],[154.0000,2.0000,52.6250]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[152.0000,4.0000,36.0000],[152.0000,2.0000,36.0000],[152.0000,2.0000,52.6250],[152.0000,4.0000,52.6250]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  t = ents.add_text('Kohler Simplice K-596-VS (spout 9.6H reach 9)', [153.00,3.00,36.00]) rescue nil
+  begin; fc = ge.add_face([[126.0000,2.5000,36.0000],[128.0000,2.5000,36.0000],[128.0000,4.5000,36.0000],[126.0000,4.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[126.0000,2.5000,52.6250],[128.0000,2.5000,52.6250],[128.0000,4.5000,52.6250],[126.0000,4.5000,52.6250]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[126.0000,2.5000,36.0000],[128.0000,2.5000,36.0000],[128.0000,2.5000,52.6250],[126.0000,2.5000,52.6250]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[128.0000,4.5000,36.0000],[126.0000,4.5000,36.0000],[126.0000,4.5000,52.6250],[128.0000,4.5000,52.6250]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[128.0000,2.5000,36.0000],[128.0000,4.5000,36.0000],[128.0000,4.5000,52.6250],[128.0000,2.5000,52.6250]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[126.0000,4.5000,36.0000],[126.0000,2.5000,36.0000],[126.0000,2.5000,52.6250],[126.0000,4.5000,52.6250]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  t = ents.add_text('Kohler Simplice K-596-VS (spout 9.6H reach 9)', [127.00,3.50,36.00]) rescue nil
   t.layer = layers['Dimensions & Labels'] if t
 rescue => e
   puts 'skip faucet: ' + e.message
@@ -332,13 +304,13 @@ begin
   g.name = 'fire_pit'
   g.layer = layers['Fire Pit']
   ge = g.entities
-  begin; fc = ge.add_face([[-30.0000,150.0000,0.0000],[30.0000,150.0000,0.0000],[30.0000,177.0000,0.0000],[-30.0000,177.0000,0.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[-30.0000,150.0000,17.0000],[30.0000,150.0000,17.0000],[30.0000,177.0000,17.0000],[-30.0000,177.0000,17.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[-30.0000,150.0000,0.0000],[30.0000,150.0000,0.0000],[30.0000,150.0000,17.0000],[-30.0000,150.0000,17.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[30.0000,177.0000,0.0000],[-30.0000,177.0000,0.0000],[-30.0000,177.0000,17.0000],[30.0000,177.0000,17.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[30.0000,150.0000,0.0000],[30.0000,177.0000,0.0000],[30.0000,177.0000,17.0000],[30.0000,150.0000,17.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[-30.0000,177.0000,0.0000],[-30.0000,150.0000,0.0000],[-30.0000,150.0000,17.0000],[-30.0000,177.0000,17.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  t = ents.add_text('Elementi Granville 60 OFG121LG (60x27x17)', [-30.00,150.00,0.00]) rescue nil
+  begin; fc = ge.add_face([[-30.0000,158.0000,0.0000],[30.0000,158.0000,0.0000],[30.0000,185.0000,0.0000],[-30.0000,185.0000,0.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[-30.0000,158.0000,17.0000],[30.0000,158.0000,17.0000],[30.0000,185.0000,17.0000],[-30.0000,185.0000,17.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[-30.0000,158.0000,0.0000],[30.0000,158.0000,0.0000],[30.0000,158.0000,17.0000],[-30.0000,158.0000,17.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[30.0000,185.0000,0.0000],[-30.0000,185.0000,0.0000],[-30.0000,185.0000,17.0000],[30.0000,185.0000,17.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[30.0000,158.0000,0.0000],[30.0000,185.0000,0.0000],[30.0000,185.0000,17.0000],[30.0000,158.0000,17.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[-30.0000,185.0000,0.0000],[-30.0000,158.0000,0.0000],[-30.0000,158.0000,17.0000],[-30.0000,185.0000,17.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  t = ents.add_text('Elementi Granville 60 OFG121LG (60x27x17)', [-30.00,158.00,0.00]) rescue nil
   t.layer = layers['Dimensions & Labels'] if t
 rescue => e
   puts 'skip fire_pit: ' + e.message
@@ -348,12 +320,12 @@ begin
   g.name = 'fire_pit_flame'
   g.layer = layers['Fire Pit']
   ge = g.entities
-  begin; fc = ge.add_face([[-19.3500,157.8500,17.0000],[21.9500,157.8500,17.0000],[21.9500,169.1500,17.0000],[-19.3500,169.1500,17.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
-  begin; fc = ge.add_face([[-19.3500,157.8500,23.0000],[21.9500,157.8500,23.0000],[21.9500,169.1500,23.0000],[-19.3500,169.1500,23.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
-  begin; fc = ge.add_face([[-19.3500,157.8500,17.0000],[21.9500,157.8500,17.0000],[21.9500,157.8500,23.0000],[-19.3500,157.8500,23.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
-  begin; fc = ge.add_face([[21.9500,169.1500,17.0000],[-19.3500,169.1500,17.0000],[-19.3500,169.1500,23.0000],[21.9500,169.1500,23.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
-  begin; fc = ge.add_face([[21.9500,157.8500,17.0000],[21.9500,169.1500,17.0000],[21.9500,169.1500,23.0000],[21.9500,157.8500,23.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
-  begin; fc = ge.add_face([[-19.3500,169.1500,17.0000],[-19.3500,157.8500,17.0000],[-19.3500,157.8500,23.0000],[-19.3500,169.1500,23.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
+  begin; fc = ge.add_face([[-19.3500,165.8500,17.0000],[21.9500,165.8500,17.0000],[21.9500,177.1500,17.0000],[-19.3500,177.1500,17.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
+  begin; fc = ge.add_face([[-19.3500,165.8500,23.0000],[21.9500,165.8500,23.0000],[21.9500,177.1500,23.0000],[-19.3500,177.1500,23.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
+  begin; fc = ge.add_face([[-19.3500,165.8500,17.0000],[21.9500,165.8500,17.0000],[21.9500,165.8500,23.0000],[-19.3500,165.8500,23.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
+  begin; fc = ge.add_face([[21.9500,177.1500,17.0000],[-19.3500,177.1500,17.0000],[-19.3500,177.1500,23.0000],[21.9500,177.1500,23.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
+  begin; fc = ge.add_face([[21.9500,165.8500,17.0000],[21.9500,177.1500,17.0000],[21.9500,177.1500,23.0000],[21.9500,165.8500,23.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
+  begin; fc = ge.add_face([[-19.3500,177.1500,17.0000],[-19.3500,165.8500,17.0000],[-19.3500,165.8500,23.0000],[-19.3500,177.1500,23.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
 rescue => e
   puts 'skip fire_pit_flame: ' + e.message
 end
@@ -362,12 +334,12 @@ begin
   g.name = 'oven_base'
   g.layer = layers['Pizza Oven Enclosure']
   ge = g.entities
-  begin; fc = ge.add_face([[27.0000,0.0000,0.0000],[69.0000,0.0000,0.0000],[69.0000,40.0000,0.0000],[27.0000,40.0000,0.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[27.0000,0.0000,42.0000],[69.0000,0.0000,42.0000],[69.0000,40.0000,42.0000],[27.0000,40.0000,42.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[27.0000,0.0000,0.0000],[69.0000,0.0000,0.0000],[69.0000,0.0000,42.0000],[27.0000,0.0000,42.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[69.0000,40.0000,0.0000],[27.0000,40.0000,0.0000],[27.0000,40.0000,42.0000],[69.0000,40.0000,42.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[69.0000,0.0000,0.0000],[69.0000,40.0000,0.0000],[69.0000,40.0000,42.0000],[69.0000,0.0000,42.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[27.0000,40.0000,0.0000],[27.0000,0.0000,0.0000],[27.0000,0.0000,42.0000],[27.0000,40.0000,42.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[-0.9914,27.7071,0.0000],[28.7071,-1.9914,0.0000],[56.9914,26.2929,0.0000],[27.2929,55.9914,0.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[-0.9914,27.7071,42.0000],[28.7071,-1.9914,42.0000],[56.9914,26.2929,42.0000],[27.2929,55.9914,42.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[-0.9914,27.7071,0.0000],[28.7071,-1.9914,0.0000],[28.7071,-1.9914,42.0000],[-0.9914,27.7071,42.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[56.9914,26.2929,0.0000],[27.2929,55.9914,0.0000],[27.2929,55.9914,42.0000],[56.9914,26.2929,42.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.7071,-1.9914,0.0000],[56.9914,26.2929,0.0000],[56.9914,26.2929,42.0000],[28.7071,-1.9914,42.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.2929,55.9914,0.0000],[-0.9914,27.7071,0.0000],[-0.9914,27.7071,42.0000],[27.2929,55.9914,42.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
 rescue => e
   puts 'skip oven_base: ' + e.message
 end
@@ -376,25 +348,25 @@ begin
   g.name = 'oven_base_niche'
   g.layer = layers['Pizza Oven Enclosure']
   ge = g.entities
-  begin; fc = ge.add_face([[36.0000,38.0000,6.0000],[60.0000,38.0000,6.0000],[60.0000,38.0000,22.0000],[36.0000,38.0000,22.0000],[36.4089,38.0000,23.5529],[37.6077,38.0000,25.0000],[39.5147,38.0000,26.2426],[42.0000,38.0000,27.1962],[44.8942,38.0000,27.7956],[48.0000,38.0000,28.0000],[51.1058,38.0000,27.7956],[54.0000,38.0000,27.1962],[56.4853,38.0000,26.2426],[58.3923,38.0000,25.0000],[59.5911,38.0000,23.5529],[60.0000,38.0000,22.0000],[36.0000,38.0000,22.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[36.0000,40.0000,6.0000],[60.0000,40.0000,6.0000],[60.0000,40.0000,22.0000],[36.0000,40.0000,22.0000],[36.4089,40.0000,23.5529],[37.6077,40.0000,25.0000],[39.5147,40.0000,26.2426],[42.0000,40.0000,27.1962],[44.8942,40.0000,27.7956],[48.0000,40.0000,28.0000],[51.1058,40.0000,27.7956],[54.0000,40.0000,27.1962],[56.4853,40.0000,26.2426],[58.3923,40.0000,25.0000],[59.5911,40.0000,23.5529],[60.0000,40.0000,22.0000],[36.0000,40.0000,22.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[36.0000,38.0000,6.0000],[60.0000,38.0000,6.0000],[60.0000,40.0000,6.0000],[36.0000,40.0000,6.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[60.0000,38.0000,6.0000],[60.0000,38.0000,22.0000],[60.0000,40.0000,22.0000],[60.0000,40.0000,6.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[60.0000,38.0000,22.0000],[36.0000,38.0000,22.0000],[36.0000,40.0000,22.0000],[60.0000,40.0000,22.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[36.0000,38.0000,22.0000],[36.4089,38.0000,23.5529],[36.4089,40.0000,23.5529],[36.0000,40.0000,22.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[36.4089,38.0000,23.5529],[37.6077,38.0000,25.0000],[37.6077,40.0000,25.0000],[36.4089,40.0000,23.5529]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[37.6077,38.0000,25.0000],[39.5147,38.0000,26.2426],[39.5147,40.0000,26.2426],[37.6077,40.0000,25.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[39.5147,38.0000,26.2426],[42.0000,38.0000,27.1962],[42.0000,40.0000,27.1962],[39.5147,40.0000,26.2426]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[42.0000,38.0000,27.1962],[44.8942,38.0000,27.7956],[44.8942,40.0000,27.7956],[42.0000,40.0000,27.1962]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[44.8942,38.0000,27.7956],[48.0000,38.0000,28.0000],[48.0000,40.0000,28.0000],[44.8942,40.0000,27.7956]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[48.0000,38.0000,28.0000],[51.1058,38.0000,27.7956],[51.1058,40.0000,27.7956],[48.0000,40.0000,28.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[51.1058,38.0000,27.7956],[54.0000,38.0000,27.1962],[54.0000,40.0000,27.1962],[51.1058,40.0000,27.7956]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[54.0000,38.0000,27.1962],[56.4853,38.0000,26.2426],[56.4853,40.0000,26.2426],[54.0000,40.0000,27.1962]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[56.4853,38.0000,26.2426],[58.3923,38.0000,25.0000],[58.3923,40.0000,25.0000],[56.4853,40.0000,26.2426]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[58.3923,38.0000,25.0000],[59.5911,38.0000,23.5529],[59.5911,40.0000,23.5529],[58.3923,40.0000,25.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[59.5911,38.0000,23.5529],[60.0000,38.0000,22.0000],[60.0000,40.0000,22.0000],[59.5911,40.0000,23.5529]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[60.0000,38.0000,22.0000],[36.0000,38.0000,22.0000],[36.0000,40.0000,22.0000],[60.0000,40.0000,22.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[36.0000,38.0000,22.0000],[36.0000,38.0000,6.0000],[36.0000,40.0000,6.0000],[36.0000,40.0000,22.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[32.2426,48.2132,6.0000],[49.2132,31.2426,6.0000],[49.2132,31.2426,22.0000],[32.2426,48.2132,22.0000],[32.5318,47.9241,23.5529],[33.3795,47.0764,25.0000],[34.7279,45.7279,26.2426],[36.4853,43.9706,27.1962],[38.5318,41.9241,27.7956],[40.7279,39.7279,28.0000],[42.9241,37.5318,27.7956],[44.9706,35.4853,27.1962],[46.7279,33.7279,26.2426],[48.0764,32.3795,25.0000],[48.9241,31.5318,23.5529],[49.2132,31.2426,22.0000],[32.2426,48.2132,22.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[33.6569,49.6274,6.0000],[50.6274,32.6569,6.0000],[50.6274,32.6569,22.0000],[33.6569,49.6274,22.0000],[33.9460,49.3383,23.5529],[34.7937,48.4906,25.0000],[36.1421,47.1421,26.2426],[37.8995,45.3848,27.1962],[39.9460,43.3383,27.7956],[42.1421,41.1421,28.0000],[44.3383,38.9460,27.7956],[46.3848,36.8995,27.1962],[48.1421,35.1421,26.2426],[49.4906,33.7937,25.0000],[50.3383,32.9460,23.5529],[50.6274,32.6569,22.0000],[33.6569,49.6274,22.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[32.2426,48.2132,6.0000],[49.2132,31.2426,6.0000],[50.6274,32.6569,6.0000],[33.6569,49.6274,6.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[49.2132,31.2426,6.0000],[49.2132,31.2426,22.0000],[50.6274,32.6569,22.0000],[50.6274,32.6569,6.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[49.2132,31.2426,22.0000],[32.2426,48.2132,22.0000],[33.6569,49.6274,22.0000],[50.6274,32.6569,22.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[32.2426,48.2132,22.0000],[32.5318,47.9241,23.5529],[33.9460,49.3383,23.5529],[33.6569,49.6274,22.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[32.5318,47.9241,23.5529],[33.3795,47.0764,25.0000],[34.7937,48.4906,25.0000],[33.9460,49.3383,23.5529]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[33.3795,47.0764,25.0000],[34.7279,45.7279,26.2426],[36.1421,47.1421,26.2426],[34.7937,48.4906,25.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[34.7279,45.7279,26.2426],[36.4853,43.9706,27.1962],[37.8995,45.3848,27.1962],[36.1421,47.1421,26.2426]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[36.4853,43.9706,27.1962],[38.5318,41.9241,27.7956],[39.9460,43.3383,27.7956],[37.8995,45.3848,27.1962]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[38.5318,41.9241,27.7956],[40.7279,39.7279,28.0000],[42.1421,41.1421,28.0000],[39.9460,43.3383,27.7956]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[40.7279,39.7279,28.0000],[42.9241,37.5318,27.7956],[44.3383,38.9460,27.7956],[42.1421,41.1421,28.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[42.9241,37.5318,27.7956],[44.9706,35.4853,27.1962],[46.3848,36.8995,27.1962],[44.3383,38.9460,27.7956]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[44.9706,35.4853,27.1962],[46.7279,33.7279,26.2426],[48.1421,35.1421,26.2426],[46.3848,36.8995,27.1962]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[46.7279,33.7279,26.2426],[48.0764,32.3795,25.0000],[49.4906,33.7937,25.0000],[48.1421,35.1421,26.2426]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[48.0764,32.3795,25.0000],[48.9241,31.5318,23.5529],[50.3383,32.9460,23.5529],[49.4906,33.7937,25.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[48.9241,31.5318,23.5529],[49.2132,31.2426,22.0000],[50.6274,32.6569,22.0000],[50.3383,32.9460,23.5529]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[49.2132,31.2426,22.0000],[32.2426,48.2132,22.0000],[33.6569,49.6274,22.0000],[50.6274,32.6569,22.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[32.2426,48.2132,22.0000],[32.2426,48.2132,6.0000],[33.6569,49.6274,6.0000],[33.6569,49.6274,22.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
 rescue => e
   puts 'skip oven_base_niche: ' + e.message
 end
@@ -403,12 +375,12 @@ begin
   g.name = 'oven_hearth'
   g.layer = layers['Pizza Oven Enclosure']
   ge = g.entities
-  begin; fc = ge.add_face([[27.0000,0.0000,42.0000],[69.0000,0.0000,42.0000],[69.0000,40.0000,42.0000],[27.0000,40.0000,42.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[27.0000,0.0000,45.0000],[69.0000,0.0000,45.0000],[69.0000,40.0000,45.0000],[27.0000,40.0000,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[27.0000,0.0000,42.0000],[69.0000,0.0000,42.0000],[69.0000,0.0000,45.0000],[27.0000,0.0000,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[69.0000,40.0000,42.0000],[27.0000,40.0000,42.0000],[27.0000,40.0000,45.0000],[69.0000,40.0000,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[69.0000,0.0000,42.0000],[69.0000,40.0000,42.0000],[69.0000,40.0000,45.0000],[69.0000,0.0000,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[27.0000,40.0000,42.0000],[27.0000,0.0000,42.0000],[27.0000,0.0000,45.0000],[27.0000,40.0000,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[-0.9914,27.7071,42.0000],[28.7071,-1.9914,42.0000],[56.9914,26.2929,42.0000],[27.2929,55.9914,42.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[-0.9914,27.7071,45.0000],[28.7071,-1.9914,45.0000],[56.9914,26.2929,45.0000],[27.2929,55.9914,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[-0.9914,27.7071,42.0000],[28.7071,-1.9914,42.0000],[28.7071,-1.9914,45.0000],[-0.9914,27.7071,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[56.9914,26.2929,42.0000],[27.2929,55.9914,42.0000],[27.2929,55.9914,45.0000],[56.9914,26.2929,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[28.7071,-1.9914,42.0000],[56.9914,26.2929,42.0000],[56.9914,26.2929,45.0000],[28.7071,-1.9914,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[27.2929,55.9914,42.0000],[-0.9914,27.7071,42.0000],[-0.9914,27.7071,45.0000],[27.2929,55.9914,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
 rescue => e
   puts 'skip oven_hearth: ' + e.message
 end
@@ -417,12 +389,12 @@ begin
   g.name = 'oven_cavity'
   g.layer = layers['Pizza Oven Enclosure']
   ge = g.entities
-  begin; fc = ge.add_face([[33.7500,5.2500,45.0000],[62.2500,5.2500,45.0000],[62.2500,34.7500,45.0000],[33.7500,34.7500,45.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[33.7500,5.2500,59.0000],[62.2500,5.2500,59.0000],[62.2500,34.7500,59.0000],[33.7500,34.7500,59.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[33.7500,5.2500,45.0000],[62.2500,5.2500,45.0000],[62.2500,5.2500,59.0000],[33.7500,5.2500,59.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[62.2500,34.7500,45.0000],[33.7500,34.7500,45.0000],[33.7500,34.7500,59.0000],[62.2500,34.7500,59.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[62.2500,5.2500,45.0000],[62.2500,34.7500,45.0000],[62.2500,34.7500,59.0000],[62.2500,5.2500,59.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[33.7500,34.7500,45.0000],[33.7500,5.2500,45.0000],[33.7500,5.2500,59.0000],[33.7500,34.7500,59.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[7.4939,26.6464,45.0000],[27.6464,6.4939,45.0000],[48.5061,27.3536,45.0000],[28.3536,47.5061,45.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[7.4939,26.6464,59.0000],[27.6464,6.4939,59.0000],[48.5061,27.3536,59.0000],[28.3536,47.5061,59.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[7.4939,26.6464,45.0000],[27.6464,6.4939,45.0000],[27.6464,6.4939,59.0000],[7.4939,26.6464,59.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[48.5061,27.3536,45.0000],[28.3536,47.5061,45.0000],[28.3536,47.5061,59.0000],[48.5061,27.3536,59.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[27.6464,6.4939,45.0000],[48.5061,27.3536,45.0000],[48.5061,27.3536,59.0000],[27.6464,6.4939,59.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[28.3536,47.5061,45.0000],[7.4939,26.6464,45.0000],[7.4939,26.6464,59.0000],[28.3536,47.5061,59.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
 rescue => e
   puts 'skip oven_cavity: ' + e.message
 end
@@ -431,12 +403,12 @@ begin
   g.name = 'oven_glow'
   g.layer = layers['Pizza Oven Enclosure']
   ge = g.entities
-  begin; fc = ge.add_face([[36.0000,10.0000,45.0000],[60.0000,10.0000,45.0000],[60.0000,30.0000,45.0000],[36.0000,30.0000,45.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
-  begin; fc = ge.add_face([[36.0000,10.0000,48.0000],[60.0000,10.0000,48.0000],[60.0000,30.0000,48.0000],[36.0000,30.0000,48.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
-  begin; fc = ge.add_face([[36.0000,10.0000,45.0000],[60.0000,10.0000,45.0000],[60.0000,10.0000,48.0000],[36.0000,10.0000,48.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
-  begin; fc = ge.add_face([[60.0000,30.0000,45.0000],[36.0000,30.0000,45.0000],[36.0000,30.0000,48.0000],[60.0000,30.0000,48.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
-  begin; fc = ge.add_face([[60.0000,10.0000,45.0000],[60.0000,30.0000,45.0000],[60.0000,30.0000,48.0000],[60.0000,10.0000,48.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
-  begin; fc = ge.add_face([[36.0000,30.0000,45.0000],[36.0000,10.0000,45.0000],[36.0000,10.0000,48.0000],[36.0000,30.0000,48.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
+  begin; fc = ge.add_face([[12.4437,28.4142,45.0000],[29.4142,11.4437,45.0000],[43.5563,25.5858,45.0000],[26.5858,42.5563,45.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
+  begin; fc = ge.add_face([[12.4437,28.4142,48.0000],[29.4142,11.4437,48.0000],[43.5563,25.5858,48.0000],[26.5858,42.5563,48.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
+  begin; fc = ge.add_face([[12.4437,28.4142,45.0000],[29.4142,11.4437,45.0000],[29.4142,11.4437,48.0000],[12.4437,28.4142,48.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
+  begin; fc = ge.add_face([[43.5563,25.5858,45.0000],[26.5858,42.5563,45.0000],[26.5858,42.5563,48.0000],[43.5563,25.5858,48.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
+  begin; fc = ge.add_face([[29.4142,11.4437,45.0000],[43.5563,25.5858,45.0000],[43.5563,25.5858,48.0000],[29.4142,11.4437,48.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
+  begin; fc = ge.add_face([[26.5858,42.5563,45.0000],[12.4437,28.4142,45.0000],[12.4437,28.4142,48.0000],[26.5858,42.5563,48.0000]]); fc.material = defs['flame_glow']; fc.back_material = defs['flame_glow']; rescue; end
 rescue => e
   puts 'skip oven_glow: ' + e.message
 end
@@ -445,654 +417,654 @@ begin
   g.name = 'oven_dome'
   g.layer = layers['Pizza Oven Enclosure']
   ge = g.entities
-  begin; fc = ge.add_face([[66.0000,20.0000,45.0000],[65.7265,23.1257,45.0000],[65.6591,23.1138,47.0917],[65.9315,20.0000,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[65.7265,23.1257,45.0000],[64.9145,26.1564,45.0000],[64.8501,26.1329,47.0917],[65.6591,23.1138,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[64.9145,26.1564,45.0000],[63.5885,29.0000,45.0000],[63.5291,28.9658,47.0917],[64.8501,26.1329,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[63.5885,29.0000,45.0000],[61.7888,31.5702,45.0000],[61.7363,31.5261,47.0917],[63.5291,28.9658,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[61.7888,31.5702,45.0000],[59.5702,33.7888,45.0000],[59.5261,33.7363,47.0917],[61.7363,31.5261,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.5702,33.7888,45.0000],[57.0000,35.5885,45.0000],[56.9658,35.5291,47.0917],[59.5261,33.7363,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[57.0000,35.5885,45.0000],[54.1564,36.9145,45.0000],[54.1329,36.8501,47.0917],[56.9658,35.5291,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[54.1564,36.9145,45.0000],[51.1257,37.7265,45.0000],[51.1138,37.6591,47.0917],[54.1329,36.8501,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.1257,37.7265,45.0000],[48.0000,38.0000,45.0000],[48.0000,37.9315,47.0917],[51.1138,37.6591,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,38.0000,45.0000],[44.8743,37.7265,45.0000],[44.8862,37.6591,47.0917],[48.0000,37.9315,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.8743,37.7265,45.0000],[41.8436,36.9145,45.0000],[41.8671,36.8501,47.0917],[44.8862,37.6591,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[41.8436,36.9145,45.0000],[39.0000,35.5885,45.0000],[39.0342,35.5291,47.0917],[41.8671,36.8501,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.0000,35.5885,45.0000],[36.4298,33.7888,45.0000],[36.4739,33.7363,47.0917],[39.0342,35.5291,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.4298,33.7888,45.0000],[34.2112,31.5702,45.0000],[34.2637,31.5261,47.0917],[36.4739,33.7363,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[34.2112,31.5702,45.0000],[32.4115,29.0000,45.0000],[32.4709,28.9658,47.0917],[34.2637,31.5261,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[32.4115,29.0000,45.0000],[31.0855,26.1564,45.0000],[31.1499,26.1329,47.0917],[32.4709,28.9658,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[31.0855,26.1564,45.0000],[30.2735,23.1257,45.0000],[30.3409,23.1138,47.0917],[31.1499,26.1329,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[30.2735,23.1257,45.0000],[30.0000,20.0000,45.0000],[30.0685,20.0000,47.0917],[30.3409,23.1138,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[30.0000,20.0000,45.0000],[30.2735,16.8743,45.0000],[30.3409,16.8862,47.0917],[30.0685,20.0000,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[30.2735,16.8743,45.0000],[31.0855,13.8436,45.0000],[31.1499,13.8671,47.0917],[30.3409,16.8862,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[31.0855,13.8436,45.0000],[32.4115,11.0000,45.0000],[32.4709,11.0342,47.0917],[31.1499,13.8671,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[32.4115,11.0000,45.0000],[34.2112,8.4298,45.0000],[34.2637,8.4739,47.0917],[32.4709,11.0342,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[34.2112,8.4298,45.0000],[36.4298,6.2112,45.0000],[36.4739,6.2637,47.0917],[34.2637,8.4739,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.4298,6.2112,45.0000],[39.0000,4.4115,45.0000],[39.0342,4.4709,47.0917],[36.4739,6.2637,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.0000,4.4115,45.0000],[41.8436,3.0855,45.0000],[41.8671,3.1499,47.0917],[39.0342,4.4709,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[41.8436,3.0855,45.0000],[44.8743,2.2735,45.0000],[44.8862,2.3409,47.0917],[41.8671,3.1499,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.8743,2.2735,45.0000],[48.0000,2.0000,45.0000],[48.0000,2.0685,47.0917],[44.8862,2.3409,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,2.0000,45.0000],[51.1257,2.2735,45.0000],[51.1138,2.3409,47.0917],[48.0000,2.0685,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.1257,2.2735,45.0000],[54.1564,3.0855,45.0000],[54.1329,3.1499,47.0917],[51.1138,2.3409,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[54.1564,3.0855,45.0000],[57.0000,4.4115,45.0000],[56.9658,4.4709,47.0917],[54.1329,3.1499,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[57.0000,4.4115,45.0000],[59.5702,6.2112,45.0000],[59.5261,6.2637,47.0917],[56.9658,4.4709,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.5702,6.2112,45.0000],[61.7888,8.4298,45.0000],[61.7363,8.4739,47.0917],[59.5261,6.2637,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[61.7888,8.4298,45.0000],[63.5885,11.0000,45.0000],[63.5291,11.0342,47.0917],[61.7363,8.4739,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[63.5885,11.0000,45.0000],[64.9145,13.8436,45.0000],[64.8501,13.8671,47.0917],[63.5291,11.0342,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[64.9145,13.8436,45.0000],[65.7265,16.8743,45.0000],[65.6591,16.8862,47.0917],[64.8501,13.8671,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[65.7265,16.8743,45.0000],[66.0000,20.0000,45.0000],[65.9315,20.0000,47.0917],[65.6591,16.8862,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[65.9315,20.0000,47.0917],[65.6591,23.1138,47.0917],[65.4572,23.0782,49.1676],[65.7265,20.0000,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[65.6591,23.1138,47.0917],[64.8501,26.1329,47.0917],[64.6575,26.0628,49.1676],[65.4572,23.0782,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[64.8501,26.1329,47.0917],[63.5291,28.9658,47.0917],[63.3516,28.8633,49.1676],[64.6575,26.0628,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[63.5291,28.9658,47.0917],[61.7363,31.5261,47.0917],[61.5793,31.3944,49.1676],[63.3516,28.8633,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[61.7363,31.5261,47.0917],[59.5261,33.7363,47.0917],[59.3944,33.5793,49.1676],[61.5793,31.3944,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.5261,33.7363,47.0917],[56.9658,35.5291,47.0917],[56.8633,35.3516,49.1676],[59.3944,33.5793,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.9658,35.5291,47.0917],[54.1329,36.8501,47.0917],[54.0628,36.6575,49.1676],[56.8633,35.3516,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[54.1329,36.8501,47.0917],[51.1138,37.6591,47.0917],[51.0782,37.4572,49.1676],[54.0628,36.6575,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.1138,37.6591,47.0917],[48.0000,37.9315,47.0917],[48.0000,37.7265,49.1676],[51.0782,37.4572,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,37.9315,47.0917],[44.8862,37.6591,47.0917],[44.9218,37.4572,49.1676],[48.0000,37.7265,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.8862,37.6591,47.0917],[41.8671,36.8501,47.0917],[41.9372,36.6575,49.1676],[44.9218,37.4572,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[41.8671,36.8501,47.0917],[39.0342,35.5291,47.0917],[39.1367,35.3516,49.1676],[41.9372,36.6575,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.0342,35.5291,47.0917],[36.4739,33.7363,47.0917],[36.6056,33.5793,49.1676],[39.1367,35.3516,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.4739,33.7363,47.0917],[34.2637,31.5261,47.0917],[34.4207,31.3944,49.1676],[36.6056,33.5793,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[34.2637,31.5261,47.0917],[32.4709,28.9658,47.0917],[32.6484,28.8633,49.1676],[34.4207,31.3944,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[32.4709,28.9658,47.0917],[31.1499,26.1329,47.0917],[31.3425,26.0628,49.1676],[32.6484,28.8633,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[31.1499,26.1329,47.0917],[30.3409,23.1138,47.0917],[30.5428,23.0782,49.1676],[31.3425,26.0628,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[30.3409,23.1138,47.0917],[30.0685,20.0000,47.0917],[30.2735,20.0000,49.1676],[30.5428,23.0782,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[30.0685,20.0000,47.0917],[30.3409,16.8862,47.0917],[30.5428,16.9218,49.1676],[30.2735,20.0000,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[30.3409,16.8862,47.0917],[31.1499,13.8671,47.0917],[31.3425,13.9372,49.1676],[30.5428,16.9218,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[31.1499,13.8671,47.0917],[32.4709,11.0342,47.0917],[32.6484,11.1367,49.1676],[31.3425,13.9372,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[32.4709,11.0342,47.0917],[34.2637,8.4739,47.0917],[34.4207,8.6056,49.1676],[32.6484,11.1367,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[34.2637,8.4739,47.0917],[36.4739,6.2637,47.0917],[36.6056,6.4207,49.1676],[34.4207,8.6056,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.4739,6.2637,47.0917],[39.0342,4.4709,47.0917],[39.1367,4.6484,49.1676],[36.6056,6.4207,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.0342,4.4709,47.0917],[41.8671,3.1499,47.0917],[41.9372,3.3425,49.1676],[39.1367,4.6484,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[41.8671,3.1499,47.0917],[44.8862,2.3409,47.0917],[44.9218,2.5428,49.1676],[41.9372,3.3425,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.8862,2.3409,47.0917],[48.0000,2.0685,47.0917],[48.0000,2.2735,49.1676],[44.9218,2.5428,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,2.0685,47.0917],[51.1138,2.3409,47.0917],[51.0782,2.5428,49.1676],[48.0000,2.2735,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.1138,2.3409,47.0917],[54.1329,3.1499,47.0917],[54.0628,3.3425,49.1676],[51.0782,2.5428,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[54.1329,3.1499,47.0917],[56.9658,4.4709,47.0917],[56.8633,4.6484,49.1676],[54.0628,3.3425,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.9658,4.4709,47.0917],[59.5261,6.2637,47.0917],[59.3944,6.4207,49.1676],[56.8633,4.6484,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.5261,6.2637,47.0917],[61.7363,8.4739,47.0917],[61.5793,8.6056,49.1676],[59.3944,6.4207,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[61.7363,8.4739,47.0917],[63.5291,11.0342,47.0917],[63.3516,11.1367,49.1676],[61.5793,8.6056,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[63.5291,11.0342,47.0917],[64.8501,13.8671,47.0917],[64.6575,13.9372,49.1676],[63.3516,11.1367,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[64.8501,13.8671,47.0917],[65.6591,16.8862,47.0917],[65.4572,16.9218,49.1676],[64.6575,13.9372,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[65.6591,16.8862,47.0917],[65.9315,20.0000,47.0917],[65.7265,20.0000,49.1676],[65.4572,16.9218,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[65.7265,20.0000,49.1676],[65.4572,23.0782,49.1676],[65.1225,23.0192,51.2117],[65.3867,20.0000,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[65.4572,23.0782,49.1676],[64.6575,26.0628,49.1676],[64.3381,25.9466,51.2117],[65.1225,23.0192,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[64.6575,26.0628,49.1676],[63.3516,28.8633,49.1676],[63.0573,28.6933,51.2117],[64.3381,25.9466,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[63.3516,28.8633,49.1676],[61.5793,31.3944,49.1676],[61.3190,31.1759,51.2117],[63.0573,28.6933,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[61.5793,31.3944,49.1676],[59.3944,33.5793,49.1676],[59.1759,33.3190,51.2117],[61.3190,31.1759,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.3944,33.5793,49.1676],[56.8633,35.3516,49.1676],[56.6933,35.0573,51.2117],[59.1759,33.3190,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.8633,35.3516,49.1676],[54.0628,36.6575,49.1676],[53.9466,36.3381,51.2117],[56.6933,35.0573,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[54.0628,36.6575,49.1676],[51.0782,37.4572,49.1676],[51.0192,37.1225,51.2117],[53.9466,36.3381,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.0782,37.4572,49.1676],[48.0000,37.7265,49.1676],[48.0000,37.3867,51.2117],[51.0192,37.1225,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,37.7265,49.1676],[44.9218,37.4572,49.1676],[44.9808,37.1225,51.2117],[48.0000,37.3867,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.9218,37.4572,49.1676],[41.9372,36.6575,49.1676],[42.0534,36.3381,51.2117],[44.9808,37.1225,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[41.9372,36.6575,49.1676],[39.1367,35.3516,49.1676],[39.3067,35.0573,51.2117],[42.0534,36.3381,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.1367,35.3516,49.1676],[36.6056,33.5793,49.1676],[36.8241,33.3190,51.2117],[39.3067,35.0573,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.6056,33.5793,49.1676],[34.4207,31.3944,49.1676],[34.6810,31.1759,51.2117],[36.8241,33.3190,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[34.4207,31.3944,49.1676],[32.6484,28.8633,49.1676],[32.9427,28.6933,51.2117],[34.6810,31.1759,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[32.6484,28.8633,49.1676],[31.3425,26.0628,49.1676],[31.6619,25.9466,51.2117],[32.9427,28.6933,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[31.3425,26.0628,49.1676],[30.5428,23.0782,49.1676],[30.8775,23.0192,51.2117],[31.6619,25.9466,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[30.5428,23.0782,49.1676],[30.2735,20.0000,49.1676],[30.6133,20.0000,51.2117],[30.8775,23.0192,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[30.2735,20.0000,49.1676],[30.5428,16.9218,49.1676],[30.8775,16.9808,51.2117],[30.6133,20.0000,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[30.5428,16.9218,49.1676],[31.3425,13.9372,49.1676],[31.6619,14.0534,51.2117],[30.8775,16.9808,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[31.3425,13.9372,49.1676],[32.6484,11.1367,49.1676],[32.9427,11.3067,51.2117],[31.6619,14.0534,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[32.6484,11.1367,49.1676],[34.4207,8.6056,49.1676],[34.6810,8.8241,51.2117],[32.9427,11.3067,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[34.4207,8.6056,49.1676],[36.6056,6.4207,49.1676],[36.8241,6.6810,51.2117],[34.6810,8.8241,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.6056,6.4207,49.1676],[39.1367,4.6484,49.1676],[39.3067,4.9427,51.2117],[36.8241,6.6810,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.1367,4.6484,49.1676],[41.9372,3.3425,49.1676],[42.0534,3.6619,51.2117],[39.3067,4.9427,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[41.9372,3.3425,49.1676],[44.9218,2.5428,49.1676],[44.9808,2.8775,51.2117],[42.0534,3.6619,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.9218,2.5428,49.1676],[48.0000,2.2735,49.1676],[48.0000,2.6133,51.2117],[44.9808,2.8775,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,2.2735,49.1676],[51.0782,2.5428,49.1676],[51.0192,2.8775,51.2117],[48.0000,2.6133,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.0782,2.5428,49.1676],[54.0628,3.3425,49.1676],[53.9466,3.6619,51.2117],[51.0192,2.8775,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[54.0628,3.3425,49.1676],[56.8633,4.6484,49.1676],[56.6933,4.9427,51.2117],[53.9466,3.6619,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.8633,4.6484,49.1676],[59.3944,6.4207,49.1676],[59.1759,6.6810,51.2117],[56.6933,4.9427,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.3944,6.4207,49.1676],[61.5793,8.6056,49.1676],[61.3190,8.8241,51.2117],[59.1759,6.6810,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[61.5793,8.6056,49.1676],[63.3516,11.1367,49.1676],[63.0573,11.3067,51.2117],[61.3190,8.8241,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[63.3516,11.1367,49.1676],[64.6575,13.9372,49.1676],[64.3381,14.0534,51.2117],[63.0573,11.3067,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[64.6575,13.9372,49.1676],[65.4572,16.9218,49.1676],[65.1225,16.9808,51.2117],[64.3381,14.0534,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[65.4572,16.9218,49.1676],[65.7265,20.0000,49.1676],[65.3867,20.0000,51.2117],[65.1225,16.9808,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[65.3867,20.0000,51.2117],[65.1225,23.0192,51.2117],[64.6575,22.9372,53.2085],[64.9145,20.0000,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[65.1225,23.0192,51.2117],[64.3381,25.9466,51.2117],[63.8944,25.7851,53.2085],[64.6575,22.9372,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[64.3381,25.9466,51.2117],[63.0573,28.6933,51.2117],[62.6484,28.4572,53.2085],[63.8944,25.7851,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[63.0573,28.6933,51.2117],[61.3190,31.1759,51.2117],[60.9572,30.8724,53.2085],[62.6484,28.4572,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[61.3190,31.1759,51.2117],[59.1759,33.3190,51.2117],[58.8724,32.9572,53.2085],[60.9572,30.8724,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.1759,33.3190,51.2117],[56.6933,35.0573,51.2117],[56.4572,34.6484,53.2085],[58.8724,32.9572,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.6933,35.0573,51.2117],[53.9466,36.3381,51.2117],[53.7851,35.8944,53.2085],[56.4572,34.6484,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.9466,36.3381,51.2117],[51.0192,37.1225,51.2117],[50.9372,36.6575,53.2085],[53.7851,35.8944,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.0192,37.1225,51.2117],[48.0000,37.3867,51.2117],[48.0000,36.9145,53.2085],[50.9372,36.6575,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,37.3867,51.2117],[44.9808,37.1225,51.2117],[45.0628,36.6575,53.2085],[48.0000,36.9145,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.9808,37.1225,51.2117],[42.0534,36.3381,51.2117],[42.2149,35.8944,53.2085],[45.0628,36.6575,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.0534,36.3381,51.2117],[39.3067,35.0573,51.2117],[39.5428,34.6484,53.2085],[42.2149,35.8944,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.3067,35.0573,51.2117],[36.8241,33.3190,51.2117],[37.1276,32.9572,53.2085],[39.5428,34.6484,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.8241,33.3190,51.2117],[34.6810,31.1759,51.2117],[35.0428,30.8724,53.2085],[37.1276,32.9572,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[34.6810,31.1759,51.2117],[32.9427,28.6933,51.2117],[33.3516,28.4572,53.2085],[35.0428,30.8724,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[32.9427,28.6933,51.2117],[31.6619,25.9466,51.2117],[32.1056,25.7851,53.2085],[33.3516,28.4572,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[31.6619,25.9466,51.2117],[30.8775,23.0192,51.2117],[31.3425,22.9372,53.2085],[32.1056,25.7851,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[30.8775,23.0192,51.2117],[30.6133,20.0000,51.2117],[31.0855,20.0000,53.2085],[31.3425,22.9372,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[30.6133,20.0000,51.2117],[30.8775,16.9808,51.2117],[31.3425,17.0628,53.2085],[31.0855,20.0000,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[30.8775,16.9808,51.2117],[31.6619,14.0534,51.2117],[32.1056,14.2149,53.2085],[31.3425,17.0628,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[31.6619,14.0534,51.2117],[32.9427,11.3067,51.2117],[33.3516,11.5428,53.2085],[32.1056,14.2149,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[32.9427,11.3067,51.2117],[34.6810,8.8241,51.2117],[35.0428,9.1276,53.2085],[33.3516,11.5428,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[34.6810,8.8241,51.2117],[36.8241,6.6810,51.2117],[37.1276,7.0428,53.2085],[35.0428,9.1276,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.8241,6.6810,51.2117],[39.3067,4.9427,51.2117],[39.5428,5.3516,53.2085],[37.1276,7.0428,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.3067,4.9427,51.2117],[42.0534,3.6619,51.2117],[42.2149,4.1056,53.2085],[39.5428,5.3516,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.0534,3.6619,51.2117],[44.9808,2.8775,51.2117],[45.0628,3.3425,53.2085],[42.2149,4.1056,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.9808,2.8775,51.2117],[48.0000,2.6133,51.2117],[48.0000,3.0855,53.2085],[45.0628,3.3425,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,2.6133,51.2117],[51.0192,2.8775,51.2117],[50.9372,3.3425,53.2085],[48.0000,3.0855,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.0192,2.8775,51.2117],[53.9466,3.6619,51.2117],[53.7851,4.1056,53.2085],[50.9372,3.3425,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.9466,3.6619,51.2117],[56.6933,4.9427,51.2117],[56.4572,5.3516,53.2085],[53.7851,4.1056,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.6933,4.9427,51.2117],[59.1759,6.6810,51.2117],[58.8724,7.0428,53.2085],[56.4572,5.3516,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.1759,6.6810,51.2117],[61.3190,8.8241,51.2117],[60.9572,9.1276,53.2085],[58.8724,7.0428,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[61.3190,8.8241,51.2117],[63.0573,11.3067,51.2117],[62.6484,11.5428,53.2085],[60.9572,9.1276,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[63.0573,11.3067,51.2117],[64.3381,14.0534,51.2117],[63.8944,14.2149,53.2085],[62.6484,11.5428,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[64.3381,14.0534,51.2117],[65.1225,16.9808,51.2117],[64.6575,17.0628,53.2085],[63.8944,14.2149,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[65.1225,16.9808,51.2117],[65.3867,20.0000,51.2117],[64.9145,20.0000,53.2085],[64.6575,17.0628,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[64.9145,20.0000,53.2085],[64.6575,22.9372,53.2085],[64.0657,22.8328,55.1428],[64.3135,20.0000,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[64.6575,22.9372,53.2085],[63.8944,25.7851,53.2085],[63.3297,25.5796,55.1428],[64.0657,22.8328,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[63.8944,25.7851,53.2085],[62.6484,28.4572,53.2085],[62.1279,28.1568,55.1428],[63.3297,25.5796,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[62.6484,28.4572,53.2085],[60.9572,30.8724,53.2085],[60.4969,30.4861,55.1428],[62.1279,28.1568,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[60.9572,30.8724,53.2085],[58.8724,32.9572,53.2085],[58.4861,32.4969,55.1428],[60.4969,30.4861,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[58.8724,32.9572,53.2085],[56.4572,34.6484,53.2085],[56.1568,34.1279,55.1428],[58.4861,32.4969,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.4572,34.6484,53.2085],[53.7851,35.8944,53.2085],[53.5796,35.3297,55.1428],[56.1568,34.1279,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.7851,35.8944,53.2085],[50.9372,36.6575,53.2085],[50.8328,36.0657,55.1428],[53.5796,35.3297,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.9372,36.6575,53.2085],[48.0000,36.9145,53.2085],[48.0000,36.3135,55.1428],[50.8328,36.0657,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,36.9145,53.2085],[45.0628,36.6575,53.2085],[45.1672,36.0657,55.1428],[48.0000,36.3135,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.0628,36.6575,53.2085],[42.2149,35.8944,53.2085],[42.4204,35.3297,55.1428],[45.1672,36.0657,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.2149,35.8944,53.2085],[39.5428,34.6484,53.2085],[39.8432,34.1279,55.1428],[42.4204,35.3297,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.5428,34.6484,53.2085],[37.1276,32.9572,53.2085],[37.5139,32.4969,55.1428],[39.8432,34.1279,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[37.1276,32.9572,53.2085],[35.0428,30.8724,53.2085],[35.5031,30.4861,55.1428],[37.5139,32.4969,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[35.0428,30.8724,53.2085],[33.3516,28.4572,53.2085],[33.8721,28.1568,55.1428],[35.5031,30.4861,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[33.3516,28.4572,53.2085],[32.1056,25.7851,53.2085],[32.6703,25.5796,55.1428],[33.8721,28.1568,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[32.1056,25.7851,53.2085],[31.3425,22.9372,53.2085],[31.9343,22.8328,55.1428],[32.6703,25.5796,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[31.3425,22.9372,53.2085],[31.0855,20.0000,53.2085],[31.6865,20.0000,55.1428],[31.9343,22.8328,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[31.0855,20.0000,53.2085],[31.3425,17.0628,53.2085],[31.9343,17.1672,55.1428],[31.6865,20.0000,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[31.3425,17.0628,53.2085],[32.1056,14.2149,53.2085],[32.6703,14.4204,55.1428],[31.9343,17.1672,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[32.1056,14.2149,53.2085],[33.3516,11.5428,53.2085],[33.8721,11.8432,55.1428],[32.6703,14.4204,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[33.3516,11.5428,53.2085],[35.0428,9.1276,53.2085],[35.5031,9.5139,55.1428],[33.8721,11.8432,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[35.0428,9.1276,53.2085],[37.1276,7.0428,53.2085],[37.5139,7.5031,55.1428],[35.5031,9.5139,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[37.1276,7.0428,53.2085],[39.5428,5.3516,53.2085],[39.8432,5.8721,55.1428],[37.5139,7.5031,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.5428,5.3516,53.2085],[42.2149,4.1056,53.2085],[42.4204,4.6703,55.1428],[39.8432,5.8721,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.2149,4.1056,53.2085],[45.0628,3.3425,53.2085],[45.1672,3.9343,55.1428],[42.4204,4.6703,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.0628,3.3425,53.2085],[48.0000,3.0855,53.2085],[48.0000,3.6865,55.1428],[45.1672,3.9343,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,3.0855,53.2085],[50.9372,3.3425,53.2085],[50.8328,3.9343,55.1428],[48.0000,3.6865,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.9372,3.3425,53.2085],[53.7851,4.1056,53.2085],[53.5796,4.6703,55.1428],[50.8328,3.9343,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.7851,4.1056,53.2085],[56.4572,5.3516,53.2085],[56.1568,5.8721,55.1428],[53.5796,4.6703,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.4572,5.3516,53.2085],[58.8724,7.0428,53.2085],[58.4861,7.5031,55.1428],[56.1568,5.8721,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[58.8724,7.0428,53.2085],[60.9572,9.1276,53.2085],[60.4969,9.5139,55.1428],[58.4861,7.5031,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[60.9572,9.1276,53.2085],[62.6484,11.5428,53.2085],[62.1279,11.8432,55.1428],[60.4969,9.5139,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[62.6484,11.5428,53.2085],[63.8944,14.2149,53.2085],[63.3297,14.4204,55.1428],[62.1279,11.8432,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[63.8944,14.2149,53.2085],[64.6575,17.0628,53.2085],[64.0657,17.1672,55.1428],[63.3297,14.4204,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[64.6575,17.0628,53.2085],[64.9145,20.0000,53.2085],[64.3135,20.0000,55.1428],[64.0657,17.1672,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[64.3135,20.0000,55.1428],[64.0657,22.8328,55.1428],[63.3516,22.7069,57.0000],[63.5885,20.0000,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[64.0657,22.8328,55.1428],[63.3297,25.5796,55.1428],[62.6484,25.3316,57.0000],[63.3516,22.7069,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[63.3297,25.5796,55.1428],[62.1279,28.1568,55.1428],[61.5000,27.7942,57.0000],[62.6484,25.3316,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[62.1279,28.1568,55.1428],[60.4969,30.4861,55.1428],[59.9415,30.0201,57.0000],[61.5000,27.7942,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[60.4969,30.4861,55.1428],[58.4861,32.4969,55.1428],[58.0201,31.9415,57.0000],[59.9415,30.0201,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[58.4861,32.4969,55.1428],[56.1568,34.1279,55.1428],[55.7942,33.5000,57.0000],[58.0201,31.9415,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.1568,34.1279,55.1428],[53.5796,35.3297,55.1428],[53.3316,34.6484,57.0000],[55.7942,33.5000,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.5796,35.3297,55.1428],[50.8328,36.0657,55.1428],[50.7069,35.3516,57.0000],[53.3316,34.6484,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.8328,36.0657,55.1428],[48.0000,36.3135,55.1428],[48.0000,35.5885,57.0000],[50.7069,35.3516,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,36.3135,55.1428],[45.1672,36.0657,55.1428],[45.2931,35.3516,57.0000],[48.0000,35.5885,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.1672,36.0657,55.1428],[42.4204,35.3297,55.1428],[42.6684,34.6484,57.0000],[45.2931,35.3516,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.4204,35.3297,55.1428],[39.8432,34.1279,55.1428],[40.2058,33.5000,57.0000],[42.6684,34.6484,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.8432,34.1279,55.1428],[37.5139,32.4969,55.1428],[37.9799,31.9415,57.0000],[40.2058,33.5000,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[37.5139,32.4969,55.1428],[35.5031,30.4861,55.1428],[36.0585,30.0201,57.0000],[37.9799,31.9415,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[35.5031,30.4861,55.1428],[33.8721,28.1568,55.1428],[34.5000,27.7942,57.0000],[36.0585,30.0201,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[33.8721,28.1568,55.1428],[32.6703,25.5796,55.1428],[33.3516,25.3316,57.0000],[34.5000,27.7942,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[32.6703,25.5796,55.1428],[31.9343,22.8328,55.1428],[32.6484,22.7069,57.0000],[33.3516,25.3316,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[31.9343,22.8328,55.1428],[31.6865,20.0000,55.1428],[32.4115,20.0000,57.0000],[32.6484,22.7069,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[31.6865,20.0000,55.1428],[31.9343,17.1672,55.1428],[32.6484,17.2931,57.0000],[32.4115,20.0000,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[31.9343,17.1672,55.1428],[32.6703,14.4204,55.1428],[33.3516,14.6684,57.0000],[32.6484,17.2931,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[32.6703,14.4204,55.1428],[33.8721,11.8432,55.1428],[34.5000,12.2058,57.0000],[33.3516,14.6684,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[33.8721,11.8432,55.1428],[35.5031,9.5139,55.1428],[36.0585,9.9799,57.0000],[34.5000,12.2058,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[35.5031,9.5139,55.1428],[37.5139,7.5031,55.1428],[37.9799,8.0585,57.0000],[36.0585,9.9799,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[37.5139,7.5031,55.1428],[39.8432,5.8721,55.1428],[40.2058,6.5000,57.0000],[37.9799,8.0585,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.8432,5.8721,55.1428],[42.4204,4.6703,55.1428],[42.6684,5.3516,57.0000],[40.2058,6.5000,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.4204,4.6703,55.1428],[45.1672,3.9343,55.1428],[45.2931,4.6484,57.0000],[42.6684,5.3516,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.1672,3.9343,55.1428],[48.0000,3.6865,55.1428],[48.0000,4.4115,57.0000],[45.2931,4.6484,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,3.6865,55.1428],[50.8328,3.9343,55.1428],[50.7069,4.6484,57.0000],[48.0000,4.4115,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.8328,3.9343,55.1428],[53.5796,4.6703,55.1428],[53.3316,5.3516,57.0000],[50.7069,4.6484,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.5796,4.6703,55.1428],[56.1568,5.8721,55.1428],[55.7942,6.5000,57.0000],[53.3316,5.3516,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.1568,5.8721,55.1428],[58.4861,7.5031,55.1428],[58.0201,8.0585,57.0000],[55.7942,6.5000,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[58.4861,7.5031,55.1428],[60.4969,9.5139,55.1428],[59.9415,9.9799,57.0000],[58.0201,8.0585,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[60.4969,9.5139,55.1428],[62.1279,11.8432,55.1428],[61.5000,12.2058,57.0000],[59.9415,9.9799,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[62.1279,11.8432,55.1428],[63.3297,14.4204,55.1428],[62.6484,14.6684,57.0000],[61.5000,12.2058,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[63.3297,14.4204,55.1428],[64.0657,17.1672,55.1428],[63.3516,17.2931,57.0000],[62.6484,14.6684,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[64.0657,17.1672,55.1428],[64.3135,20.0000,55.1428],[63.5885,20.0000,57.0000],[63.3516,17.2931,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[63.5885,20.0000,57.0000],[63.3516,22.7069,57.0000],[62.5207,22.5604,58.7658],[62.7447,20.0000,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[63.3516,22.7069,57.0000],[62.6484,25.3316,57.0000],[61.8555,25.0430,58.7658],[62.5207,22.5604,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[62.6484,25.3316,57.0000],[61.5000,27.7942,57.0000],[60.7693,27.3724,58.7658],[61.8555,25.0430,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[61.5000,27.7942,57.0000],[59.9415,30.0201,57.0000],[59.2951,29.4777,58.7658],[60.7693,27.3724,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.9415,30.0201,57.0000],[58.0201,31.9415,57.0000],[57.4777,31.2951,58.7658],[59.2951,29.4777,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[58.0201,31.9415,57.0000],[55.7942,33.5000,57.0000],[55.3724,32.7693,58.7658],[57.4777,31.2951,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[55.7942,33.5000,57.0000],[53.3316,34.6484,57.0000],[53.0430,33.8555,58.7658],[55.3724,32.7693,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.3316,34.6484,57.0000],[50.7069,35.3516,57.0000],[50.5604,34.5207,58.7658],[53.0430,33.8555,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.7069,35.3516,57.0000],[48.0000,35.5885,57.0000],[48.0000,34.7447,58.7658],[50.5604,34.5207,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,35.5885,57.0000],[45.2931,35.3516,57.0000],[45.4396,34.5207,58.7658],[48.0000,34.7447,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.2931,35.3516,57.0000],[42.6684,34.6484,57.0000],[42.9570,33.8555,58.7658],[45.4396,34.5207,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.6684,34.6484,57.0000],[40.2058,33.5000,57.0000],[40.6276,32.7693,58.7658],[42.9570,33.8555,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[40.2058,33.5000,57.0000],[37.9799,31.9415,57.0000],[38.5223,31.2951,58.7658],[40.6276,32.7693,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[37.9799,31.9415,57.0000],[36.0585,30.0201,57.0000],[36.7049,29.4777,58.7658],[38.5223,31.2951,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.0585,30.0201,57.0000],[34.5000,27.7942,57.0000],[35.2307,27.3724,58.7658],[36.7049,29.4777,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[34.5000,27.7942,57.0000],[33.3516,25.3316,57.0000],[34.1445,25.0430,58.7658],[35.2307,27.3724,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[33.3516,25.3316,57.0000],[32.6484,22.7069,57.0000],[33.4793,22.5604,58.7658],[34.1445,25.0430,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[32.6484,22.7069,57.0000],[32.4115,20.0000,57.0000],[33.2553,20.0000,58.7658],[33.4793,22.5604,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[32.4115,20.0000,57.0000],[32.6484,17.2931,57.0000],[33.4793,17.4396,58.7658],[33.2553,20.0000,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[32.6484,17.2931,57.0000],[33.3516,14.6684,57.0000],[34.1445,14.9570,58.7658],[33.4793,17.4396,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[33.3516,14.6684,57.0000],[34.5000,12.2058,57.0000],[35.2307,12.6276,58.7658],[34.1445,14.9570,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[34.5000,12.2058,57.0000],[36.0585,9.9799,57.0000],[36.7049,10.5223,58.7658],[35.2307,12.6276,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.0585,9.9799,57.0000],[37.9799,8.0585,57.0000],[38.5223,8.7049,58.7658],[36.7049,10.5223,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[37.9799,8.0585,57.0000],[40.2058,6.5000,57.0000],[40.6276,7.2307,58.7658],[38.5223,8.7049,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[40.2058,6.5000,57.0000],[42.6684,5.3516,57.0000],[42.9570,6.1445,58.7658],[40.6276,7.2307,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.6684,5.3516,57.0000],[45.2931,4.6484,57.0000],[45.4396,5.4793,58.7658],[42.9570,6.1445,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.2931,4.6484,57.0000],[48.0000,4.4115,57.0000],[48.0000,5.2553,58.7658],[45.4396,5.4793,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,4.4115,57.0000],[50.7069,4.6484,57.0000],[50.5604,5.4793,58.7658],[48.0000,5.2553,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.7069,4.6484,57.0000],[53.3316,5.3516,57.0000],[53.0430,6.1445,58.7658],[50.5604,5.4793,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.3316,5.3516,57.0000],[55.7942,6.5000,57.0000],[55.3724,7.2307,58.7658],[53.0430,6.1445,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[55.7942,6.5000,57.0000],[58.0201,8.0585,57.0000],[57.4777,8.7049,58.7658],[55.3724,7.2307,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[58.0201,8.0585,57.0000],[59.9415,9.9799,57.0000],[59.2951,10.5223,58.7658],[57.4777,8.7049,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.9415,9.9799,57.0000],[61.5000,12.2058,57.0000],[60.7693,12.6276,58.7658],[59.2951,10.5223,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[61.5000,12.2058,57.0000],[62.6484,14.6684,57.0000],[61.8555,14.9570,58.7658],[60.7693,12.6276,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[62.6484,14.6684,57.0000],[63.3516,17.2931,57.0000],[62.5207,17.4396,58.7658],[61.8555,14.9570,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[63.3516,17.2931,57.0000],[63.5885,20.0000,57.0000],[62.7447,20.0000,58.7658],[62.5207,17.4396,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[62.7447,20.0000,58.7658],[62.5207,22.5604,58.7658],[61.5793,22.3944,60.4269],[61.7888,20.0000,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[62.5207,22.5604,58.7658],[61.8555,25.0430,58.7658],[60.9572,24.7160,60.4269],[61.5793,22.3944,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[61.8555,25.0430,58.7658],[60.7693,27.3724,58.7658],[59.9415,26.8944,60.4269],[60.9572,24.7160,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[60.7693,27.3724,58.7658],[59.2951,29.4777,58.7658],[58.5628,28.8633,60.4269],[59.9415,26.8944,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.2951,29.4777,58.7658],[57.4777,31.2951,58.7658],[56.8633,30.5628,60.4269],[58.5628,28.8633,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[57.4777,31.2951,58.7658],[55.3724,32.7693,58.7658],[54.8944,31.9415,60.4269],[56.8633,30.5628,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[55.3724,32.7693,58.7658],[53.0430,33.8555,58.7658],[52.7160,32.9572,60.4269],[54.8944,31.9415,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.0430,33.8555,58.7658],[50.5604,34.5207,58.7658],[50.3944,33.5793,60.4269],[52.7160,32.9572,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.5604,34.5207,58.7658],[48.0000,34.7447,58.7658],[48.0000,33.7888,60.4269],[50.3944,33.5793,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,34.7447,58.7658],[45.4396,34.5207,58.7658],[45.6056,33.5793,60.4269],[48.0000,33.7888,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.4396,34.5207,58.7658],[42.9570,33.8555,58.7658],[43.2840,32.9572,60.4269],[45.6056,33.5793,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.9570,33.8555,58.7658],[40.6276,32.7693,58.7658],[41.1056,31.9415,60.4269],[43.2840,32.9572,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[40.6276,32.7693,58.7658],[38.5223,31.2951,58.7658],[39.1367,30.5628,60.4269],[41.1056,31.9415,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[38.5223,31.2951,58.7658],[36.7049,29.4777,58.7658],[37.4372,28.8633,60.4269],[39.1367,30.5628,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.7049,29.4777,58.7658],[35.2307,27.3724,58.7658],[36.0585,26.8944,60.4269],[37.4372,28.8633,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[35.2307,27.3724,58.7658],[34.1445,25.0430,58.7658],[35.0428,24.7160,60.4269],[36.0585,26.8944,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[34.1445,25.0430,58.7658],[33.4793,22.5604,58.7658],[34.4207,22.3944,60.4269],[35.0428,24.7160,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[33.4793,22.5604,58.7658],[33.2553,20.0000,58.7658],[34.2112,20.0000,60.4269],[34.4207,22.3944,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[33.2553,20.0000,58.7658],[33.4793,17.4396,58.7658],[34.4207,17.6056,60.4269],[34.2112,20.0000,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[33.4793,17.4396,58.7658],[34.1445,14.9570,58.7658],[35.0428,15.2840,60.4269],[34.4207,17.6056,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[34.1445,14.9570,58.7658],[35.2307,12.6276,58.7658],[36.0585,13.1056,60.4269],[35.0428,15.2840,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[35.2307,12.6276,58.7658],[36.7049,10.5223,58.7658],[37.4372,11.1367,60.4269],[36.0585,13.1056,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.7049,10.5223,58.7658],[38.5223,8.7049,58.7658],[39.1367,9.4372,60.4269],[37.4372,11.1367,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[38.5223,8.7049,58.7658],[40.6276,7.2307,58.7658],[41.1056,8.0585,60.4269],[39.1367,9.4372,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[40.6276,7.2307,58.7658],[42.9570,6.1445,58.7658],[43.2840,7.0428,60.4269],[41.1056,8.0585,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.9570,6.1445,58.7658],[45.4396,5.4793,58.7658],[45.6056,6.4207,60.4269],[43.2840,7.0428,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.4396,5.4793,58.7658],[48.0000,5.2553,58.7658],[48.0000,6.2112,60.4269],[45.6056,6.4207,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,5.2553,58.7658],[50.5604,5.4793,58.7658],[50.3944,6.4207,60.4269],[48.0000,6.2112,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.5604,5.4793,58.7658],[53.0430,6.1445,58.7658],[52.7160,7.0428,60.4269],[50.3944,6.4207,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.0430,6.1445,58.7658],[55.3724,7.2307,58.7658],[54.8944,8.0585,60.4269],[52.7160,7.0428,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[55.3724,7.2307,58.7658],[57.4777,8.7049,58.7658],[56.8633,9.4372,60.4269],[54.8944,8.0585,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[57.4777,8.7049,58.7658],[59.2951,10.5223,58.7658],[58.5628,11.1367,60.4269],[56.8633,9.4372,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.2951,10.5223,58.7658],[60.7693,12.6276,58.7658],[59.9415,13.1056,60.4269],[58.5628,11.1367,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[60.7693,12.6276,58.7658],[61.8555,14.9570,58.7658],[60.9572,15.2840,60.4269],[59.9415,13.1056,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[61.8555,14.9570,58.7658],[62.5207,17.4396,58.7658],[61.5793,17.6056,60.4269],[60.9572,15.2840,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[62.5207,17.4396,58.7658],[62.7447,20.0000,58.7658],[61.7888,20.0000,60.4269],[61.5793,17.6056,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[61.7888,20.0000,60.4269],[61.5793,22.3944,60.4269],[60.5346,22.2102,61.9706],[60.7279,20.0000,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[61.5793,22.3944,60.4269],[60.9572,24.7160,60.4269],[59.9603,24.3532,61.9706],[60.5346,22.2102,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[60.9572,24.7160,60.4269],[59.9415,26.8944,60.4269],[59.0227,26.3640,61.9706],[59.9603,24.3532,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.9415,26.8944,60.4269],[58.5628,28.8633,60.4269],[57.7502,28.1814,61.9706],[59.0227,26.3640,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[58.5628,28.8633,60.4269],[56.8633,30.5628,60.4269],[56.1814,29.7502,61.9706],[57.7502,28.1814,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.8633,30.5628,60.4269],[54.8944,31.9415,60.4269],[54.3640,31.0227,61.9706],[56.1814,29.7502,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[54.8944,31.9415,60.4269],[52.7160,32.9572,60.4269],[52.3532,31.9603,61.9706],[54.3640,31.0227,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[52.7160,32.9572,60.4269],[50.3944,33.5793,60.4269],[50.2102,32.5346,61.9706],[52.3532,31.9603,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.3944,33.5793,60.4269],[48.0000,33.7888,60.4269],[48.0000,32.7279,61.9706],[50.2102,32.5346,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,33.7888,60.4269],[45.6056,33.5793,60.4269],[45.7898,32.5346,61.9706],[48.0000,32.7279,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.6056,33.5793,60.4269],[43.2840,32.9572,60.4269],[43.6468,31.9603,61.9706],[45.7898,32.5346,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[43.2840,32.9572,60.4269],[41.1056,31.9415,60.4269],[41.6360,31.0227,61.9706],[43.6468,31.9603,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[41.1056,31.9415,60.4269],[39.1367,30.5628,60.4269],[39.8186,29.7502,61.9706],[41.6360,31.0227,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.1367,30.5628,60.4269],[37.4372,28.8633,60.4269],[38.2498,28.1814,61.9706],[39.8186,29.7502,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[37.4372,28.8633,60.4269],[36.0585,26.8944,60.4269],[36.9773,26.3640,61.9706],[38.2498,28.1814,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.0585,26.8944,60.4269],[35.0428,24.7160,60.4269],[36.0397,24.3532,61.9706],[36.9773,26.3640,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[35.0428,24.7160,60.4269],[34.4207,22.3944,60.4269],[35.4654,22.2102,61.9706],[36.0397,24.3532,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[34.4207,22.3944,60.4269],[34.2112,20.0000,60.4269],[35.2721,20.0000,61.9706],[35.4654,22.2102,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[34.2112,20.0000,60.4269],[34.4207,17.6056,60.4269],[35.4654,17.7898,61.9706],[35.2721,20.0000,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[34.4207,17.6056,60.4269],[35.0428,15.2840,60.4269],[36.0397,15.6468,61.9706],[35.4654,17.7898,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[35.0428,15.2840,60.4269],[36.0585,13.1056,60.4269],[36.9773,13.6360,61.9706],[36.0397,15.6468,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.0585,13.1056,60.4269],[37.4372,11.1367,60.4269],[38.2498,11.8186,61.9706],[36.9773,13.6360,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[37.4372,11.1367,60.4269],[39.1367,9.4372,60.4269],[39.8186,10.2498,61.9706],[38.2498,11.8186,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.1367,9.4372,60.4269],[41.1056,8.0585,60.4269],[41.6360,8.9773,61.9706],[39.8186,10.2498,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[41.1056,8.0585,60.4269],[43.2840,7.0428,60.4269],[43.6468,8.0397,61.9706],[41.6360,8.9773,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[43.2840,7.0428,60.4269],[45.6056,6.4207,60.4269],[45.7898,7.4654,61.9706],[43.6468,8.0397,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.6056,6.4207,60.4269],[48.0000,6.2112,60.4269],[48.0000,7.2721,61.9706],[45.7898,7.4654,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,6.2112,60.4269],[50.3944,6.4207,60.4269],[50.2102,7.4654,61.9706],[48.0000,7.2721,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.3944,6.4207,60.4269],[52.7160,7.0428,60.4269],[52.3532,8.0397,61.9706],[50.2102,7.4654,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[52.7160,7.0428,60.4269],[54.8944,8.0585,60.4269],[54.3640,8.9773,61.9706],[52.3532,8.0397,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[54.8944,8.0585,60.4269],[56.8633,9.4372,60.4269],[56.1814,10.2498,61.9706],[54.3640,8.9773,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.8633,9.4372,60.4269],[58.5628,11.1367,60.4269],[57.7502,11.8186,61.9706],[56.1814,10.2498,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[58.5628,11.1367,60.4269],[59.9415,13.1056,60.4269],[59.0227,13.6360,61.9706],[57.7502,11.8186,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.9415,13.1056,60.4269],[60.9572,15.2840,60.4269],[59.9603,15.6468,61.9706],[59.0227,13.6360,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[60.9572,15.2840,60.4269],[61.5793,17.6056,60.4269],[60.5346,17.7898,61.9706],[59.9603,15.6468,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[61.5793,17.6056,60.4269],[61.7888,20.0000,60.4269],[60.7279,20.0000,61.9706],[60.5346,17.7898,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[60.7279,20.0000,61.9706],[60.5346,22.2102,61.9706],[59.3944,22.0091,63.3851],[59.5702,20.0000,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[60.5346,22.2102,61.9706],[59.9603,24.3532,61.9706],[58.8724,23.9572,63.3851],[59.3944,22.0091,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.9603,24.3532,61.9706],[59.0227,26.3640,61.9706],[58.0201,25.7851,63.3851],[58.8724,23.9572,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.0227,26.3640,61.9706],[57.7502,28.1814,61.9706],[56.8633,27.4372,63.3851],[58.0201,25.7851,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[57.7502,28.1814,61.9706],[56.1814,29.7502,61.9706],[55.4372,28.8633,63.3851],[56.8633,27.4372,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.1814,29.7502,61.9706],[54.3640,31.0227,61.9706],[53.7851,30.0201,63.3851],[55.4372,28.8633,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[54.3640,31.0227,61.9706],[52.3532,31.9603,61.9706],[51.9572,30.8724,63.3851],[53.7851,30.0201,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[52.3532,31.9603,61.9706],[50.2102,32.5346,61.9706],[50.0091,31.3944,63.3851],[51.9572,30.8724,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.2102,32.5346,61.9706],[48.0000,32.7279,61.9706],[48.0000,31.5702,63.3851],[50.0091,31.3944,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,32.7279,61.9706],[45.7898,32.5346,61.9706],[45.9909,31.3944,63.3851],[48.0000,31.5702,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.7898,32.5346,61.9706],[43.6468,31.9603,61.9706],[44.0428,30.8724,63.3851],[45.9909,31.3944,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[43.6468,31.9603,61.9706],[41.6360,31.0227,61.9706],[42.2149,30.0201,63.3851],[44.0428,30.8724,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[41.6360,31.0227,61.9706],[39.8186,29.7502,61.9706],[40.5628,28.8633,63.3851],[42.2149,30.0201,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.8186,29.7502,61.9706],[38.2498,28.1814,61.9706],[39.1367,27.4372,63.3851],[40.5628,28.8633,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[38.2498,28.1814,61.9706],[36.9773,26.3640,61.9706],[37.9799,25.7851,63.3851],[39.1367,27.4372,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.9773,26.3640,61.9706],[36.0397,24.3532,61.9706],[37.1276,23.9572,63.3851],[37.9799,25.7851,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.0397,24.3532,61.9706],[35.4654,22.2102,61.9706],[36.6056,22.0091,63.3851],[37.1276,23.9572,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[35.4654,22.2102,61.9706],[35.2721,20.0000,61.9706],[36.4298,20.0000,63.3851],[36.6056,22.0091,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[35.2721,20.0000,61.9706],[35.4654,17.7898,61.9706],[36.6056,17.9909,63.3851],[36.4298,20.0000,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[35.4654,17.7898,61.9706],[36.0397,15.6468,61.9706],[37.1276,16.0428,63.3851],[36.6056,17.9909,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.0397,15.6468,61.9706],[36.9773,13.6360,61.9706],[37.9799,14.2149,63.3851],[37.1276,16.0428,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.9773,13.6360,61.9706],[38.2498,11.8186,61.9706],[39.1367,12.5628,63.3851],[37.9799,14.2149,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[38.2498,11.8186,61.9706],[39.8186,10.2498,61.9706],[40.5628,11.1367,63.3851],[39.1367,12.5628,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.8186,10.2498,61.9706],[41.6360,8.9773,61.9706],[42.2149,9.9799,63.3851],[40.5628,11.1367,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[41.6360,8.9773,61.9706],[43.6468,8.0397,61.9706],[44.0428,9.1276,63.3851],[42.2149,9.9799,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[43.6468,8.0397,61.9706],[45.7898,7.4654,61.9706],[45.9909,8.6056,63.3851],[44.0428,9.1276,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.7898,7.4654,61.9706],[48.0000,7.2721,61.9706],[48.0000,8.4298,63.3851],[45.9909,8.6056,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,7.2721,61.9706],[50.2102,7.4654,61.9706],[50.0091,8.6056,63.3851],[48.0000,8.4298,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.2102,7.4654,61.9706],[52.3532,8.0397,61.9706],[51.9572,9.1276,63.3851],[50.0091,8.6056,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[52.3532,8.0397,61.9706],[54.3640,8.9773,61.9706],[53.7851,9.9799,63.3851],[51.9572,9.1276,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[54.3640,8.9773,61.9706],[56.1814,10.2498,61.9706],[55.4372,11.1367,63.3851],[53.7851,9.9799,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.1814,10.2498,61.9706],[57.7502,11.8186,61.9706],[56.8633,12.5628,63.3851],[55.4372,11.1367,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[57.7502,11.8186,61.9706],[59.0227,13.6360,61.9706],[58.0201,14.2149,63.3851],[56.8633,12.5628,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.0227,13.6360,61.9706],[59.9603,15.6468,61.9706],[58.8724,16.0428,63.3851],[58.0201,14.2149,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.9603,15.6468,61.9706],[60.5346,17.7898,61.9706],[59.3944,17.9909,63.3851],[58.8724,16.0428,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[60.5346,17.7898,61.9706],[60.7279,20.0000,61.9706],[59.5702,20.0000,63.3851],[59.3944,17.9909,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.5702,20.0000,63.3851],[59.3944,22.0091,63.3851],[58.1675,21.7928,64.6596],[58.3244,20.0000,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.3944,22.0091,63.3851],[58.8724,23.9572,63.3851],[57.7017,23.5311,64.6596],[58.1675,21.7928,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[58.8724,23.9572,63.3851],[58.0201,25.7851,63.3851],[56.9412,25.1622,64.6596],[57.7017,23.5311,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[58.0201,25.7851,63.3851],[56.8633,27.4372,63.3851],[55.9089,26.6364,64.6596],[56.9412,25.1622,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.8633,27.4372,63.3851],[55.4372,28.8633,63.3851],[54.6364,27.9089,64.6596],[55.9089,26.6364,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[55.4372,28.8633,63.3851],[53.7851,30.0201,63.3851],[53.1622,28.9412,64.6596],[54.6364,27.9089,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.7851,30.0201,63.3851],[51.9572,30.8724,63.3851],[51.5311,29.7017,64.6596],[53.1622,28.9412,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.9572,30.8724,63.3851],[50.0091,31.3944,63.3851],[49.7928,30.1675,64.6596],[51.5311,29.7017,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.0091,31.3944,63.3851],[48.0000,31.5702,63.3851],[48.0000,30.3244,64.6596],[49.7928,30.1675,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,31.5702,63.3851],[45.9909,31.3944,63.3851],[46.2072,30.1675,64.6596],[48.0000,30.3244,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.9909,31.3944,63.3851],[44.0428,30.8724,63.3851],[44.4689,29.7017,64.6596],[46.2072,30.1675,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.0428,30.8724,63.3851],[42.2149,30.0201,63.3851],[42.8378,28.9412,64.6596],[44.4689,29.7017,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.2149,30.0201,63.3851],[40.5628,28.8633,63.3851],[41.3636,27.9089,64.6596],[42.8378,28.9412,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[40.5628,28.8633,63.3851],[39.1367,27.4372,63.3851],[40.0911,26.6364,64.6596],[41.3636,27.9089,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.1367,27.4372,63.3851],[37.9799,25.7851,63.3851],[39.0588,25.1622,64.6596],[40.0911,26.6364,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[37.9799,25.7851,63.3851],[37.1276,23.9572,63.3851],[38.2983,23.5311,64.6596],[39.0588,25.1622,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[37.1276,23.9572,63.3851],[36.6056,22.0091,63.3851],[37.8325,21.7928,64.6596],[38.2983,23.5311,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.6056,22.0091,63.3851],[36.4298,20.0000,63.3851],[37.6756,20.0000,64.6596],[37.8325,21.7928,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.4298,20.0000,63.3851],[36.6056,17.9909,63.3851],[37.8325,18.2072,64.6596],[37.6756,20.0000,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[36.6056,17.9909,63.3851],[37.1276,16.0428,63.3851],[38.2983,16.4689,64.6596],[37.8325,18.2072,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[37.1276,16.0428,63.3851],[37.9799,14.2149,63.3851],[39.0588,14.8378,64.6596],[38.2983,16.4689,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[37.9799,14.2149,63.3851],[39.1367,12.5628,63.3851],[40.0911,13.3636,64.6596],[39.0588,14.8378,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.1367,12.5628,63.3851],[40.5628,11.1367,63.3851],[41.3636,12.0911,64.6596],[40.0911,13.3636,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[40.5628,11.1367,63.3851],[42.2149,9.9799,63.3851],[42.8378,11.0588,64.6596],[41.3636,12.0911,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.2149,9.9799,63.3851],[44.0428,9.1276,63.3851],[44.4689,10.2983,64.6596],[42.8378,11.0588,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.0428,9.1276,63.3851],[45.9909,8.6056,63.3851],[46.2072,9.8325,64.6596],[44.4689,10.2983,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.9909,8.6056,63.3851],[48.0000,8.4298,63.3851],[48.0000,9.6756,64.6596],[46.2072,9.8325,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,8.4298,63.3851],[50.0091,8.6056,63.3851],[49.7928,9.8325,64.6596],[48.0000,9.6756,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.0091,8.6056,63.3851],[51.9572,9.1276,63.3851],[51.5311,10.2983,64.6596],[49.7928,9.8325,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.9572,9.1276,63.3851],[53.7851,9.9799,63.3851],[53.1622,11.0588,64.6596],[51.5311,10.2983,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.7851,9.9799,63.3851],[55.4372,11.1367,63.3851],[54.6364,12.0911,64.6596],[53.1622,11.0588,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[55.4372,11.1367,63.3851],[56.8633,12.5628,63.3851],[55.9089,13.3636,64.6596],[54.6364,12.0911,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.8633,12.5628,63.3851],[58.0201,14.2149,63.3851],[56.9412,14.8378,64.6596],[55.9089,13.3636,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[58.0201,14.2149,63.3851],[58.8724,16.0428,63.3851],[57.7017,16.4689,64.6596],[56.9412,14.8378,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[58.8724,16.0428,63.3851],[59.3944,17.9909,63.3851],[58.1675,18.2072,64.6596],[57.7017,16.4689,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[59.3944,17.9909,63.3851],[59.5702,20.0000,63.3851],[58.3244,20.0000,64.6596],[58.1675,18.2072,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[58.3244,20.0000,64.6596],[58.1675,21.7928,64.6596],[56.8633,21.5628,65.7846],[57.0000,20.0000,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[58.1675,21.7928,64.6596],[57.7017,23.5311,64.6596],[56.4572,23.0782,65.7846],[56.8633,21.5628,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[57.7017,23.5311,64.6596],[56.9412,25.1622,64.6596],[55.7942,24.5000,65.7846],[56.4572,23.0782,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.9412,25.1622,64.6596],[55.9089,26.6364,64.6596],[54.8944,25.7851,65.7846],[55.7942,24.5000,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[55.9089,26.6364,64.6596],[54.6364,27.9089,64.6596],[53.7851,26.8944,65.7846],[54.8944,25.7851,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[54.6364,27.9089,64.6596],[53.1622,28.9412,64.6596],[52.5000,27.7942,65.7846],[53.7851,26.8944,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.1622,28.9412,64.6596],[51.5311,29.7017,64.6596],[51.0782,28.4572,65.7846],[52.5000,27.7942,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.5311,29.7017,64.6596],[49.7928,30.1675,64.6596],[49.5628,28.8633,65.7846],[51.0782,28.4572,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.7928,30.1675,64.6596],[48.0000,30.3244,64.6596],[48.0000,29.0000,65.7846],[49.5628,28.8633,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,30.3244,64.6596],[46.2072,30.1675,64.6596],[46.4372,28.8633,65.7846],[48.0000,29.0000,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.2072,30.1675,64.6596],[44.4689,29.7017,64.6596],[44.9218,28.4572,65.7846],[46.4372,28.8633,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.4689,29.7017,64.6596],[42.8378,28.9412,64.6596],[43.5000,27.7942,65.7846],[44.9218,28.4572,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.8378,28.9412,64.6596],[41.3636,27.9089,64.6596],[42.2149,26.8944,65.7846],[43.5000,27.7942,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[41.3636,27.9089,64.6596],[40.0911,26.6364,64.6596],[41.1056,25.7851,65.7846],[42.2149,26.8944,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[40.0911,26.6364,64.6596],[39.0588,25.1622,64.6596],[40.2058,24.5000,65.7846],[41.1056,25.7851,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.0588,25.1622,64.6596],[38.2983,23.5311,64.6596],[39.5428,23.0782,65.7846],[40.2058,24.5000,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[38.2983,23.5311,64.6596],[37.8325,21.7928,64.6596],[39.1367,21.5628,65.7846],[39.5428,23.0782,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[37.8325,21.7928,64.6596],[37.6756,20.0000,64.6596],[39.0000,20.0000,65.7846],[39.1367,21.5628,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[37.6756,20.0000,64.6596],[37.8325,18.2072,64.6596],[39.1367,18.4372,65.7846],[39.0000,20.0000,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[37.8325,18.2072,64.6596],[38.2983,16.4689,64.6596],[39.5428,16.9218,65.7846],[39.1367,18.4372,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[38.2983,16.4689,64.6596],[39.0588,14.8378,64.6596],[40.2058,15.5000,65.7846],[39.5428,16.9218,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.0588,14.8378,64.6596],[40.0911,13.3636,64.6596],[41.1056,14.2149,65.7846],[40.2058,15.5000,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[40.0911,13.3636,64.6596],[41.3636,12.0911,64.6596],[42.2149,13.1056,65.7846],[41.1056,14.2149,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[41.3636,12.0911,64.6596],[42.8378,11.0588,64.6596],[43.5000,12.2058,65.7846],[42.2149,13.1056,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.8378,11.0588,64.6596],[44.4689,10.2983,64.6596],[44.9218,11.5428,65.7846],[43.5000,12.2058,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.4689,10.2983,64.6596],[46.2072,9.8325,64.6596],[46.4372,11.1367,65.7846],[44.9218,11.5428,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.2072,9.8325,64.6596],[48.0000,9.6756,64.6596],[48.0000,11.0000,65.7846],[46.4372,11.1367,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,9.6756,64.6596],[49.7928,9.8325,64.6596],[49.5628,11.1367,65.7846],[48.0000,11.0000,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.7928,9.8325,64.6596],[51.5311,10.2983,64.6596],[51.0782,11.5428,65.7846],[49.5628,11.1367,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.5311,10.2983,64.6596],[53.1622,11.0588,64.6596],[52.5000,12.2058,65.7846],[51.0782,11.5428,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.1622,11.0588,64.6596],[54.6364,12.0911,64.6596],[53.7851,13.1056,65.7846],[52.5000,12.2058,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[54.6364,12.0911,64.6596],[55.9089,13.3636,64.6596],[54.8944,14.2149,65.7846],[53.7851,13.1056,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[55.9089,13.3636,64.6596],[56.9412,14.8378,64.6596],[55.7942,15.5000,65.7846],[54.8944,14.2149,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.9412,14.8378,64.6596],[57.7017,16.4689,64.6596],[56.4572,16.9218,65.7846],[55.7942,15.5000,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[57.7017,16.4689,64.6596],[58.1675,18.2072,64.6596],[56.8633,18.4372,65.7846],[56.4572,16.9218,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[58.1675,18.2072,64.6596],[58.3244,20.0000,64.6596],[57.0000,20.0000,65.7846],[56.8633,18.4372,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[57.0000,20.0000,65.7846],[56.8633,21.5628,65.7846],[55.4916,21.3210,66.7514],[55.6071,20.0000,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.8633,21.5628,65.7846],[56.4572,23.0782,65.7846],[55.1484,22.6018,66.7514],[55.4916,21.3210,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.4572,23.0782,65.7846],[55.7942,24.5000,65.7846],[54.5880,23.8036,66.7514],[55.1484,22.6018,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[55.7942,24.5000,65.7846],[54.8944,25.7851,65.7846],[53.8274,24.8898,66.7514],[54.5880,23.8036,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[54.8944,25.7851,65.7846],[53.7851,26.8944,65.7846],[52.8898,25.8274,66.7514],[53.8274,24.8898,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.7851,26.8944,65.7846],[52.5000,27.7942,65.7846],[51.8036,26.5880,66.7514],[52.8898,25.8274,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[52.5000,27.7942,65.7846],[51.0782,28.4572,65.7846],[50.6018,27.1484,66.7514],[51.8036,26.5880,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.0782,28.4572,65.7846],[49.5628,28.8633,65.7846],[49.3210,27.4916,66.7514],[50.6018,27.1484,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.5628,28.8633,65.7846],[48.0000,29.0000,65.7846],[48.0000,27.6071,66.7514],[49.3210,27.4916,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,29.0000,65.7846],[46.4372,28.8633,65.7846],[46.6790,27.4916,66.7514],[48.0000,27.6071,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.4372,28.8633,65.7846],[44.9218,28.4572,65.7846],[45.3982,27.1484,66.7514],[46.6790,27.4916,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.9218,28.4572,65.7846],[43.5000,27.7942,65.7846],[44.1964,26.5880,66.7514],[45.3982,27.1484,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[43.5000,27.7942,65.7846],[42.2149,26.8944,65.7846],[43.1102,25.8274,66.7514],[44.1964,26.5880,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.2149,26.8944,65.7846],[41.1056,25.7851,65.7846],[42.1726,24.8898,66.7514],[43.1102,25.8274,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[41.1056,25.7851,65.7846],[40.2058,24.5000,65.7846],[41.4120,23.8036,66.7514],[42.1726,24.8898,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[40.2058,24.5000,65.7846],[39.5428,23.0782,65.7846],[40.8516,22.6018,66.7514],[41.4120,23.8036,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.5428,23.0782,65.7846],[39.1367,21.5628,65.7846],[40.5084,21.3210,66.7514],[40.8516,22.6018,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.1367,21.5628,65.7846],[39.0000,20.0000,65.7846],[40.3929,20.0000,66.7514],[40.5084,21.3210,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.0000,20.0000,65.7846],[39.1367,18.4372,65.7846],[40.5084,18.6790,66.7514],[40.3929,20.0000,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.1367,18.4372,65.7846],[39.5428,16.9218,65.7846],[40.8516,17.3982,66.7514],[40.5084,18.6790,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[39.5428,16.9218,65.7846],[40.2058,15.5000,65.7846],[41.4120,16.1964,66.7514],[40.8516,17.3982,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[40.2058,15.5000,65.7846],[41.1056,14.2149,65.7846],[42.1726,15.1102,66.7514],[41.4120,16.1964,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[41.1056,14.2149,65.7846],[42.2149,13.1056,65.7846],[43.1102,14.1726,66.7514],[42.1726,15.1102,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.2149,13.1056,65.7846],[43.5000,12.2058,65.7846],[44.1964,13.4120,66.7514],[43.1102,14.1726,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[43.5000,12.2058,65.7846],[44.9218,11.5428,65.7846],[45.3982,12.8516,66.7514],[44.1964,13.4120,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.9218,11.5428,65.7846],[46.4372,11.1367,65.7846],[46.6790,12.5084,66.7514],[45.3982,12.8516,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.4372,11.1367,65.7846],[48.0000,11.0000,65.7846],[48.0000,12.3929,66.7514],[46.6790,12.5084,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,11.0000,65.7846],[49.5628,11.1367,65.7846],[49.3210,12.5084,66.7514],[48.0000,12.3929,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.5628,11.1367,65.7846],[51.0782,11.5428,65.7846],[50.6018,12.8516,66.7514],[49.3210,12.5084,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.0782,11.5428,65.7846],[52.5000,12.2058,65.7846],[51.8036,13.4120,66.7514],[50.6018,12.8516,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[52.5000,12.2058,65.7846],[53.7851,13.1056,65.7846],[52.8898,14.1726,66.7514],[51.8036,13.4120,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.7851,13.1056,65.7846],[54.8944,14.2149,65.7846],[53.8274,15.1102,66.7514],[52.8898,14.1726,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[54.8944,14.2149,65.7846],[55.7942,15.5000,65.7846],[54.5880,16.1964,66.7514],[53.8274,15.1102,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[55.7942,15.5000,65.7846],[56.4572,16.9218,65.7846],[55.1484,17.3982,66.7514],[54.5880,16.1964,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.4572,16.9218,65.7846],[56.8633,18.4372,65.7846],[55.4916,18.6790,66.7514],[55.1484,17.3982,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[56.8633,18.4372,65.7846],[57.0000,20.0000,65.7846],[55.6071,20.0000,66.7514],[55.4916,18.6790,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[55.6071,20.0000,66.7514],[55.4916,21.3210,66.7514],[54.0628,21.0690,67.5526],[54.1564,20.0000,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[55.4916,21.3210,66.7514],[55.1484,22.6018,66.7514],[53.7851,22.1056,67.5526],[54.0628,21.0690,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[55.1484,22.6018,66.7514],[54.5880,23.8036,66.7514],[53.3316,23.0782,67.5526],[53.7851,22.1056,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[54.5880,23.8036,66.7514],[53.8274,24.8898,66.7514],[52.7160,23.9572,67.5526],[53.3316,23.0782,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.8274,24.8898,66.7514],[52.8898,25.8274,66.7514],[51.9572,24.7160,67.5526],[52.7160,23.9572,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[52.8898,25.8274,66.7514],[51.8036,26.5880,66.7514],[51.0782,25.3316,67.5526],[51.9572,24.7160,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.8036,26.5880,66.7514],[50.6018,27.1484,66.7514],[50.1056,25.7851,67.5526],[51.0782,25.3316,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.6018,27.1484,66.7514],[49.3210,27.4916,66.7514],[49.0690,26.0628,67.5526],[50.1056,25.7851,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.3210,27.4916,66.7514],[48.0000,27.6071,66.7514],[48.0000,26.1564,67.5526],[49.0690,26.0628,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,27.6071,66.7514],[46.6790,27.4916,66.7514],[46.9310,26.0628,67.5526],[48.0000,26.1564,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.6790,27.4916,66.7514],[45.3982,27.1484,66.7514],[45.8944,25.7851,67.5526],[46.9310,26.0628,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.3982,27.1484,66.7514],[44.1964,26.5880,66.7514],[44.9218,25.3316,67.5526],[45.8944,25.7851,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.1964,26.5880,66.7514],[43.1102,25.8274,66.7514],[44.0428,24.7160,67.5526],[44.9218,25.3316,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[43.1102,25.8274,66.7514],[42.1726,24.8898,66.7514],[43.2840,23.9572,67.5526],[44.0428,24.7160,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.1726,24.8898,66.7514],[41.4120,23.8036,66.7514],[42.6684,23.0782,67.5526],[43.2840,23.9572,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[41.4120,23.8036,66.7514],[40.8516,22.6018,66.7514],[42.2149,22.1056,67.5526],[42.6684,23.0782,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[40.8516,22.6018,66.7514],[40.5084,21.3210,66.7514],[41.9372,21.0690,67.5526],[42.2149,22.1056,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[40.5084,21.3210,66.7514],[40.3929,20.0000,66.7514],[41.8436,20.0000,67.5526],[41.9372,21.0690,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[40.3929,20.0000,66.7514],[40.5084,18.6790,66.7514],[41.9372,18.9310,67.5526],[41.8436,20.0000,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[40.5084,18.6790,66.7514],[40.8516,17.3982,66.7514],[42.2149,17.8944,67.5526],[41.9372,18.9310,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[40.8516,17.3982,66.7514],[41.4120,16.1964,66.7514],[42.6684,16.9218,67.5526],[42.2149,17.8944,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[41.4120,16.1964,66.7514],[42.1726,15.1102,66.7514],[43.2840,16.0428,67.5526],[42.6684,16.9218,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.1726,15.1102,66.7514],[43.1102,14.1726,66.7514],[44.0428,15.2840,67.5526],[43.2840,16.0428,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[43.1102,14.1726,66.7514],[44.1964,13.4120,66.7514],[44.9218,14.6684,67.5526],[44.0428,15.2840,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.1964,13.4120,66.7514],[45.3982,12.8516,66.7514],[45.8944,14.2149,67.5526],[44.9218,14.6684,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.3982,12.8516,66.7514],[46.6790,12.5084,66.7514],[46.9310,13.9372,67.5526],[45.8944,14.2149,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.6790,12.5084,66.7514],[48.0000,12.3929,66.7514],[48.0000,13.8436,67.5526],[46.9310,13.9372,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,12.3929,66.7514],[49.3210,12.5084,66.7514],[49.0690,13.9372,67.5526],[48.0000,13.8436,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.3210,12.5084,66.7514],[50.6018,12.8516,66.7514],[50.1056,14.2149,67.5526],[49.0690,13.9372,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.6018,12.8516,66.7514],[51.8036,13.4120,66.7514],[51.0782,14.6684,67.5526],[50.1056,14.2149,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.8036,13.4120,66.7514],[52.8898,14.1726,66.7514],[51.9572,15.2840,67.5526],[51.0782,14.6684,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[52.8898,14.1726,66.7514],[53.8274,15.1102,66.7514],[52.7160,16.0428,67.5526],[51.9572,15.2840,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.8274,15.1102,66.7514],[54.5880,16.1964,66.7514],[53.3316,16.9218,67.5526],[52.7160,16.0428,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[54.5880,16.1964,66.7514],[55.1484,17.3982,66.7514],[53.7851,17.8944,67.5526],[53.3316,16.9218,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[55.1484,17.3982,66.7514],[55.4916,18.6790,66.7514],[54.0628,18.9310,67.5526],[53.7851,17.8944,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[55.4916,18.6790,66.7514],[55.6071,20.0000,66.7514],[54.1564,20.0000,67.5526],[54.0628,18.9310,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[54.1564,20.0000,67.5526],[54.0628,21.0690,67.5526],[52.5880,20.8090,68.1822],[52.6587,20.0000,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[54.0628,21.0690,67.5526],[53.7851,22.1056,67.5526],[52.3778,21.5934,68.1822],[52.5880,20.8090,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.7851,22.1056,67.5526],[53.3316,23.0782,67.5526],[52.0346,22.3294,68.1822],[52.3778,21.5934,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.3316,23.0782,67.5526],[52.7160,23.9572,67.5526],[51.5688,22.9946,68.1822],[52.0346,22.3294,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[52.7160,23.9572,67.5526],[51.9572,24.7160,67.5526],[50.9946,23.5688,68.1822],[51.5688,22.9946,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.9572,24.7160,67.5526],[51.0782,25.3316,67.5526],[50.3294,24.0346,68.1822],[50.9946,23.5688,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.0782,25.3316,67.5526],[50.1056,25.7851,67.5526],[49.5934,24.3778,68.1822],[50.3294,24.0346,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.1056,25.7851,67.5526],[49.0690,26.0628,67.5526],[48.8090,24.5880,68.1822],[49.5934,24.3778,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.0690,26.0628,67.5526],[48.0000,26.1564,67.5526],[48.0000,24.6587,68.1822],[48.8090,24.5880,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,26.1564,67.5526],[46.9310,26.0628,67.5526],[47.1910,24.5880,68.1822],[48.0000,24.6587,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.9310,26.0628,67.5526],[45.8944,25.7851,67.5526],[46.4066,24.3778,68.1822],[47.1910,24.5880,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.8944,25.7851,67.5526],[44.9218,25.3316,67.5526],[45.6706,24.0346,68.1822],[46.4066,24.3778,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.9218,25.3316,67.5526],[44.0428,24.7160,67.5526],[45.0054,23.5688,68.1822],[45.6706,24.0346,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.0428,24.7160,67.5526],[43.2840,23.9572,67.5526],[44.4312,22.9946,68.1822],[45.0054,23.5688,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[43.2840,23.9572,67.5526],[42.6684,23.0782,67.5526],[43.9654,22.3294,68.1822],[44.4312,22.9946,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.6684,23.0782,67.5526],[42.2149,22.1056,67.5526],[43.6222,21.5934,68.1822],[43.9654,22.3294,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.2149,22.1056,67.5526],[41.9372,21.0690,67.5526],[43.4120,20.8090,68.1822],[43.6222,21.5934,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[41.9372,21.0690,67.5526],[41.8436,20.0000,67.5526],[43.3413,20.0000,68.1822],[43.4120,20.8090,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[41.8436,20.0000,67.5526],[41.9372,18.9310,67.5526],[43.4120,19.1910,68.1822],[43.3413,20.0000,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[41.9372,18.9310,67.5526],[42.2149,17.8944,67.5526],[43.6222,18.4066,68.1822],[43.4120,19.1910,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.2149,17.8944,67.5526],[42.6684,16.9218,67.5526],[43.9654,17.6706,68.1822],[43.6222,18.4066,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[42.6684,16.9218,67.5526],[43.2840,16.0428,67.5526],[44.4312,17.0054,68.1822],[43.9654,17.6706,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[43.2840,16.0428,67.5526],[44.0428,15.2840,67.5526],[45.0054,16.4312,68.1822],[44.4312,17.0054,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.0428,15.2840,67.5526],[44.9218,14.6684,67.5526],[45.6706,15.9654,68.1822],[45.0054,16.4312,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.9218,14.6684,67.5526],[45.8944,14.2149,67.5526],[46.4066,15.6222,68.1822],[45.6706,15.9654,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.8944,14.2149,67.5526],[46.9310,13.9372,67.5526],[47.1910,15.4120,68.1822],[46.4066,15.6222,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.9310,13.9372,67.5526],[48.0000,13.8436,67.5526],[48.0000,15.3413,68.1822],[47.1910,15.4120,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,13.8436,67.5526],[49.0690,13.9372,67.5526],[48.8090,15.4120,68.1822],[48.0000,15.3413,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.0690,13.9372,67.5526],[50.1056,14.2149,67.5526],[49.5934,15.6222,68.1822],[48.8090,15.4120,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.1056,14.2149,67.5526],[51.0782,14.6684,67.5526],[50.3294,15.9654,68.1822],[49.5934,15.6222,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.0782,14.6684,67.5526],[51.9572,15.2840,67.5526],[50.9946,16.4312,68.1822],[50.3294,15.9654,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.9572,15.2840,67.5526],[52.7160,16.0428,67.5526],[51.5688,17.0054,68.1822],[50.9946,16.4312,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[52.7160,16.0428,67.5526],[53.3316,16.9218,67.5526],[52.0346,17.6706,68.1822],[51.5688,17.0054,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.3316,16.9218,67.5526],[53.7851,17.8944,67.5526],[52.3778,18.4066,68.1822],[52.0346,17.6706,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[53.7851,17.8944,67.5526],[54.0628,18.9310,67.5526],[52.5880,19.1910,68.1822],[52.3778,18.4066,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[54.0628,18.9310,67.5526],[54.1564,20.0000,67.5526],[52.6587,20.0000,68.1822],[52.5880,19.1910,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[52.6587,20.0000,68.1822],[52.5880,20.8090,68.1822],[51.0782,20.5428,68.6354],[51.1257,20.0000,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[52.5880,20.8090,68.1822],[52.3778,21.5934,68.1822],[50.9372,21.0690,68.6354],[51.0782,20.5428,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[52.3778,21.5934,68.1822],[52.0346,22.3294,68.1822],[50.7069,21.5628,68.6354],[50.9372,21.0690,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[52.0346,22.3294,68.1822],[51.5688,22.9946,68.1822],[50.3944,22.0091,68.6354],[50.7069,21.5628,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.5688,22.9946,68.1822],[50.9946,23.5688,68.1822],[50.0091,22.3944,68.6354],[50.3944,22.0091,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.9946,23.5688,68.1822],[50.3294,24.0346,68.1822],[49.5628,22.7069,68.6354],[50.0091,22.3944,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.3294,24.0346,68.1822],[49.5934,24.3778,68.1822],[49.0690,22.9372,68.6354],[49.5628,22.7069,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.5934,24.3778,68.1822],[48.8090,24.5880,68.1822],[48.5428,23.0782,68.6354],[49.0690,22.9372,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.8090,24.5880,68.1822],[48.0000,24.6587,68.1822],[48.0000,23.1257,68.6354],[48.5428,23.0782,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,24.6587,68.1822],[47.1910,24.5880,68.1822],[47.4572,23.0782,68.6354],[48.0000,23.1257,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[47.1910,24.5880,68.1822],[46.4066,24.3778,68.1822],[46.9310,22.9372,68.6354],[47.4572,23.0782,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.4066,24.3778,68.1822],[45.6706,24.0346,68.1822],[46.4372,22.7069,68.6354],[46.9310,22.9372,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.6706,24.0346,68.1822],[45.0054,23.5688,68.1822],[45.9909,22.3944,68.6354],[46.4372,22.7069,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.0054,23.5688,68.1822],[44.4312,22.9946,68.1822],[45.6056,22.0091,68.6354],[45.9909,22.3944,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.4312,22.9946,68.1822],[43.9654,22.3294,68.1822],[45.2931,21.5628,68.6354],[45.6056,22.0091,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[43.9654,22.3294,68.1822],[43.6222,21.5934,68.1822],[45.0628,21.0690,68.6354],[45.2931,21.5628,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[43.6222,21.5934,68.1822],[43.4120,20.8090,68.1822],[44.9218,20.5428,68.6354],[45.0628,21.0690,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[43.4120,20.8090,68.1822],[43.3413,20.0000,68.1822],[44.8743,20.0000,68.6354],[44.9218,20.5428,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[43.3413,20.0000,68.1822],[43.4120,19.1910,68.1822],[44.9218,19.4572,68.6354],[44.8743,20.0000,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[43.4120,19.1910,68.1822],[43.6222,18.4066,68.1822],[45.0628,18.9310,68.6354],[44.9218,19.4572,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[43.6222,18.4066,68.1822],[43.9654,17.6706,68.1822],[45.2931,18.4372,68.6354],[45.0628,18.9310,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[43.9654,17.6706,68.1822],[44.4312,17.0054,68.1822],[45.6056,17.9909,68.6354],[45.2931,18.4372,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.4312,17.0054,68.1822],[45.0054,16.4312,68.1822],[45.9909,17.6056,68.6354],[45.6056,17.9909,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.0054,16.4312,68.1822],[45.6706,15.9654,68.1822],[46.4372,17.2931,68.6354],[45.9909,17.6056,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.6706,15.9654,68.1822],[46.4066,15.6222,68.1822],[46.9310,17.0628,68.6354],[46.4372,17.2931,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.4066,15.6222,68.1822],[47.1910,15.4120,68.1822],[47.4572,16.9218,68.6354],[46.9310,17.0628,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[47.1910,15.4120,68.1822],[48.0000,15.3413,68.1822],[48.0000,16.8743,68.6354],[47.4572,16.9218,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,15.3413,68.1822],[48.8090,15.4120,68.1822],[48.5428,16.9218,68.6354],[48.0000,16.8743,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.8090,15.4120,68.1822],[49.5934,15.6222,68.1822],[49.0690,17.0628,68.6354],[48.5428,16.9218,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.5934,15.6222,68.1822],[50.3294,15.9654,68.1822],[49.5628,17.2931,68.6354],[49.0690,17.0628,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.3294,15.9654,68.1822],[50.9946,16.4312,68.1822],[50.0091,17.6056,68.6354],[49.5628,17.2931,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.9946,16.4312,68.1822],[51.5688,17.0054,68.1822],[50.3944,17.9909,68.6354],[50.0091,17.6056,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.5688,17.0054,68.1822],[52.0346,17.6706,68.1822],[50.7069,18.4372,68.6354],[50.3944,17.9909,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[52.0346,17.6706,68.1822],[52.3778,18.4066,68.1822],[50.9372,18.9310,68.6354],[50.7069,18.4372,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[52.3778,18.4066,68.1822],[52.5880,19.1910,68.1822],[51.0782,19.4572,68.6354],[50.9372,18.9310,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[52.5880,19.1910,68.1822],[52.6587,20.0000,68.1822],[51.1257,20.0000,68.6354],[51.0782,19.4572,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.1257,20.0000,68.6354],[51.0782,20.5428,68.6354],[49.5450,20.2724,68.9087],[49.5688,20.0000,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.0782,20.5428,68.6354],[50.9372,21.0690,68.6354],[49.4742,20.5366,68.9087],[49.5450,20.2724,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.9372,21.0690,68.6354],[50.7069,21.5628,68.6354],[49.3586,20.7844,68.9087],[49.4742,20.5366,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.7069,21.5628,68.6354],[50.3944,22.0091,68.6354],[49.2018,21.0084,68.9087],[49.3586,20.7844,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.3944,22.0091,68.6354],[50.0091,22.3944,68.6354],[49.0084,21.2018,68.9087],[49.2018,21.0084,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.0091,22.3944,68.6354],[49.5628,22.7069,68.6354],[48.7844,21.3586,68.9087],[49.0084,21.2018,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.5628,22.7069,68.6354],[49.0690,22.9372,68.6354],[48.5366,21.4742,68.9087],[48.7844,21.3586,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.0690,22.9372,68.6354],[48.5428,23.0782,68.6354],[48.2724,21.5450,68.9087],[48.5366,21.4742,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.5428,23.0782,68.6354],[48.0000,23.1257,68.6354],[48.0000,21.5688,68.9087],[48.2724,21.5450,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,23.1257,68.6354],[47.4572,23.0782,68.6354],[47.7276,21.5450,68.9087],[48.0000,21.5688,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[47.4572,23.0782,68.6354],[46.9310,22.9372,68.6354],[47.4634,21.4742,68.9087],[47.7276,21.5450,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.9310,22.9372,68.6354],[46.4372,22.7069,68.6354],[47.2156,21.3586,68.9087],[47.4634,21.4742,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.4372,22.7069,68.6354],[45.9909,22.3944,68.6354],[46.9916,21.2018,68.9087],[47.2156,21.3586,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.9909,22.3944,68.6354],[45.6056,22.0091,68.6354],[46.7982,21.0084,68.9087],[46.9916,21.2018,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.6056,22.0091,68.6354],[45.2931,21.5628,68.6354],[46.6414,20.7844,68.9087],[46.7982,21.0084,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.2931,21.5628,68.6354],[45.0628,21.0690,68.6354],[46.5258,20.5366,68.9087],[46.6414,20.7844,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.0628,21.0690,68.6354],[44.9218,20.5428,68.6354],[46.4550,20.2724,68.9087],[46.5258,20.5366,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.9218,20.5428,68.6354],[44.8743,20.0000,68.6354],[46.4312,20.0000,68.9087],[46.4550,20.2724,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.8743,20.0000,68.6354],[44.9218,19.4572,68.6354],[46.4550,19.7276,68.9087],[46.4312,20.0000,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[44.9218,19.4572,68.6354],[45.0628,18.9310,68.6354],[46.5258,19.4634,68.9087],[46.4550,19.7276,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.0628,18.9310,68.6354],[45.2931,18.4372,68.6354],[46.6414,19.2156,68.9087],[46.5258,19.4634,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.2931,18.4372,68.6354],[45.6056,17.9909,68.6354],[46.7982,18.9916,68.9087],[46.6414,19.2156,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.6056,17.9909,68.6354],[45.9909,17.6056,68.6354],[46.9916,18.7982,68.9087],[46.7982,18.9916,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[45.9909,17.6056,68.6354],[46.4372,17.2931,68.6354],[47.2156,18.6414,68.9087],[46.9916,18.7982,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.4372,17.2931,68.6354],[46.9310,17.0628,68.6354],[47.4634,18.5258,68.9087],[47.2156,18.6414,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.9310,17.0628,68.6354],[47.4572,16.9218,68.6354],[47.7276,18.4550,68.9087],[47.4634,18.5258,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[47.4572,16.9218,68.6354],[48.0000,16.8743,68.6354],[48.0000,18.4312,68.9087],[47.7276,18.4550,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,16.8743,68.6354],[48.5428,16.9218,68.6354],[48.2724,18.4550,68.9087],[48.0000,18.4312,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.5428,16.9218,68.6354],[49.0690,17.0628,68.6354],[48.5366,18.5258,68.9087],[48.2724,18.4550,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.0690,17.0628,68.6354],[49.5628,17.2931,68.6354],[48.7844,18.6414,68.9087],[48.5366,18.5258,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.5628,17.2931,68.6354],[50.0091,17.6056,68.6354],[49.0084,18.7982,68.9087],[48.7844,18.6414,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.0091,17.6056,68.6354],[50.3944,17.9909,68.6354],[49.2018,18.9916,68.9087],[49.0084,18.7982,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.3944,17.9909,68.6354],[50.7069,18.4372,68.6354],[49.3586,19.2156,68.9087],[49.2018,18.9916,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.7069,18.4372,68.6354],[50.9372,18.9310,68.6354],[49.4742,19.4634,68.9087],[49.3586,19.2156,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[50.9372,18.9310,68.6354],[51.0782,19.4572,68.6354],[49.5450,19.7276,68.9087],[49.4742,19.4634,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[51.0782,19.4572,68.6354],[51.1257,20.0000,68.6354],[49.5688,20.0000,68.9087],[49.5450,19.7276,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.5688,20.0000,68.9087],[49.5450,20.2724,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.5450,20.2724,68.9087],[49.4742,20.5366,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.4742,20.5366,68.9087],[49.3586,20.7844,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.3586,20.7844,68.9087],[49.2018,21.0084,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.2018,21.0084,68.9087],[49.0084,21.2018,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.0084,21.2018,68.9087],[48.7844,21.3586,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.7844,21.3586,68.9087],[48.5366,21.4742,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.5366,21.4742,68.9087],[48.2724,21.5450,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.2724,21.5450,68.9087],[48.0000,21.5688,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,21.5688,68.9087],[47.7276,21.5450,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[47.7276,21.5450,68.9087],[47.4634,21.4742,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[47.4634,21.4742,68.9087],[47.2156,21.3586,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[47.2156,21.3586,68.9087],[46.9916,21.2018,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.9916,21.2018,68.9087],[46.7982,21.0084,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.7982,21.0084,68.9087],[46.6414,20.7844,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.6414,20.7844,68.9087],[46.5258,20.5366,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.5258,20.5366,68.9087],[46.4550,20.2724,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.4550,20.2724,68.9087],[46.4312,20.0000,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.4312,20.0000,68.9087],[46.4550,19.7276,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.4550,19.7276,68.9087],[46.5258,19.4634,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.5258,19.4634,68.9087],[46.6414,19.2156,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.6414,19.2156,68.9087],[46.7982,18.9916,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.7982,18.9916,68.9087],[46.9916,18.7982,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[46.9916,18.7982,68.9087],[47.2156,18.6414,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[47.2156,18.6414,68.9087],[47.4634,18.5258,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[47.4634,18.5258,68.9087],[47.7276,18.4550,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[47.7276,18.4550,68.9087],[48.0000,18.4312,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.0000,18.4312,68.9087],[48.2724,18.4550,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.2724,18.4550,68.9087],[48.5366,18.5258,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.5366,18.5258,68.9087],[48.7844,18.6414,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[48.7844,18.6414,68.9087],[49.0084,18.7982,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.0084,18.7982,68.9087],[49.2018,18.9916,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.2018,18.9916,68.9087],[49.3586,19.2156,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.3586,19.2156,68.9087],[49.4742,19.4634,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.4742,19.4634,68.9087],[49.5450,19.7276,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[49.5450,19.7276,68.9087],[49.5688,20.0000,68.9087],[48.0000,20.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[40.7279,14.2721,45.0000],[42.7447,16.6756,45.0000],[42.6886,16.7149,47.0917],[40.6795,14.3205,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[42.7447,16.6756,45.0000],[44.3135,19.3929,45.0000],[44.2515,19.4218,47.0917],[42.6886,16.7149,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[44.3135,19.3929,45.0000],[45.3867,22.3413,45.0000],[45.3205,22.3590,47.0917],[44.2515,19.4218,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[45.3867,22.3413,45.0000],[45.9315,25.4312,45.0000],[45.8633,25.4372,47.0917],[45.3205,22.3590,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[45.9315,25.4312,45.0000],[45.9315,28.5688,45.0000],[45.8633,28.5628,47.0917],[45.8633,25.4372,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[45.9315,28.5688,45.0000],[45.3867,31.6587,45.0000],[45.3205,31.6410,47.0917],[45.8633,28.5628,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[45.3867,31.6587,45.0000],[44.3135,34.6071,45.0000],[44.2515,34.5782,47.0917],[45.3205,31.6410,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[44.3135,34.6071,45.0000],[42.7447,37.3244,45.0000],[42.6886,37.2851,47.0917],[44.2515,34.5782,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[42.7447,37.3244,45.0000],[40.7279,39.7279,45.0000],[40.6795,39.6795,47.0917],[42.6886,37.2851,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[40.7279,39.7279,45.0000],[38.3244,41.7447,45.0000],[38.2851,41.6886,47.0917],[40.6795,39.6795,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[38.3244,41.7447,45.0000],[35.6071,43.3135,45.0000],[35.5782,43.2515,47.0917],[38.2851,41.6886,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.6071,43.3135,45.0000],[32.6587,44.3867,45.0000],[32.6410,44.3205,47.0917],[35.5782,43.2515,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.6587,44.3867,45.0000],[29.5688,44.9315,45.0000],[29.5628,44.8633,47.0917],[32.6410,44.3205,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.5688,44.9315,45.0000],[26.4312,44.9315,45.0000],[26.4372,44.8633,47.0917],[29.5628,44.8633,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.4312,44.9315,45.0000],[23.3413,44.3867,45.0000],[23.3590,44.3205,47.0917],[26.4372,44.8633,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.3413,44.3867,45.0000],[20.3929,43.3135,45.0000],[20.4218,43.2515,47.0917],[23.3590,44.3205,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.3929,43.3135,45.0000],[17.6756,41.7447,45.0000],[17.7149,41.6886,47.0917],[20.4218,43.2515,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[17.6756,41.7447,45.0000],[15.2721,39.7279,45.0000],[15.3205,39.6795,47.0917],[17.7149,41.6886,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[15.2721,39.7279,45.0000],[13.2553,37.3244,45.0000],[13.3114,37.2851,47.0917],[15.3205,39.6795,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[13.2553,37.3244,45.0000],[11.6865,34.6071,45.0000],[11.7485,34.5782,47.0917],[13.3114,37.2851,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[11.6865,34.6071,45.0000],[10.6133,31.6587,45.0000],[10.6795,31.6410,47.0917],[11.7485,34.5782,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[10.6133,31.6587,45.0000],[10.0685,28.5688,45.0000],[10.1367,28.5628,47.0917],[10.6795,31.6410,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[10.0685,28.5688,45.0000],[10.0685,25.4312,45.0000],[10.1367,25.4372,47.0917],[10.1367,28.5628,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[10.0685,25.4312,45.0000],[10.6133,22.3413,45.0000],[10.6795,22.3590,47.0917],[10.1367,25.4372,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[10.6133,22.3413,45.0000],[11.6865,19.3929,45.0000],[11.7485,19.4218,47.0917],[10.6795,22.3590,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[11.6865,19.3929,45.0000],[13.2553,16.6756,45.0000],[13.3114,16.7149,47.0917],[11.7485,19.4218,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[13.2553,16.6756,45.0000],[15.2721,14.2721,45.0000],[15.3205,14.3205,47.0917],[13.3114,16.7149,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[15.2721,14.2721,45.0000],[17.6756,12.2553,45.0000],[17.7149,12.3114,47.0917],[15.3205,14.3205,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[17.6756,12.2553,45.0000],[20.3929,10.6865,45.0000],[20.4218,10.7485,47.0917],[17.7149,12.3114,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.3929,10.6865,45.0000],[23.3413,9.6133,45.0000],[23.3590,9.6795,47.0917],[20.4218,10.7485,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.3413,9.6133,45.0000],[26.4312,9.0685,45.0000],[26.4372,9.1367,47.0917],[23.3590,9.6795,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.4312,9.0685,45.0000],[29.5688,9.0685,45.0000],[29.5628,9.1367,47.0917],[26.4372,9.1367,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.5688,9.0685,45.0000],[32.6587,9.6133,45.0000],[32.6410,9.6795,47.0917],[29.5628,9.1367,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.6587,9.6133,45.0000],[35.6071,10.6865,45.0000],[35.5782,10.7485,47.0917],[32.6410,9.6795,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.6071,10.6865,45.0000],[38.3244,12.2553,45.0000],[38.2851,12.3114,47.0917],[35.5782,10.7485,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[38.3244,12.2553,45.0000],[40.7279,14.2721,45.0000],[40.6795,14.3205,47.0917],[38.2851,12.3114,47.0917]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[40.6795,14.3205,47.0917],[42.6886,16.7149,47.0917],[42.5207,16.8325,49.1676],[40.5346,14.4654,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[42.6886,16.7149,47.0917],[44.2515,19.4218,47.0917],[44.0657,19.5084,49.1676],[42.5207,16.8325,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[44.2515,19.4218,47.0917],[45.3205,22.3590,47.0917],[45.1225,22.4120,49.1676],[44.0657,19.5084,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[45.3205,22.3590,47.0917],[45.8633,25.4372,47.0917],[45.6591,25.4550,49.1676],[45.1225,22.4120,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[45.8633,25.4372,47.0917],[45.8633,28.5628,47.0917],[45.6591,28.5450,49.1676],[45.6591,25.4550,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[45.8633,28.5628,47.0917],[45.3205,31.6410,47.0917],[45.1225,31.5880,49.1676],[45.6591,28.5450,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[45.3205,31.6410,47.0917],[44.2515,34.5782,47.0917],[44.0657,34.4916,49.1676],[45.1225,31.5880,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[44.2515,34.5782,47.0917],[42.6886,37.2851,47.0917],[42.5207,37.1675,49.1676],[44.0657,34.4916,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[42.6886,37.2851,47.0917],[40.6795,39.6795,47.0917],[40.5346,39.5346,49.1676],[42.5207,37.1675,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[40.6795,39.6795,47.0917],[38.2851,41.6886,47.0917],[38.1675,41.5207,49.1676],[40.5346,39.5346,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[38.2851,41.6886,47.0917],[35.5782,43.2515,47.0917],[35.4916,43.0657,49.1676],[38.1675,41.5207,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.5782,43.2515,47.0917],[32.6410,44.3205,47.0917],[32.5880,44.1225,49.1676],[35.4916,43.0657,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.6410,44.3205,47.0917],[29.5628,44.8633,47.0917],[29.5450,44.6591,49.1676],[32.5880,44.1225,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.5628,44.8633,47.0917],[26.4372,44.8633,47.0917],[26.4550,44.6591,49.1676],[29.5450,44.6591,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.4372,44.8633,47.0917],[23.3590,44.3205,47.0917],[23.4120,44.1225,49.1676],[26.4550,44.6591,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.3590,44.3205,47.0917],[20.4218,43.2515,47.0917],[20.5084,43.0657,49.1676],[23.4120,44.1225,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.4218,43.2515,47.0917],[17.7149,41.6886,47.0917],[17.8325,41.5207,49.1676],[20.5084,43.0657,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[17.7149,41.6886,47.0917],[15.3205,39.6795,47.0917],[15.4654,39.5346,49.1676],[17.8325,41.5207,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[15.3205,39.6795,47.0917],[13.3114,37.2851,47.0917],[13.4793,37.1675,49.1676],[15.4654,39.5346,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[13.3114,37.2851,47.0917],[11.7485,34.5782,47.0917],[11.9343,34.4916,49.1676],[13.4793,37.1675,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[11.7485,34.5782,47.0917],[10.6795,31.6410,47.0917],[10.8775,31.5880,49.1676],[11.9343,34.4916,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[10.6795,31.6410,47.0917],[10.1367,28.5628,47.0917],[10.3409,28.5450,49.1676],[10.8775,31.5880,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[10.1367,28.5628,47.0917],[10.1367,25.4372,47.0917],[10.3409,25.4550,49.1676],[10.3409,28.5450,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[10.1367,25.4372,47.0917],[10.6795,22.3590,47.0917],[10.8775,22.4120,49.1676],[10.3409,25.4550,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[10.6795,22.3590,47.0917],[11.7485,19.4218,47.0917],[11.9343,19.5084,49.1676],[10.8775,22.4120,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[11.7485,19.4218,47.0917],[13.3114,16.7149,47.0917],[13.4793,16.8325,49.1676],[11.9343,19.5084,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[13.3114,16.7149,47.0917],[15.3205,14.3205,47.0917],[15.4654,14.4654,49.1676],[13.4793,16.8325,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[15.3205,14.3205,47.0917],[17.7149,12.3114,47.0917],[17.8325,12.4793,49.1676],[15.4654,14.4654,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[17.7149,12.3114,47.0917],[20.4218,10.7485,47.0917],[20.5084,10.9343,49.1676],[17.8325,12.4793,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.4218,10.7485,47.0917],[23.3590,9.6795,47.0917],[23.4120,9.8775,49.1676],[20.5084,10.9343,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.3590,9.6795,47.0917],[26.4372,9.1367,47.0917],[26.4550,9.3409,49.1676],[23.4120,9.8775,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.4372,9.1367,47.0917],[29.5628,9.1367,47.0917],[29.5450,9.3409,49.1676],[26.4550,9.3409,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.5628,9.1367,47.0917],[32.6410,9.6795,47.0917],[32.5880,9.8775,49.1676],[29.5450,9.3409,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.6410,9.6795,47.0917],[35.5782,10.7485,47.0917],[35.4916,10.9343,49.1676],[32.5880,9.8775,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.5782,10.7485,47.0917],[38.2851,12.3114,47.0917],[38.1675,12.4793,49.1676],[35.4916,10.9343,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[38.2851,12.3114,47.0917],[40.6795,14.3205,47.0917],[40.5346,14.4654,49.1676],[38.1675,12.4793,49.1676]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[40.5346,14.4654,49.1676],[42.5207,16.8325,49.1676],[42.2423,17.0274,51.2117],[40.2942,14.7058,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[42.5207,16.8325,49.1676],[44.0657,19.5084,49.1676],[43.7577,19.6521,51.2117],[42.2423,17.0274,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[44.0657,19.5084,49.1676],[45.1225,22.4120,49.1676],[44.7942,22.5000,51.2117],[43.7577,19.6521,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[45.1225,22.4120,49.1676],[45.6591,25.4550,49.1676],[45.3205,25.4847,51.2117],[44.7942,22.5000,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[45.6591,25.4550,49.1676],[45.6591,28.5450,49.1676],[45.3205,28.5153,51.2117],[45.3205,25.4847,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[45.6591,28.5450,49.1676],[45.1225,31.5880,49.1676],[44.7942,31.5000,51.2117],[45.3205,28.5153,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[45.1225,31.5880,49.1676],[44.0657,34.4916,49.1676],[43.7577,34.3479,51.2117],[44.7942,31.5000,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[44.0657,34.4916,49.1676],[42.5207,37.1675,49.1676],[42.2423,36.9726,51.2117],[43.7577,34.3479,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[42.5207,37.1675,49.1676],[40.5346,39.5346,49.1676],[40.2942,39.2942,51.2117],[42.2423,36.9726,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[40.5346,39.5346,49.1676],[38.1675,41.5207,49.1676],[37.9726,41.2423,51.2117],[40.2942,39.2942,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[38.1675,41.5207,49.1676],[35.4916,43.0657,49.1676],[35.3479,42.7577,51.2117],[37.9726,41.2423,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.4916,43.0657,49.1676],[32.5880,44.1225,49.1676],[32.5000,43.7942,51.2117],[35.3479,42.7577,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.5880,44.1225,49.1676],[29.5450,44.6591,49.1676],[29.5153,44.3205,51.2117],[32.5000,43.7942,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.5450,44.6591,49.1676],[26.4550,44.6591,49.1676],[26.4847,44.3205,51.2117],[29.5153,44.3205,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.4550,44.6591,49.1676],[23.4120,44.1225,49.1676],[23.5000,43.7942,51.2117],[26.4847,44.3205,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.4120,44.1225,49.1676],[20.5084,43.0657,49.1676],[20.6521,42.7577,51.2117],[23.5000,43.7942,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.5084,43.0657,49.1676],[17.8325,41.5207,49.1676],[18.0274,41.2423,51.2117],[20.6521,42.7577,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[17.8325,41.5207,49.1676],[15.4654,39.5346,49.1676],[15.7058,39.2942,51.2117],[18.0274,41.2423,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[15.4654,39.5346,49.1676],[13.4793,37.1675,49.1676],[13.7577,36.9726,51.2117],[15.7058,39.2942,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[13.4793,37.1675,49.1676],[11.9343,34.4916,49.1676],[12.2423,34.3479,51.2117],[13.7577,36.9726,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[11.9343,34.4916,49.1676],[10.8775,31.5880,49.1676],[11.2058,31.5000,51.2117],[12.2423,34.3479,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[10.8775,31.5880,49.1676],[10.3409,28.5450,49.1676],[10.6795,28.5153,51.2117],[11.2058,31.5000,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[10.3409,28.5450,49.1676],[10.3409,25.4550,49.1676],[10.6795,25.4847,51.2117],[10.6795,28.5153,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[10.3409,25.4550,49.1676],[10.8775,22.4120,49.1676],[11.2058,22.5000,51.2117],[10.6795,25.4847,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[10.8775,22.4120,49.1676],[11.9343,19.5084,49.1676],[12.2423,19.6521,51.2117],[11.2058,22.5000,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[11.9343,19.5084,49.1676],[13.4793,16.8325,49.1676],[13.7577,17.0274,51.2117],[12.2423,19.6521,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[13.4793,16.8325,49.1676],[15.4654,14.4654,49.1676],[15.7058,14.7058,51.2117],[13.7577,17.0274,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[15.4654,14.4654,49.1676],[17.8325,12.4793,49.1676],[18.0274,12.7577,51.2117],[15.7058,14.7058,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[17.8325,12.4793,49.1676],[20.5084,10.9343,49.1676],[20.6521,11.2423,51.2117],[18.0274,12.7577,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.5084,10.9343,49.1676],[23.4120,9.8775,49.1676],[23.5000,10.2058,51.2117],[20.6521,11.2423,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.4120,9.8775,49.1676],[26.4550,9.3409,49.1676],[26.4847,9.6795,51.2117],[23.5000,10.2058,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.4550,9.3409,49.1676],[29.5450,9.3409,49.1676],[29.5153,9.6795,51.2117],[26.4847,9.6795,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.5450,9.3409,49.1676],[32.5880,9.8775,49.1676],[32.5000,10.2058,51.2117],[29.5153,9.6795,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.5880,9.8775,49.1676],[35.4916,10.9343,49.1676],[35.3479,11.2423,51.2117],[32.5000,10.2058,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.4916,10.9343,49.1676],[38.1675,12.4793,49.1676],[37.9726,12.7577,51.2117],[35.3479,11.2423,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[38.1675,12.4793,49.1676],[40.5346,14.4654,49.1676],[40.2942,14.7058,51.2117],[37.9726,12.7577,51.2117]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[40.2942,14.7058,51.2117],[42.2423,17.0274,51.2117],[41.8555,17.2983,53.2085],[39.9603,15.0397,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[42.2423,17.0274,51.2117],[43.7577,19.6521,51.2117],[43.3297,19.8516,53.2085],[41.8555,17.2983,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[43.7577,19.6521,51.2117],[44.7942,22.5000,51.2117],[44.3381,22.6222,53.2085],[43.3297,19.8516,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[44.7942,22.5000,51.2117],[45.3205,25.4847,51.2117],[44.8501,25.5258,53.2085],[44.3381,22.6222,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[45.3205,25.4847,51.2117],[45.3205,28.5153,51.2117],[44.8501,28.4742,53.2085],[44.8501,25.5258,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[45.3205,28.5153,51.2117],[44.7942,31.5000,51.2117],[44.3381,31.3778,53.2085],[44.8501,28.4742,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[44.7942,31.5000,51.2117],[43.7577,34.3479,51.2117],[43.3297,34.1484,53.2085],[44.3381,31.3778,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[43.7577,34.3479,51.2117],[42.2423,36.9726,51.2117],[41.8555,36.7017,53.2085],[43.3297,34.1484,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[42.2423,36.9726,51.2117],[40.2942,39.2942,51.2117],[39.9603,38.9603,53.2085],[41.8555,36.7017,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[40.2942,39.2942,51.2117],[37.9726,41.2423,51.2117],[37.7017,40.8555,53.2085],[39.9603,38.9603,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[37.9726,41.2423,51.2117],[35.3479,42.7577,51.2117],[35.1484,42.3297,53.2085],[37.7017,40.8555,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.3479,42.7577,51.2117],[32.5000,43.7942,51.2117],[32.3778,43.3381,53.2085],[35.1484,42.3297,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.5000,43.7942,51.2117],[29.5153,44.3205,51.2117],[29.4742,43.8501,53.2085],[32.3778,43.3381,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.5153,44.3205,51.2117],[26.4847,44.3205,51.2117],[26.5258,43.8501,53.2085],[29.4742,43.8501,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.4847,44.3205,51.2117],[23.5000,43.7942,51.2117],[23.6222,43.3381,53.2085],[26.5258,43.8501,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.5000,43.7942,51.2117],[20.6521,42.7577,51.2117],[20.8516,42.3297,53.2085],[23.6222,43.3381,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.6521,42.7577,51.2117],[18.0274,41.2423,51.2117],[18.2983,40.8555,53.2085],[20.8516,42.3297,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[18.0274,41.2423,51.2117],[15.7058,39.2942,51.2117],[16.0397,38.9603,53.2085],[18.2983,40.8555,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[15.7058,39.2942,51.2117],[13.7577,36.9726,51.2117],[14.1445,36.7017,53.2085],[16.0397,38.9603,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[13.7577,36.9726,51.2117],[12.2423,34.3479,51.2117],[12.6703,34.1484,53.2085],[14.1445,36.7017,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[12.2423,34.3479,51.2117],[11.2058,31.5000,51.2117],[11.6619,31.3778,53.2085],[12.6703,34.1484,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[11.2058,31.5000,51.2117],[10.6795,28.5153,51.2117],[11.1499,28.4742,53.2085],[11.6619,31.3778,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[10.6795,28.5153,51.2117],[10.6795,25.4847,51.2117],[11.1499,25.5258,53.2085],[11.1499,28.4742,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[10.6795,25.4847,51.2117],[11.2058,22.5000,51.2117],[11.6619,22.6222,53.2085],[11.1499,25.5258,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[11.2058,22.5000,51.2117],[12.2423,19.6521,51.2117],[12.6703,19.8516,53.2085],[11.6619,22.6222,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[12.2423,19.6521,51.2117],[13.7577,17.0274,51.2117],[14.1445,17.2983,53.2085],[12.6703,19.8516,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[13.7577,17.0274,51.2117],[15.7058,14.7058,51.2117],[16.0397,15.0397,53.2085],[14.1445,17.2983,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[15.7058,14.7058,51.2117],[18.0274,12.7577,51.2117],[18.2983,13.1445,53.2085],[16.0397,15.0397,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[18.0274,12.7577,51.2117],[20.6521,11.2423,51.2117],[20.8516,11.6703,53.2085],[18.2983,13.1445,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.6521,11.2423,51.2117],[23.5000,10.2058,51.2117],[23.6222,10.6619,53.2085],[20.8516,11.6703,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.5000,10.2058,51.2117],[26.4847,9.6795,51.2117],[26.5258,10.1499,53.2085],[23.6222,10.6619,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.4847,9.6795,51.2117],[29.5153,9.6795,51.2117],[29.4742,10.1499,53.2085],[26.5258,10.1499,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.5153,9.6795,51.2117],[32.5000,10.2058,51.2117],[32.3778,10.6619,53.2085],[29.4742,10.1499,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.5000,10.2058,51.2117],[35.3479,11.2423,51.2117],[35.1484,11.6703,53.2085],[32.3778,10.6619,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.3479,11.2423,51.2117],[37.9726,12.7577,51.2117],[37.7017,13.1445,53.2085],[35.1484,11.6703,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[37.9726,12.7577,51.2117],[40.2942,14.7058,51.2117],[39.9603,15.0397,53.2085],[37.7017,13.1445,53.2085]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[39.9603,15.0397,53.2085],[41.8555,17.2983,53.2085],[41.3633,17.6429,55.1428],[39.5354,15.4646,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[41.8555,17.2983,53.2085],[43.3297,19.8516,53.2085],[42.7851,20.1056,55.1428],[41.3633,17.6429,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[43.3297,19.8516,53.2085],[44.3381,22.6222,53.2085],[43.7577,22.7777,55.1428],[42.7851,20.1056,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[44.3381,22.6222,53.2085],[44.8501,25.5258,53.2085],[44.2515,25.5782,55.1428],[43.7577,22.7777,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[44.8501,25.5258,53.2085],[44.8501,28.4742,53.2085],[44.2515,28.4218,55.1428],[44.2515,25.5782,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[44.8501,28.4742,53.2085],[44.3381,31.3778,53.2085],[43.7577,31.2223,55.1428],[44.2515,28.4218,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[44.3381,31.3778,53.2085],[43.3297,34.1484,53.2085],[42.7851,33.8944,55.1428],[43.7577,31.2223,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[43.3297,34.1484,53.2085],[41.8555,36.7017,53.2085],[41.3633,36.3571,55.1428],[42.7851,33.8944,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[41.8555,36.7017,53.2085],[39.9603,38.9603,53.2085],[39.5354,38.5354,55.1428],[41.3633,36.3571,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[39.9603,38.9603,53.2085],[37.7017,40.8555,53.2085],[37.3571,40.3633,55.1428],[39.5354,38.5354,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[37.7017,40.8555,53.2085],[35.1484,42.3297,53.2085],[34.8944,41.7851,55.1428],[37.3571,40.3633,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.1484,42.3297,53.2085],[32.3778,43.3381,53.2085],[32.2223,42.7577,55.1428],[34.8944,41.7851,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.3778,43.3381,53.2085],[29.4742,43.8501,53.2085],[29.4218,43.2515,55.1428],[32.2223,42.7577,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.4742,43.8501,53.2085],[26.5258,43.8501,53.2085],[26.5782,43.2515,55.1428],[29.4218,43.2515,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.5258,43.8501,53.2085],[23.6222,43.3381,53.2085],[23.7777,42.7577,55.1428],[26.5782,43.2515,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.6222,43.3381,53.2085],[20.8516,42.3297,53.2085],[21.1056,41.7851,55.1428],[23.7777,42.7577,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.8516,42.3297,53.2085],[18.2983,40.8555,53.2085],[18.6429,40.3633,55.1428],[21.1056,41.7851,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[18.2983,40.8555,53.2085],[16.0397,38.9603,53.2085],[16.4646,38.5354,55.1428],[18.6429,40.3633,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[16.0397,38.9603,53.2085],[14.1445,36.7017,53.2085],[14.6367,36.3571,55.1428],[16.4646,38.5354,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[14.1445,36.7017,53.2085],[12.6703,34.1484,53.2085],[13.2149,33.8944,55.1428],[14.6367,36.3571,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[12.6703,34.1484,53.2085],[11.6619,31.3778,53.2085],[12.2423,31.2223,55.1428],[13.2149,33.8944,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[11.6619,31.3778,53.2085],[11.1499,28.4742,53.2085],[11.7485,28.4218,55.1428],[12.2423,31.2223,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[11.1499,28.4742,53.2085],[11.1499,25.5258,53.2085],[11.7485,25.5782,55.1428],[11.7485,28.4218,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[11.1499,25.5258,53.2085],[11.6619,22.6222,53.2085],[12.2423,22.7777,55.1428],[11.7485,25.5782,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[11.6619,22.6222,53.2085],[12.6703,19.8516,53.2085],[13.2149,20.1056,55.1428],[12.2423,22.7777,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[12.6703,19.8516,53.2085],[14.1445,17.2983,53.2085],[14.6367,17.6429,55.1428],[13.2149,20.1056,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[14.1445,17.2983,53.2085],[16.0397,15.0397,53.2085],[16.4646,15.4646,55.1428],[14.6367,17.6429,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[16.0397,15.0397,53.2085],[18.2983,13.1445,53.2085],[18.6429,13.6367,55.1428],[16.4646,15.4646,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[18.2983,13.1445,53.2085],[20.8516,11.6703,53.2085],[21.1056,12.2149,55.1428],[18.6429,13.6367,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.8516,11.6703,53.2085],[23.6222,10.6619,53.2085],[23.7777,11.2423,55.1428],[21.1056,12.2149,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.6222,10.6619,53.2085],[26.5258,10.1499,53.2085],[26.5782,10.7485,55.1428],[23.7777,11.2423,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.5258,10.1499,53.2085],[29.4742,10.1499,53.2085],[29.4218,10.7485,55.1428],[26.5782,10.7485,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.4742,10.1499,53.2085],[32.3778,10.6619,53.2085],[32.2223,11.2423,55.1428],[29.4218,10.7485,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.3778,10.6619,53.2085],[35.1484,11.6703,53.2085],[34.8944,12.2149,55.1428],[32.2223,11.2423,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.1484,11.6703,53.2085],[37.7017,13.1445,53.2085],[37.3571,13.6367,55.1428],[34.8944,12.2149,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[37.7017,13.1445,53.2085],[39.9603,15.0397,53.2085],[39.5354,15.4646,55.1428],[37.3571,13.6367,55.1428]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[39.5354,15.4646,55.1428],[41.3633,17.6429,55.1428],[40.7693,18.0588,57.0000],[39.0227,15.9773,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[41.3633,17.6429,55.1428],[42.7851,20.1056,55.1428],[42.1279,20.4120,57.0000],[40.7693,18.0588,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[42.7851,20.1056,55.1428],[43.7577,22.7777,55.1428],[43.0573,22.9654,57.0000],[42.1279,20.4120,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[43.7577,22.7777,55.1428],[44.2515,25.5782,55.1428],[43.5291,25.6414,57.0000],[43.0573,22.9654,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[44.2515,25.5782,55.1428],[44.2515,28.4218,55.1428],[43.5291,28.3586,57.0000],[43.5291,25.6414,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[44.2515,28.4218,55.1428],[43.7577,31.2223,55.1428],[43.0573,31.0346,57.0000],[43.5291,28.3586,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[43.7577,31.2223,55.1428],[42.7851,33.8944,55.1428],[42.1279,33.5880,57.0000],[43.0573,31.0346,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[42.7851,33.8944,55.1428],[41.3633,36.3571,55.1428],[40.7693,35.9412,57.0000],[42.1279,33.5880,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[41.3633,36.3571,55.1428],[39.5354,38.5354,55.1428],[39.0227,38.0227,57.0000],[40.7693,35.9412,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[39.5354,38.5354,55.1428],[37.3571,40.3633,55.1428],[36.9412,39.7693,57.0000],[39.0227,38.0227,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[37.3571,40.3633,55.1428],[34.8944,41.7851,55.1428],[34.5880,41.1279,57.0000],[36.9412,39.7693,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[34.8944,41.7851,55.1428],[32.2223,42.7577,55.1428],[32.0346,42.0573,57.0000],[34.5880,41.1279,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.2223,42.7577,55.1428],[29.4218,43.2515,55.1428],[29.3586,42.5291,57.0000],[32.0346,42.0573,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.4218,43.2515,55.1428],[26.5782,43.2515,55.1428],[26.6414,42.5291,57.0000],[29.3586,42.5291,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.5782,43.2515,55.1428],[23.7777,42.7577,55.1428],[23.9654,42.0573,57.0000],[26.6414,42.5291,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.7777,42.7577,55.1428],[21.1056,41.7851,55.1428],[21.4120,41.1279,57.0000],[23.9654,42.0573,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[21.1056,41.7851,55.1428],[18.6429,40.3633,55.1428],[19.0588,39.7693,57.0000],[21.4120,41.1279,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[18.6429,40.3633,55.1428],[16.4646,38.5354,55.1428],[16.9773,38.0227,57.0000],[19.0588,39.7693,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[16.4646,38.5354,55.1428],[14.6367,36.3571,55.1428],[15.2307,35.9412,57.0000],[16.9773,38.0227,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[14.6367,36.3571,55.1428],[13.2149,33.8944,55.1428],[13.8721,33.5880,57.0000],[15.2307,35.9412,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[13.2149,33.8944,55.1428],[12.2423,31.2223,55.1428],[12.9427,31.0346,57.0000],[13.8721,33.5880,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[12.2423,31.2223,55.1428],[11.7485,28.4218,55.1428],[12.4709,28.3586,57.0000],[12.9427,31.0346,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[11.7485,28.4218,55.1428],[11.7485,25.5782,55.1428],[12.4709,25.6414,57.0000],[12.4709,28.3586,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[11.7485,25.5782,55.1428],[12.2423,22.7777,55.1428],[12.9427,22.9654,57.0000],[12.4709,25.6414,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[12.2423,22.7777,55.1428],[13.2149,20.1056,55.1428],[13.8721,20.4120,57.0000],[12.9427,22.9654,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[13.2149,20.1056,55.1428],[14.6367,17.6429,55.1428],[15.2307,18.0588,57.0000],[13.8721,20.4120,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[14.6367,17.6429,55.1428],[16.4646,15.4646,55.1428],[16.9773,15.9773,57.0000],[15.2307,18.0588,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[16.4646,15.4646,55.1428],[18.6429,13.6367,55.1428],[19.0588,14.2307,57.0000],[16.9773,15.9773,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[18.6429,13.6367,55.1428],[21.1056,12.2149,55.1428],[21.4120,12.8721,57.0000],[19.0588,14.2307,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[21.1056,12.2149,55.1428],[23.7777,11.2423,55.1428],[23.9654,11.9427,57.0000],[21.4120,12.8721,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.7777,11.2423,55.1428],[26.5782,10.7485,55.1428],[26.6414,11.4709,57.0000],[23.9654,11.9427,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.5782,10.7485,55.1428],[29.4218,10.7485,55.1428],[29.3586,11.4709,57.0000],[26.6414,11.4709,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.4218,10.7485,55.1428],[32.2223,11.2423,55.1428],[32.0346,11.9427,57.0000],[29.3586,11.4709,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.2223,11.2423,55.1428],[34.8944,12.2149,55.1428],[34.5880,12.8721,57.0000],[32.0346,11.9427,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[34.8944,12.2149,55.1428],[37.3571,13.6367,55.1428],[36.9412,14.2307,57.0000],[34.5880,12.8721,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[37.3571,13.6367,55.1428],[39.5354,15.4646,55.1428],[39.0227,15.9773,57.0000],[36.9412,14.2307,57.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[39.0227,15.9773,57.0000],[40.7693,18.0588,57.0000],[40.0782,18.5428,58.7658],[38.4261,16.5739,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[40.7693,18.0588,57.0000],[42.1279,20.4120,57.0000],[41.3633,20.7686,58.7658],[40.0782,18.5428,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[42.1279,20.4120,57.0000],[43.0573,22.9654,57.0000],[42.2423,23.1838,58.7658],[41.3633,20.7686,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[43.0573,22.9654,57.0000],[43.5291,25.6414,57.0000],[42.6886,25.7149,58.7658],[42.2423,23.1838,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[43.5291,25.6414,57.0000],[43.5291,28.3586,57.0000],[42.6886,28.2851,58.7658],[42.6886,25.7149,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[43.5291,28.3586,57.0000],[43.0573,31.0346,57.0000],[42.2423,30.8162,58.7658],[42.6886,28.2851,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[43.0573,31.0346,57.0000],[42.1279,33.5880,57.0000],[41.3633,33.2314,58.7658],[42.2423,30.8162,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[42.1279,33.5880,57.0000],[40.7693,35.9412,57.0000],[40.0782,35.4572,58.7658],[41.3633,33.2314,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[40.7693,35.9412,57.0000],[39.0227,38.0227,57.0000],[38.4261,37.4261,58.7658],[40.0782,35.4572,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[39.0227,38.0227,57.0000],[36.9412,39.7693,57.0000],[36.4572,39.0782,58.7658],[38.4261,37.4261,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[36.9412,39.7693,57.0000],[34.5880,41.1279,57.0000],[34.2314,40.3633,58.7658],[36.4572,39.0782,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[34.5880,41.1279,57.0000],[32.0346,42.0573,57.0000],[31.8162,41.2423,58.7658],[34.2314,40.3633,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.0346,42.0573,57.0000],[29.3586,42.5291,57.0000],[29.2851,41.6886,58.7658],[31.8162,41.2423,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.3586,42.5291,57.0000],[26.6414,42.5291,57.0000],[26.7149,41.6886,58.7658],[29.2851,41.6886,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.6414,42.5291,57.0000],[23.9654,42.0573,57.0000],[24.1838,41.2423,58.7658],[26.7149,41.6886,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.9654,42.0573,57.0000],[21.4120,41.1279,57.0000],[21.7686,40.3633,58.7658],[24.1838,41.2423,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[21.4120,41.1279,57.0000],[19.0588,39.7693,57.0000],[19.5428,39.0782,58.7658],[21.7686,40.3633,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[19.0588,39.7693,57.0000],[16.9773,38.0227,57.0000],[17.5739,37.4261,58.7658],[19.5428,39.0782,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[16.9773,38.0227,57.0000],[15.2307,35.9412,57.0000],[15.9218,35.4572,58.7658],[17.5739,37.4261,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[15.2307,35.9412,57.0000],[13.8721,33.5880,57.0000],[14.6367,33.2314,58.7658],[15.9218,35.4572,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[13.8721,33.5880,57.0000],[12.9427,31.0346,57.0000],[13.7577,30.8162,58.7658],[14.6367,33.2314,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[12.9427,31.0346,57.0000],[12.4709,28.3586,57.0000],[13.3114,28.2851,58.7658],[13.7577,30.8162,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[12.4709,28.3586,57.0000],[12.4709,25.6414,57.0000],[13.3114,25.7149,58.7658],[13.3114,28.2851,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[12.4709,25.6414,57.0000],[12.9427,22.9654,57.0000],[13.7577,23.1838,58.7658],[13.3114,25.7149,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[12.9427,22.9654,57.0000],[13.8721,20.4120,57.0000],[14.6367,20.7686,58.7658],[13.7577,23.1838,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[13.8721,20.4120,57.0000],[15.2307,18.0588,57.0000],[15.9218,18.5428,58.7658],[14.6367,20.7686,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[15.2307,18.0588,57.0000],[16.9773,15.9773,57.0000],[17.5739,16.5739,58.7658],[15.9218,18.5428,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[16.9773,15.9773,57.0000],[19.0588,14.2307,57.0000],[19.5428,14.9218,58.7658],[17.5739,16.5739,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[19.0588,14.2307,57.0000],[21.4120,12.8721,57.0000],[21.7686,13.6367,58.7658],[19.5428,14.9218,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[21.4120,12.8721,57.0000],[23.9654,11.9427,57.0000],[24.1838,12.7577,58.7658],[21.7686,13.6367,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.9654,11.9427,57.0000],[26.6414,11.4709,57.0000],[26.7149,12.3114,58.7658],[24.1838,12.7577,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.6414,11.4709,57.0000],[29.3586,11.4709,57.0000],[29.2851,12.3114,58.7658],[26.7149,12.3114,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.3586,11.4709,57.0000],[32.0346,11.9427,57.0000],[31.8162,12.7577,58.7658],[29.2851,12.3114,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.0346,11.9427,57.0000],[34.5880,12.8721,57.0000],[34.2314,13.6367,58.7658],[31.8162,12.7577,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[34.5880,12.8721,57.0000],[36.9412,14.2307,57.0000],[36.4572,14.9218,58.7658],[34.2314,13.6367,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[36.9412,14.2307,57.0000],[39.0227,15.9773,57.0000],[38.4261,16.5739,58.7658],[36.4572,14.9218,58.7658]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[38.4261,16.5739,58.7658],[40.0782,18.5428,58.7658],[39.2951,19.0911,60.4269],[37.7502,17.2498,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[40.0782,18.5428,58.7658],[41.3633,20.7686,58.7658],[40.4969,21.1726,60.4269],[39.2951,19.0911,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[41.3633,20.7686,58.7658],[42.2423,23.1838,58.7658],[41.3190,23.4312,60.4269],[40.4969,21.1726,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[42.2423,23.1838,58.7658],[42.6886,25.7149,58.7658],[41.7363,25.7982,60.4269],[41.3190,23.4312,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[42.6886,25.7149,58.7658],[42.6886,28.2851,58.7658],[41.7363,28.2018,60.4269],[41.7363,25.7982,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[42.6886,28.2851,58.7658],[42.2423,30.8162,58.7658],[41.3190,30.5688,60.4269],[41.7363,28.2018,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[42.2423,30.8162,58.7658],[41.3633,33.2314,58.7658],[40.4969,32.8274,60.4269],[41.3190,30.5688,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[41.3633,33.2314,58.7658],[40.0782,35.4572,58.7658],[39.2951,34.9089,60.4269],[40.4969,32.8274,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[40.0782,35.4572,58.7658],[38.4261,37.4261,58.7658],[37.7502,36.7502,60.4269],[39.2951,34.9089,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[38.4261,37.4261,58.7658],[36.4572,39.0782,58.7658],[35.9089,38.2951,60.4269],[37.7502,36.7502,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[36.4572,39.0782,58.7658],[34.2314,40.3633,58.7658],[33.8274,39.4969,60.4269],[35.9089,38.2951,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[34.2314,40.3633,58.7658],[31.8162,41.2423,58.7658],[31.5688,40.3190,60.4269],[33.8274,39.4969,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.8162,41.2423,58.7658],[29.2851,41.6886,58.7658],[29.2018,40.7363,60.4269],[31.5688,40.3190,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.2851,41.6886,58.7658],[26.7149,41.6886,58.7658],[26.7982,40.7363,60.4269],[29.2018,40.7363,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.7149,41.6886,58.7658],[24.1838,41.2423,58.7658],[24.4312,40.3190,60.4269],[26.7982,40.7363,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.1838,41.2423,58.7658],[21.7686,40.3633,58.7658],[22.1726,39.4969,60.4269],[24.4312,40.3190,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[21.7686,40.3633,58.7658],[19.5428,39.0782,58.7658],[20.0911,38.2951,60.4269],[22.1726,39.4969,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[19.5428,39.0782,58.7658],[17.5739,37.4261,58.7658],[18.2498,36.7502,60.4269],[20.0911,38.2951,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[17.5739,37.4261,58.7658],[15.9218,35.4572,58.7658],[16.7049,34.9089,60.4269],[18.2498,36.7502,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[15.9218,35.4572,58.7658],[14.6367,33.2314,58.7658],[15.5031,32.8274,60.4269],[16.7049,34.9089,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[14.6367,33.2314,58.7658],[13.7577,30.8162,58.7658],[14.6810,30.5688,60.4269],[15.5031,32.8274,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[13.7577,30.8162,58.7658],[13.3114,28.2851,58.7658],[14.2637,28.2018,60.4269],[14.6810,30.5688,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[13.3114,28.2851,58.7658],[13.3114,25.7149,58.7658],[14.2637,25.7982,60.4269],[14.2637,28.2018,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[13.3114,25.7149,58.7658],[13.7577,23.1838,58.7658],[14.6810,23.4312,60.4269],[14.2637,25.7982,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[13.7577,23.1838,58.7658],[14.6367,20.7686,58.7658],[15.5031,21.1726,60.4269],[14.6810,23.4312,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[14.6367,20.7686,58.7658],[15.9218,18.5428,58.7658],[16.7049,19.0911,60.4269],[15.5031,21.1726,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[15.9218,18.5428,58.7658],[17.5739,16.5739,58.7658],[18.2498,17.2498,60.4269],[16.7049,19.0911,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[17.5739,16.5739,58.7658],[19.5428,14.9218,58.7658],[20.0911,15.7049,60.4269],[18.2498,17.2498,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[19.5428,14.9218,58.7658],[21.7686,13.6367,58.7658],[22.1726,14.5031,60.4269],[20.0911,15.7049,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[21.7686,13.6367,58.7658],[24.1838,12.7577,58.7658],[24.4312,13.6810,60.4269],[22.1726,14.5031,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.1838,12.7577,58.7658],[26.7149,12.3114,58.7658],[26.7982,13.2637,60.4269],[24.4312,13.6810,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.7149,12.3114,58.7658],[29.2851,12.3114,58.7658],[29.2018,13.2637,60.4269],[26.7982,13.2637,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.2851,12.3114,58.7658],[31.8162,12.7577,58.7658],[31.5688,13.6810,60.4269],[29.2018,13.2637,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.8162,12.7577,58.7658],[34.2314,13.6367,58.7658],[33.8274,14.5031,60.4269],[31.5688,13.6810,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[34.2314,13.6367,58.7658],[36.4572,14.9218,58.7658],[35.9089,15.7049,60.4269],[33.8274,14.5031,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[36.4572,14.9218,58.7658],[38.4261,16.5739,58.7658],[37.7502,17.2498,60.4269],[35.9089,15.7049,60.4269]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[37.7502,17.2498,60.4269],[39.2951,19.0911,60.4269],[38.4261,19.6996,61.9706],[37.0000,18.0000,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[39.2951,19.0911,60.4269],[40.4969,21.1726,60.4269],[39.5354,21.6209,61.9706],[38.4261,19.6996,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[40.4969,21.1726,60.4269],[41.3190,23.4312,60.4269],[40.2942,23.7058,61.9706],[39.5354,21.6209,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[41.3190,23.4312,60.4269],[41.7363,25.7982,60.4269],[40.6795,25.8907,61.9706],[40.2942,23.7058,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[41.7363,25.7982,60.4269],[41.7363,28.2018,60.4269],[40.6795,28.1093,61.9706],[40.6795,25.8907,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[41.7363,28.2018,60.4269],[41.3190,30.5688,60.4269],[40.2942,30.2942,61.9706],[40.6795,28.1093,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[41.3190,30.5688,60.4269],[40.4969,32.8274,60.4269],[39.5354,32.3791,61.9706],[40.2942,30.2942,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[40.4969,32.8274,60.4269],[39.2951,34.9089,60.4269],[38.4261,34.3004,61.9706],[39.5354,32.3791,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[39.2951,34.9089,60.4269],[37.7502,36.7502,60.4269],[37.0000,36.0000,61.9706],[38.4261,34.3004,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[37.7502,36.7502,60.4269],[35.9089,38.2951,60.4269],[35.3004,37.4261,61.9706],[37.0000,36.0000,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.9089,38.2951,60.4269],[33.8274,39.4969,60.4269],[33.3791,38.5354,61.9706],[35.3004,37.4261,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[33.8274,39.4969,60.4269],[31.5688,40.3190,60.4269],[31.2942,39.2942,61.9706],[33.3791,38.5354,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.5688,40.3190,60.4269],[29.2018,40.7363,60.4269],[29.1093,39.6795,61.9706],[31.2942,39.2942,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.2018,40.7363,60.4269],[26.7982,40.7363,60.4269],[26.8907,39.6795,61.9706],[29.1093,39.6795,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.7982,40.7363,60.4269],[24.4312,40.3190,60.4269],[24.7058,39.2942,61.9706],[26.8907,39.6795,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.4312,40.3190,60.4269],[22.1726,39.4969,60.4269],[22.6209,38.5354,61.9706],[24.7058,39.2942,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[22.1726,39.4969,60.4269],[20.0911,38.2951,60.4269],[20.6996,37.4261,61.9706],[22.6209,38.5354,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.0911,38.2951,60.4269],[18.2498,36.7502,60.4269],[19.0000,36.0000,61.9706],[20.6996,37.4261,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[18.2498,36.7502,60.4269],[16.7049,34.9089,60.4269],[17.5739,34.3004,61.9706],[19.0000,36.0000,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[16.7049,34.9089,60.4269],[15.5031,32.8274,60.4269],[16.4646,32.3791,61.9706],[17.5739,34.3004,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[15.5031,32.8274,60.4269],[14.6810,30.5688,60.4269],[15.7058,30.2942,61.9706],[16.4646,32.3791,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[14.6810,30.5688,60.4269],[14.2637,28.2018,60.4269],[15.3205,28.1093,61.9706],[15.7058,30.2942,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[14.2637,28.2018,60.4269],[14.2637,25.7982,60.4269],[15.3205,25.8907,61.9706],[15.3205,28.1093,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[14.2637,25.7982,60.4269],[14.6810,23.4312,60.4269],[15.7058,23.7058,61.9706],[15.3205,25.8907,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[14.6810,23.4312,60.4269],[15.5031,21.1726,60.4269],[16.4646,21.6209,61.9706],[15.7058,23.7058,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[15.5031,21.1726,60.4269],[16.7049,19.0911,60.4269],[17.5739,19.6996,61.9706],[16.4646,21.6209,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[16.7049,19.0911,60.4269],[18.2498,17.2498,60.4269],[19.0000,18.0000,61.9706],[17.5739,19.6996,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[18.2498,17.2498,60.4269],[20.0911,15.7049,60.4269],[20.6996,16.5739,61.9706],[19.0000,18.0000,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.0911,15.7049,60.4269],[22.1726,14.5031,60.4269],[22.6209,15.4646,61.9706],[20.6996,16.5739,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[22.1726,14.5031,60.4269],[24.4312,13.6810,60.4269],[24.7058,14.7058,61.9706],[22.6209,15.4646,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.4312,13.6810,60.4269],[26.7982,13.2637,60.4269],[26.8907,14.3205,61.9706],[24.7058,14.7058,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.7982,13.2637,60.4269],[29.2018,13.2637,60.4269],[29.1093,14.3205,61.9706],[26.8907,14.3205,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.2018,13.2637,60.4269],[31.5688,13.6810,60.4269],[31.2942,14.7058,61.9706],[29.1093,14.3205,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.5688,13.6810,60.4269],[33.8274,14.5031,60.4269],[33.3791,15.4646,61.9706],[31.2942,14.7058,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[33.8274,14.5031,60.4269],[35.9089,15.7049,60.4269],[35.3004,16.5739,61.9706],[33.3791,15.4646,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.9089,15.7049,60.4269],[37.7502,17.2498,60.4269],[37.0000,18.0000,61.9706],[35.3004,16.5739,61.9706]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[37.0000,18.0000,61.9706],[38.4261,19.6996,61.9706],[37.4777,20.3636,63.3851],[36.1814,18.8186,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[38.4261,19.6996,61.9706],[39.5354,21.6209,61.9706],[38.4861,22.1102,63.3851],[37.4777,20.3636,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[39.5354,21.6209,61.9706],[40.2942,23.7058,61.9706],[39.1759,24.0054,63.3851],[38.4861,22.1102,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[40.2942,23.7058,61.9706],[40.6795,25.8907,61.9706],[39.5261,25.9916,63.3851],[39.1759,24.0054,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[40.6795,25.8907,61.9706],[40.6795,28.1093,61.9706],[39.5261,28.0084,63.3851],[39.5261,25.9916,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[40.6795,28.1093,61.9706],[40.2942,30.2942,61.9706],[39.1759,29.9946,63.3851],[39.5261,28.0084,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[40.2942,30.2942,61.9706],[39.5354,32.3791,61.9706],[38.4861,31.8898,63.3851],[39.1759,29.9946,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[39.5354,32.3791,61.9706],[38.4261,34.3004,61.9706],[37.4777,33.6364,63.3851],[38.4861,31.8898,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[38.4261,34.3004,61.9706],[37.0000,36.0000,61.9706],[36.1814,35.1814,63.3851],[37.4777,33.6364,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[37.0000,36.0000,61.9706],[35.3004,37.4261,61.9706],[34.6364,36.4777,63.3851],[36.1814,35.1814,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.3004,37.4261,61.9706],[33.3791,38.5354,61.9706],[32.8898,37.4861,63.3851],[34.6364,36.4777,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[33.3791,38.5354,61.9706],[31.2942,39.2942,61.9706],[30.9946,38.1759,63.3851],[32.8898,37.4861,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.2942,39.2942,61.9706],[29.1093,39.6795,61.9706],[29.0084,38.5261,63.3851],[30.9946,38.1759,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.1093,39.6795,61.9706],[26.8907,39.6795,61.9706],[26.9916,38.5261,63.3851],[29.0084,38.5261,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.8907,39.6795,61.9706],[24.7058,39.2942,61.9706],[25.0054,38.1759,63.3851],[26.9916,38.5261,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.7058,39.2942,61.9706],[22.6209,38.5354,61.9706],[23.1102,37.4861,63.3851],[25.0054,38.1759,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[22.6209,38.5354,61.9706],[20.6996,37.4261,61.9706],[21.3636,36.4777,63.3851],[23.1102,37.4861,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.6996,37.4261,61.9706],[19.0000,36.0000,61.9706],[19.8186,35.1814,63.3851],[21.3636,36.4777,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[19.0000,36.0000,61.9706],[17.5739,34.3004,61.9706],[18.5223,33.6364,63.3851],[19.8186,35.1814,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[17.5739,34.3004,61.9706],[16.4646,32.3791,61.9706],[17.5139,31.8898,63.3851],[18.5223,33.6364,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[16.4646,32.3791,61.9706],[15.7058,30.2942,61.9706],[16.8241,29.9946,63.3851],[17.5139,31.8898,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[15.7058,30.2942,61.9706],[15.3205,28.1093,61.9706],[16.4739,28.0084,63.3851],[16.8241,29.9946,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[15.3205,28.1093,61.9706],[15.3205,25.8907,61.9706],[16.4739,25.9916,63.3851],[16.4739,28.0084,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[15.3205,25.8907,61.9706],[15.7058,23.7058,61.9706],[16.8241,24.0054,63.3851],[16.4739,25.9916,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[15.7058,23.7058,61.9706],[16.4646,21.6209,61.9706],[17.5139,22.1102,63.3851],[16.8241,24.0054,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[16.4646,21.6209,61.9706],[17.5739,19.6996,61.9706],[18.5223,20.3636,63.3851],[17.5139,22.1102,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[17.5739,19.6996,61.9706],[19.0000,18.0000,61.9706],[19.8186,18.8186,63.3851],[18.5223,20.3636,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[19.0000,18.0000,61.9706],[20.6996,16.5739,61.9706],[21.3636,17.5223,63.3851],[19.8186,18.8186,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.6996,16.5739,61.9706],[22.6209,15.4646,61.9706],[23.1102,16.5139,63.3851],[21.3636,17.5223,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[22.6209,15.4646,61.9706],[24.7058,14.7058,61.9706],[25.0054,15.8241,63.3851],[23.1102,16.5139,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.7058,14.7058,61.9706],[26.8907,14.3205,61.9706],[26.9916,15.4739,63.3851],[25.0054,15.8241,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.8907,14.3205,61.9706],[29.1093,14.3205,61.9706],[29.0084,15.4739,63.3851],[26.9916,15.4739,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.1093,14.3205,61.9706],[31.2942,14.7058,61.9706],[30.9946,15.8241,63.3851],[29.0084,15.4739,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.2942,14.7058,61.9706],[33.3791,15.4646,61.9706],[32.8898,16.5139,63.3851],[30.9946,15.8241,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[33.3791,15.4646,61.9706],[35.3004,16.5739,61.9706],[34.6364,17.5223,63.3851],[32.8898,16.5139,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.3004,16.5739,61.9706],[37.0000,18.0000,61.9706],[36.1814,18.8186,63.3851],[34.6364,17.5223,63.3851]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[36.1814,18.8186,63.3851],[37.4777,20.3636,63.3851],[36.4572,21.0782,64.6596],[35.3004,19.6996,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[37.4777,20.3636,63.3851],[38.4861,22.1102,63.3851],[37.3571,22.6367,64.6596],[36.4572,21.0782,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[38.4861,22.1102,63.3851],[39.1759,24.0054,63.3851],[37.9726,24.3279,64.6596],[37.3571,22.6367,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[39.1759,24.0054,63.3851],[39.5261,25.9916,63.3851],[38.2851,26.1002,64.6596],[37.9726,24.3279,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[39.5261,25.9916,63.3851],[39.5261,28.0084,63.3851],[38.2851,27.8998,64.6596],[38.2851,26.1002,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[39.5261,28.0084,63.3851],[39.1759,29.9946,63.3851],[37.9726,29.6721,64.6596],[38.2851,27.8998,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[39.1759,29.9946,63.3851],[38.4861,31.8898,63.3851],[37.3571,31.3633,64.6596],[37.9726,29.6721,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[38.4861,31.8898,63.3851],[37.4777,33.6364,63.3851],[36.4572,32.9218,64.6596],[37.3571,31.3633,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[37.4777,33.6364,63.3851],[36.1814,35.1814,63.3851],[35.3004,34.3004,64.6596],[36.4572,32.9218,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[36.1814,35.1814,63.3851],[34.6364,36.4777,63.3851],[33.9218,35.4572,64.6596],[35.3004,34.3004,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[34.6364,36.4777,63.3851],[32.8898,37.4861,63.3851],[32.3633,36.3571,64.6596],[33.9218,35.4572,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.8898,37.4861,63.3851],[30.9946,38.1759,63.3851],[30.6721,36.9726,64.6596],[32.3633,36.3571,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[30.9946,38.1759,63.3851],[29.0084,38.5261,63.3851],[28.8998,37.2851,64.6596],[30.6721,36.9726,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.0084,38.5261,63.3851],[26.9916,38.5261,63.3851],[27.1002,37.2851,64.6596],[28.8998,37.2851,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.9916,38.5261,63.3851],[25.0054,38.1759,63.3851],[25.3279,36.9726,64.6596],[27.1002,37.2851,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[25.0054,38.1759,63.3851],[23.1102,37.4861,63.3851],[23.6367,36.3571,64.6596],[25.3279,36.9726,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.1102,37.4861,63.3851],[21.3636,36.4777,63.3851],[22.0782,35.4572,64.6596],[23.6367,36.3571,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[21.3636,36.4777,63.3851],[19.8186,35.1814,63.3851],[20.6996,34.3004,64.6596],[22.0782,35.4572,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[19.8186,35.1814,63.3851],[18.5223,33.6364,63.3851],[19.5428,32.9218,64.6596],[20.6996,34.3004,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[18.5223,33.6364,63.3851],[17.5139,31.8898,63.3851],[18.6429,31.3633,64.6596],[19.5428,32.9218,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[17.5139,31.8898,63.3851],[16.8241,29.9946,63.3851],[18.0274,29.6721,64.6596],[18.6429,31.3633,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[16.8241,29.9946,63.3851],[16.4739,28.0084,63.3851],[17.7149,27.8998,64.6596],[18.0274,29.6721,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[16.4739,28.0084,63.3851],[16.4739,25.9916,63.3851],[17.7149,26.1002,64.6596],[17.7149,27.8998,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[16.4739,25.9916,63.3851],[16.8241,24.0054,63.3851],[18.0274,24.3279,64.6596],[17.7149,26.1002,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[16.8241,24.0054,63.3851],[17.5139,22.1102,63.3851],[18.6429,22.6367,64.6596],[18.0274,24.3279,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[17.5139,22.1102,63.3851],[18.5223,20.3636,63.3851],[19.5428,21.0782,64.6596],[18.6429,22.6367,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[18.5223,20.3636,63.3851],[19.8186,18.8186,63.3851],[20.6996,19.6996,64.6596],[19.5428,21.0782,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[19.8186,18.8186,63.3851],[21.3636,17.5223,63.3851],[22.0782,18.5428,64.6596],[20.6996,19.6996,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[21.3636,17.5223,63.3851],[23.1102,16.5139,63.3851],[23.6367,17.6429,64.6596],[22.0782,18.5428,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.1102,16.5139,63.3851],[25.0054,15.8241,63.3851],[25.3279,17.0274,64.6596],[23.6367,17.6429,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[25.0054,15.8241,63.3851],[26.9916,15.4739,63.3851],[27.1002,16.7149,64.6596],[25.3279,17.0274,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.9916,15.4739,63.3851],[29.0084,15.4739,63.3851],[28.8998,16.7149,64.6596],[27.1002,16.7149,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.0084,15.4739,63.3851],[30.9946,15.8241,63.3851],[30.6721,17.0274,64.6596],[28.8998,16.7149,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[30.9946,15.8241,63.3851],[32.8898,16.5139,63.3851],[32.3633,17.6429,64.6596],[30.6721,17.0274,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.8898,16.5139,63.3851],[34.6364,17.5223,63.3851],[33.9218,18.5428,64.6596],[32.3633,17.6429,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[34.6364,17.5223,63.3851],[36.1814,18.8186,63.3851],[35.3004,19.6996,64.6596],[33.9218,18.5428,64.6596]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.3004,19.6996,64.6596],[36.4572,21.0782,64.6596],[35.3724,21.8378,65.7846],[34.3640,20.6360,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[36.4572,21.0782,64.6596],[37.3571,22.6367,64.6596],[36.1568,23.1964,65.7846],[35.3724,21.8378,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[37.3571,22.6367,64.6596],[37.9726,24.3279,64.6596],[36.6933,24.6706,65.7846],[36.1568,23.1964,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[37.9726,24.3279,64.6596],[38.2851,26.1002,64.6596],[36.9658,26.2156,65.7846],[36.6933,24.6706,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[38.2851,26.1002,64.6596],[38.2851,27.8998,64.6596],[36.9658,27.7844,65.7846],[36.9658,26.2156,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[38.2851,27.8998,64.6596],[37.9726,29.6721,64.6596],[36.6933,29.3294,65.7846],[36.9658,27.7844,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[37.9726,29.6721,64.6596],[37.3571,31.3633,64.6596],[36.1568,30.8036,65.7846],[36.6933,29.3294,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[37.3571,31.3633,64.6596],[36.4572,32.9218,64.6596],[35.3724,32.1622,65.7846],[36.1568,30.8036,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[36.4572,32.9218,64.6596],[35.3004,34.3004,64.6596],[34.3640,33.3640,65.7846],[35.3724,32.1622,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.3004,34.3004,64.6596],[33.9218,35.4572,64.6596],[33.1622,34.3724,65.7846],[34.3640,33.3640,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[33.9218,35.4572,64.6596],[32.3633,36.3571,64.6596],[31.8036,35.1568,65.7846],[33.1622,34.3724,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.3633,36.3571,64.6596],[30.6721,36.9726,64.6596],[30.3294,35.6933,65.7846],[31.8036,35.1568,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[30.6721,36.9726,64.6596],[28.8998,37.2851,64.6596],[28.7844,35.9658,65.7846],[30.3294,35.6933,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.8998,37.2851,64.6596],[27.1002,37.2851,64.6596],[27.2156,35.9658,65.7846],[28.7844,35.9658,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.1002,37.2851,64.6596],[25.3279,36.9726,64.6596],[25.6706,35.6933,65.7846],[27.2156,35.9658,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[25.3279,36.9726,64.6596],[23.6367,36.3571,64.6596],[24.1964,35.1568,65.7846],[25.6706,35.6933,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.6367,36.3571,64.6596],[22.0782,35.4572,64.6596],[22.8378,34.3724,65.7846],[24.1964,35.1568,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[22.0782,35.4572,64.6596],[20.6996,34.3004,64.6596],[21.6360,33.3640,65.7846],[22.8378,34.3724,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.6996,34.3004,64.6596],[19.5428,32.9218,64.6596],[20.6276,32.1622,65.7846],[21.6360,33.3640,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[19.5428,32.9218,64.6596],[18.6429,31.3633,64.6596],[19.8432,30.8036,65.7846],[20.6276,32.1622,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[18.6429,31.3633,64.6596],[18.0274,29.6721,64.6596],[19.3067,29.3294,65.7846],[19.8432,30.8036,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[18.0274,29.6721,64.6596],[17.7149,27.8998,64.6596],[19.0342,27.7844,65.7846],[19.3067,29.3294,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[17.7149,27.8998,64.6596],[17.7149,26.1002,64.6596],[19.0342,26.2156,65.7846],[19.0342,27.7844,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[17.7149,26.1002,64.6596],[18.0274,24.3279,64.6596],[19.3067,24.6706,65.7846],[19.0342,26.2156,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[18.0274,24.3279,64.6596],[18.6429,22.6367,64.6596],[19.8432,23.1964,65.7846],[19.3067,24.6706,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[18.6429,22.6367,64.6596],[19.5428,21.0782,64.6596],[20.6276,21.8378,65.7846],[19.8432,23.1964,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[19.5428,21.0782,64.6596],[20.6996,19.6996,64.6596],[21.6360,20.6360,65.7846],[20.6276,21.8378,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.6996,19.6996,64.6596],[22.0782,18.5428,64.6596],[22.8378,19.6276,65.7846],[21.6360,20.6360,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[22.0782,18.5428,64.6596],[23.6367,17.6429,64.6596],[24.1964,18.8432,65.7846],[22.8378,19.6276,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.6367,17.6429,64.6596],[25.3279,17.0274,64.6596],[25.6706,18.3067,65.7846],[24.1964,18.8432,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[25.3279,17.0274,64.6596],[27.1002,16.7149,64.6596],[27.2156,18.0342,65.7846],[25.6706,18.3067,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.1002,16.7149,64.6596],[28.8998,16.7149,64.6596],[28.7844,18.0342,65.7846],[27.2156,18.0342,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.8998,16.7149,64.6596],[30.6721,17.0274,64.6596],[30.3294,18.3067,65.7846],[28.7844,18.0342,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[30.6721,17.0274,64.6596],[32.3633,17.6429,64.6596],[31.8036,18.8432,65.7846],[30.3294,18.3067,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.3633,17.6429,64.6596],[33.9218,18.5428,64.6596],[33.1622,19.6276,65.7846],[31.8036,18.8432,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[33.9218,18.5428,64.6596],[35.3004,19.6996,64.6596],[34.3640,20.6360,65.7846],[33.1622,19.6276,65.7846]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[34.3640,20.6360,65.7846],[35.3724,21.8378,65.7846],[34.2314,22.6367,66.7514],[33.3791,21.6209,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.3724,21.8378,65.7846],[36.1568,23.1964,65.7846],[34.8944,23.7851,66.7514],[34.2314,22.6367,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[36.1568,23.1964,65.7846],[36.6933,24.6706,65.7846],[35.3479,25.0311,66.7514],[34.8944,23.7851,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[36.6933,24.6706,65.7846],[36.9658,26.2156,65.7846],[35.5782,26.3370,66.7514],[35.3479,25.0311,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[36.9658,26.2156,65.7846],[36.9658,27.7844,65.7846],[35.5782,27.6630,66.7514],[35.5782,26.3370,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[36.9658,27.7844,65.7846],[36.6933,29.3294,65.7846],[35.3479,28.9689,66.7514],[35.5782,27.6630,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[36.6933,29.3294,65.7846],[36.1568,30.8036,65.7846],[34.8944,30.2149,66.7514],[35.3479,28.9689,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[36.1568,30.8036,65.7846],[35.3724,32.1622,65.7846],[34.2314,31.3633,66.7514],[34.8944,30.2149,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.3724,32.1622,65.7846],[34.3640,33.3640,65.7846],[33.3791,32.3791,66.7514],[34.2314,31.3633,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[34.3640,33.3640,65.7846],[33.1622,34.3724,65.7846],[32.3633,33.2314,66.7514],[33.3791,32.3791,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[33.1622,34.3724,65.7846],[31.8036,35.1568,65.7846],[31.2149,33.8944,66.7514],[32.3633,33.2314,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.8036,35.1568,65.7846],[30.3294,35.6933,65.7846],[29.9689,34.3479,66.7514],[31.2149,33.8944,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[30.3294,35.6933,65.7846],[28.7844,35.9658,65.7846],[28.6630,34.5782,66.7514],[29.9689,34.3479,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.7844,35.9658,65.7846],[27.2156,35.9658,65.7846],[27.3370,34.5782,66.7514],[28.6630,34.5782,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.2156,35.9658,65.7846],[25.6706,35.6933,65.7846],[26.0311,34.3479,66.7514],[27.3370,34.5782,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[25.6706,35.6933,65.7846],[24.1964,35.1568,65.7846],[24.7851,33.8944,66.7514],[26.0311,34.3479,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.1964,35.1568,65.7846],[22.8378,34.3724,65.7846],[23.6367,33.2314,66.7514],[24.7851,33.8944,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[22.8378,34.3724,65.7846],[21.6360,33.3640,65.7846],[22.6209,32.3791,66.7514],[23.6367,33.2314,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[21.6360,33.3640,65.7846],[20.6276,32.1622,65.7846],[21.7686,31.3633,66.7514],[22.6209,32.3791,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.6276,32.1622,65.7846],[19.8432,30.8036,65.7846],[21.1056,30.2149,66.7514],[21.7686,31.3633,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[19.8432,30.8036,65.7846],[19.3067,29.3294,65.7846],[20.6521,28.9689,66.7514],[21.1056,30.2149,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[19.3067,29.3294,65.7846],[19.0342,27.7844,65.7846],[20.4218,27.6630,66.7514],[20.6521,28.9689,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[19.0342,27.7844,65.7846],[19.0342,26.2156,65.7846],[20.4218,26.3370,66.7514],[20.4218,27.6630,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[19.0342,26.2156,65.7846],[19.3067,24.6706,65.7846],[20.6521,25.0311,66.7514],[20.4218,26.3370,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[19.3067,24.6706,65.7846],[19.8432,23.1964,65.7846],[21.1056,23.7851,66.7514],[20.6521,25.0311,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[19.8432,23.1964,65.7846],[20.6276,21.8378,65.7846],[21.7686,22.6367,66.7514],[21.1056,23.7851,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.6276,21.8378,65.7846],[21.6360,20.6360,65.7846],[22.6209,21.6209,66.7514],[21.7686,22.6367,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[21.6360,20.6360,65.7846],[22.8378,19.6276,65.7846],[23.6367,20.7686,66.7514],[22.6209,21.6209,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[22.8378,19.6276,65.7846],[24.1964,18.8432,65.7846],[24.7851,20.1056,66.7514],[23.6367,20.7686,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.1964,18.8432,65.7846],[25.6706,18.3067,65.7846],[26.0311,19.6521,66.7514],[24.7851,20.1056,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[25.6706,18.3067,65.7846],[27.2156,18.0342,65.7846],[27.3370,19.4218,66.7514],[26.0311,19.6521,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.2156,18.0342,65.7846],[28.7844,18.0342,65.7846],[28.6630,19.4218,66.7514],[27.3370,19.4218,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.7844,18.0342,65.7846],[30.3294,18.3067,65.7846],[29.9689,19.6521,66.7514],[28.6630,19.4218,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[30.3294,18.3067,65.7846],[31.8036,18.8432,65.7846],[31.2149,20.1056,66.7514],[29.9689,19.6521,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.8036,18.8432,65.7846],[33.1622,19.6276,65.7846],[32.3633,20.7686,66.7514],[31.2149,20.1056,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[33.1622,19.6276,65.7846],[34.3640,20.6360,65.7846],[33.3791,21.6209,66.7514],[32.3633,20.7686,66.7514]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[33.3791,21.6209,66.7514],[34.2314,22.6367,66.7514],[33.0430,23.4689,67.5526],[32.3532,22.6468,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[34.2314,22.6367,66.7514],[34.8944,23.7851,66.7514],[33.5796,24.3982,67.5526],[33.0430,23.4689,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[34.8944,23.7851,66.7514],[35.3479,25.0311,66.7514],[33.9466,25.4066,67.5526],[33.5796,24.3982,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.3479,25.0311,66.7514],[35.5782,26.3370,66.7514],[34.1329,26.4634,67.5526],[33.9466,25.4066,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.5782,26.3370,66.7514],[35.5782,27.6630,66.7514],[34.1329,27.5366,67.5526],[34.1329,26.4634,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.5782,27.6630,66.7514],[35.3479,28.9689,66.7514],[33.9466,28.5934,67.5526],[34.1329,27.5366,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[35.3479,28.9689,66.7514],[34.8944,30.2149,66.7514],[33.5796,29.6018,67.5526],[33.9466,28.5934,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[34.8944,30.2149,66.7514],[34.2314,31.3633,66.7514],[33.0430,30.5311,67.5526],[33.5796,29.6018,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[34.2314,31.3633,66.7514],[33.3791,32.3791,66.7514],[32.3532,31.3532,67.5526],[33.0430,30.5311,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[33.3791,32.3791,66.7514],[32.3633,33.2314,66.7514],[31.5311,32.0430,67.5526],[32.3532,31.3532,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.3633,33.2314,66.7514],[31.2149,33.8944,66.7514],[30.6018,32.5796,67.5526],[31.5311,32.0430,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.2149,33.8944,66.7514],[29.9689,34.3479,66.7514],[29.5934,32.9466,67.5526],[30.6018,32.5796,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.9689,34.3479,66.7514],[28.6630,34.5782,66.7514],[28.5366,33.1329,67.5526],[29.5934,32.9466,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.6630,34.5782,66.7514],[27.3370,34.5782,66.7514],[27.4634,33.1329,67.5526],[28.5366,33.1329,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.3370,34.5782,66.7514],[26.0311,34.3479,66.7514],[26.4066,32.9466,67.5526],[27.4634,33.1329,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.0311,34.3479,66.7514],[24.7851,33.8944,66.7514],[25.3982,32.5796,67.5526],[26.4066,32.9466,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.7851,33.8944,66.7514],[23.6367,33.2314,66.7514],[24.4689,32.0430,67.5526],[25.3982,32.5796,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.6367,33.2314,66.7514],[22.6209,32.3791,66.7514],[23.6468,31.3532,67.5526],[24.4689,32.0430,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[22.6209,32.3791,66.7514],[21.7686,31.3633,66.7514],[22.9570,30.5311,67.5526],[23.6468,31.3532,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[21.7686,31.3633,66.7514],[21.1056,30.2149,66.7514],[22.4204,29.6018,67.5526],[22.9570,30.5311,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[21.1056,30.2149,66.7514],[20.6521,28.9689,66.7514],[22.0534,28.5934,67.5526],[22.4204,29.6018,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.6521,28.9689,66.7514],[20.4218,27.6630,66.7514],[21.8671,27.5366,67.5526],[22.0534,28.5934,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.4218,27.6630,66.7514],[20.4218,26.3370,66.7514],[21.8671,26.4634,67.5526],[21.8671,27.5366,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.4218,26.3370,66.7514],[20.6521,25.0311,66.7514],[22.0534,25.4066,67.5526],[21.8671,26.4634,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[20.6521,25.0311,66.7514],[21.1056,23.7851,66.7514],[22.4204,24.3982,67.5526],[22.0534,25.4066,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[21.1056,23.7851,66.7514],[21.7686,22.6367,66.7514],[22.9570,23.4689,67.5526],[22.4204,24.3982,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[21.7686,22.6367,66.7514],[22.6209,21.6209,66.7514],[23.6468,22.6468,67.5526],[22.9570,23.4689,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[22.6209,21.6209,66.7514],[23.6367,20.7686,66.7514],[24.4689,21.9570,67.5526],[23.6468,22.6468,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.6367,20.7686,66.7514],[24.7851,20.1056,66.7514],[25.3982,21.4204,67.5526],[24.4689,21.9570,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.7851,20.1056,66.7514],[26.0311,19.6521,66.7514],[26.4066,21.0534,67.5526],[25.3982,21.4204,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.0311,19.6521,66.7514],[27.3370,19.4218,66.7514],[27.4634,20.8671,67.5526],[26.4066,21.0534,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.3370,19.4218,66.7514],[28.6630,19.4218,66.7514],[28.5366,20.8671,67.5526],[27.4634,20.8671,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.6630,19.4218,66.7514],[29.9689,19.6521,66.7514],[29.5934,21.0534,67.5526],[28.5366,20.8671,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.9689,19.6521,66.7514],[31.2149,20.1056,66.7514],[30.6018,21.4204,67.5526],[29.5934,21.0534,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.2149,20.1056,66.7514],[32.3633,20.7686,66.7514],[31.5311,21.9570,67.5526],[30.6018,21.4204,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.3633,20.7686,66.7514],[33.3791,21.6209,66.7514],[32.3532,22.6468,67.5526],[31.5311,21.9570,67.5526]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.3532,22.6468,67.5526],[33.0430,23.4689,67.5526],[31.8162,24.3279,68.1822],[31.2942,23.7058,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[33.0430,23.4689,67.5526],[33.5796,24.3982,67.5526],[32.2223,25.0311,68.1822],[31.8162,24.3279,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[33.5796,24.3982,67.5526],[33.9466,25.4066,67.5526],[32.5000,25.7942,68.1822],[32.2223,25.0311,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[33.9466,25.4066,67.5526],[34.1329,26.4634,67.5526],[32.6410,26.5940,68.1822],[32.5000,25.7942,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[34.1329,26.4634,67.5526],[34.1329,27.5366,67.5526],[32.6410,27.4060,68.1822],[32.6410,26.5940,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[34.1329,27.5366,67.5526],[33.9466,28.5934,67.5526],[32.5000,28.2058,68.1822],[32.6410,27.4060,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[33.9466,28.5934,67.5526],[33.5796,29.6018,67.5526],[32.2223,28.9689,68.1822],[32.5000,28.2058,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[33.5796,29.6018,67.5526],[33.0430,30.5311,67.5526],[31.8162,29.6721,68.1822],[32.2223,28.9689,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[33.0430,30.5311,67.5526],[32.3532,31.3532,67.5526],[31.2942,30.2942,68.1822],[31.8162,29.6721,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.3532,31.3532,67.5526],[31.5311,32.0430,67.5526],[30.6721,30.8162,68.1822],[31.2942,30.2942,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.5311,32.0430,67.5526],[30.6018,32.5796,67.5526],[29.9689,31.2223,68.1822],[30.6721,30.8162,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[30.6018,32.5796,67.5526],[29.5934,32.9466,67.5526],[29.2058,31.5000,68.1822],[29.9689,31.2223,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.5934,32.9466,67.5526],[28.5366,33.1329,67.5526],[28.4060,31.6410,68.1822],[29.2058,31.5000,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.5366,33.1329,67.5526],[27.4634,33.1329,67.5526],[27.5940,31.6410,68.1822],[28.4060,31.6410,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.4634,33.1329,67.5526],[26.4066,32.9466,67.5526],[26.7942,31.5000,68.1822],[27.5940,31.6410,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.4066,32.9466,67.5526],[25.3982,32.5796,67.5526],[26.0311,31.2223,68.1822],[26.7942,31.5000,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[25.3982,32.5796,67.5526],[24.4689,32.0430,67.5526],[25.3279,30.8162,68.1822],[26.0311,31.2223,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.4689,32.0430,67.5526],[23.6468,31.3532,67.5526],[24.7058,30.2942,68.1822],[25.3279,30.8162,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.6468,31.3532,67.5526],[22.9570,30.5311,67.5526],[24.1838,29.6721,68.1822],[24.7058,30.2942,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[22.9570,30.5311,67.5526],[22.4204,29.6018,67.5526],[23.7777,28.9689,68.1822],[24.1838,29.6721,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[22.4204,29.6018,67.5526],[22.0534,28.5934,67.5526],[23.5000,28.2058,68.1822],[23.7777,28.9689,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[22.0534,28.5934,67.5526],[21.8671,27.5366,67.5526],[23.3590,27.4060,68.1822],[23.5000,28.2058,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[21.8671,27.5366,67.5526],[21.8671,26.4634,67.5526],[23.3590,26.5940,68.1822],[23.3590,27.4060,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[21.8671,26.4634,67.5526],[22.0534,25.4066,67.5526],[23.5000,25.7942,68.1822],[23.3590,26.5940,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[22.0534,25.4066,67.5526],[22.4204,24.3982,67.5526],[23.7777,25.0311,68.1822],[23.5000,25.7942,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[22.4204,24.3982,67.5526],[22.9570,23.4689,67.5526],[24.1838,24.3279,68.1822],[23.7777,25.0311,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[22.9570,23.4689,67.5526],[23.6468,22.6468,67.5526],[24.7058,23.7058,68.1822],[24.1838,24.3279,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.6468,22.6468,67.5526],[24.4689,21.9570,67.5526],[25.3279,23.1838,68.1822],[24.7058,23.7058,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.4689,21.9570,67.5526],[25.3982,21.4204,67.5526],[26.0311,22.7777,68.1822],[25.3279,23.1838,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[25.3982,21.4204,67.5526],[26.4066,21.0534,67.5526],[26.7942,22.5000,68.1822],[26.0311,22.7777,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.4066,21.0534,67.5526],[27.4634,20.8671,67.5526],[27.5940,22.3590,68.1822],[26.7942,22.5000,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.4634,20.8671,67.5526],[28.5366,20.8671,67.5526],[28.4060,22.3590,68.1822],[27.5940,22.3590,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.5366,20.8671,67.5526],[29.5934,21.0534,67.5526],[29.2058,22.5000,68.1822],[28.4060,22.3590,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.5934,21.0534,67.5526],[30.6018,21.4204,67.5526],[29.9689,22.7777,68.1822],[29.2058,22.5000,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[30.6018,21.4204,67.5526],[31.5311,21.9570,67.5526],[30.6721,23.1838,68.1822],[29.9689,22.7777,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.5311,21.9570,67.5526],[32.3532,22.6468,67.5526],[31.2942,23.7058,68.1822],[30.6721,23.1838,68.1822]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.2942,23.7058,68.1822],[31.8162,24.3279,68.1822],[30.5604,25.2072,68.6354],[30.2102,24.7898,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.8162,24.3279,68.1822],[32.2223,25.0311,68.1822],[30.8328,25.6790,68.6354],[30.5604,25.2072,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.2223,25.0311,68.1822],[32.5000,25.7942,68.1822],[31.0192,26.1910,68.6354],[30.8328,25.6790,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.5000,25.7942,68.1822],[32.6410,26.5940,68.1822],[31.1138,26.7276,68.6354],[31.0192,26.1910,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.6410,26.5940,68.1822],[32.6410,27.4060,68.1822],[31.1138,27.2724,68.6354],[31.1138,26.7276,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.6410,27.4060,68.1822],[32.5000,28.2058,68.1822],[31.0192,27.8090,68.6354],[31.1138,27.2724,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.5000,28.2058,68.1822],[32.2223,28.9689,68.1822],[30.8328,28.3210,68.6354],[31.0192,27.8090,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[32.2223,28.9689,68.1822],[31.8162,29.6721,68.1822],[30.5604,28.7928,68.6354],[30.8328,28.3210,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.8162,29.6721,68.1822],[31.2942,30.2942,68.1822],[30.2102,29.2102,68.6354],[30.5604,28.7928,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.2942,30.2942,68.1822],[30.6721,30.8162,68.1822],[29.7928,29.5604,68.6354],[30.2102,29.2102,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[30.6721,30.8162,68.1822],[29.9689,31.2223,68.1822],[29.3210,29.8328,68.6354],[29.7928,29.5604,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.9689,31.2223,68.1822],[29.2058,31.5000,68.1822],[28.8090,30.0192,68.6354],[29.3210,29.8328,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.2058,31.5000,68.1822],[28.4060,31.6410,68.1822],[28.2724,30.1138,68.6354],[28.8090,30.0192,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.4060,31.6410,68.1822],[27.5940,31.6410,68.1822],[27.7276,30.1138,68.6354],[28.2724,30.1138,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.5940,31.6410,68.1822],[26.7942,31.5000,68.1822],[27.1910,30.0192,68.6354],[27.7276,30.1138,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.7942,31.5000,68.1822],[26.0311,31.2223,68.1822],[26.6790,29.8328,68.6354],[27.1910,30.0192,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.0311,31.2223,68.1822],[25.3279,30.8162,68.1822],[26.2072,29.5604,68.6354],[26.6790,29.8328,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[25.3279,30.8162,68.1822],[24.7058,30.2942,68.1822],[25.7898,29.2102,68.6354],[26.2072,29.5604,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.7058,30.2942,68.1822],[24.1838,29.6721,68.1822],[25.4396,28.7928,68.6354],[25.7898,29.2102,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.1838,29.6721,68.1822],[23.7777,28.9689,68.1822],[25.1672,28.3210,68.6354],[25.4396,28.7928,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.7777,28.9689,68.1822],[23.5000,28.2058,68.1822],[24.9808,27.8090,68.6354],[25.1672,28.3210,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.5000,28.2058,68.1822],[23.3590,27.4060,68.1822],[24.8862,27.2724,68.6354],[24.9808,27.8090,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.3590,27.4060,68.1822],[23.3590,26.5940,68.1822],[24.8862,26.7276,68.6354],[24.8862,27.2724,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.3590,26.5940,68.1822],[23.5000,25.7942,68.1822],[24.9808,26.1910,68.6354],[24.8862,26.7276,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.5000,25.7942,68.1822],[23.7777,25.0311,68.1822],[25.1672,25.6790,68.6354],[24.9808,26.1910,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[23.7777,25.0311,68.1822],[24.1838,24.3279,68.1822],[25.4396,25.2072,68.6354],[25.1672,25.6790,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.1838,24.3279,68.1822],[24.7058,23.7058,68.1822],[25.7898,24.7898,68.6354],[25.4396,25.2072,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.7058,23.7058,68.1822],[25.3279,23.1838,68.1822],[26.2072,24.4396,68.6354],[25.7898,24.7898,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[25.3279,23.1838,68.1822],[26.0311,22.7777,68.1822],[26.6790,24.1672,68.6354],[26.2072,24.4396,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.0311,22.7777,68.1822],[26.7942,22.5000,68.1822],[27.1910,23.9808,68.6354],[26.6790,24.1672,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.7942,22.5000,68.1822],[27.5940,22.3590,68.1822],[27.7276,23.8862,68.6354],[27.1910,23.9808,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.5940,22.3590,68.1822],[28.4060,22.3590,68.1822],[28.2724,23.8862,68.6354],[27.7276,23.8862,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.4060,22.3590,68.1822],[29.2058,22.5000,68.1822],[28.8090,23.9808,68.6354],[28.2724,23.8862,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.2058,22.5000,68.1822],[29.9689,22.7777,68.1822],[29.3210,24.1672,68.6354],[28.8090,23.9808,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.9689,22.7777,68.1822],[30.6721,23.1838,68.1822],[29.7928,24.4396,68.6354],[29.3210,24.1672,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[30.6721,23.1838,68.1822],[31.2942,23.7058,68.1822],[30.2102,24.7898,68.6354],[29.7928,24.4396,68.6354]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[30.2102,24.7898,68.6354],[30.5604,25.2072,68.6354],[29.2851,26.1002,68.9087],[29.1093,25.8907,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[30.5604,25.2072,68.6354],[30.8328,25.6790,68.6354],[29.4218,26.3370,68.9087],[29.2851,26.1002,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[30.8328,25.6790,68.6354],[31.0192,26.1910,68.6354],[29.5153,26.5940,68.9087],[29.4218,26.3370,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.0192,26.1910,68.6354],[31.1138,26.7276,68.6354],[29.5628,26.8633,68.9087],[29.5153,26.5940,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.1138,26.7276,68.6354],[31.1138,27.2724,68.6354],[29.5628,27.1367,68.9087],[29.5628,26.8633,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.1138,27.2724,68.6354],[31.0192,27.8090,68.6354],[29.5153,27.4060,68.9087],[29.5628,27.1367,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[31.0192,27.8090,68.6354],[30.8328,28.3210,68.6354],[29.4218,27.6630,68.9087],[29.5153,27.4060,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[30.8328,28.3210,68.6354],[30.5604,28.7928,68.6354],[29.2851,27.8998,68.9087],[29.4218,27.6630,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[30.5604,28.7928,68.6354],[30.2102,29.2102,68.6354],[29.1093,28.1093,68.9087],[29.2851,27.8998,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[30.2102,29.2102,68.6354],[29.7928,29.5604,68.6354],[28.8998,28.2851,68.9087],[29.1093,28.1093,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.7928,29.5604,68.6354],[29.3210,29.8328,68.6354],[28.6630,28.4218,68.9087],[28.8998,28.2851,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.3210,29.8328,68.6354],[28.8090,30.0192,68.6354],[28.4060,28.5153,68.9087],[28.6630,28.4218,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.8090,30.0192,68.6354],[28.2724,30.1138,68.6354],[28.1367,28.5628,68.9087],[28.4060,28.5153,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.2724,30.1138,68.6354],[27.7276,30.1138,68.6354],[27.8633,28.5628,68.9087],[28.1367,28.5628,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.7276,30.1138,68.6354],[27.1910,30.0192,68.6354],[27.5940,28.5153,68.9087],[27.8633,28.5628,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.1910,30.0192,68.6354],[26.6790,29.8328,68.6354],[27.3370,28.4218,68.9087],[27.5940,28.5153,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.6790,29.8328,68.6354],[26.2072,29.5604,68.6354],[27.1002,28.2851,68.9087],[27.3370,28.4218,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.2072,29.5604,68.6354],[25.7898,29.2102,68.6354],[26.8907,28.1093,68.9087],[27.1002,28.2851,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[25.7898,29.2102,68.6354],[25.4396,28.7928,68.6354],[26.7149,27.8998,68.9087],[26.8907,28.1093,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[25.4396,28.7928,68.6354],[25.1672,28.3210,68.6354],[26.5782,27.6630,68.9087],[26.7149,27.8998,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[25.1672,28.3210,68.6354],[24.9808,27.8090,68.6354],[26.4847,27.4060,68.9087],[26.5782,27.6630,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.9808,27.8090,68.6354],[24.8862,27.2724,68.6354],[26.4372,27.1367,68.9087],[26.4847,27.4060,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.8862,27.2724,68.6354],[24.8862,26.7276,68.6354],[26.4372,26.8633,68.9087],[26.4372,27.1367,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.8862,26.7276,68.6354],[24.9808,26.1910,68.6354],[26.4847,26.5940,68.9087],[26.4372,26.8633,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[24.9808,26.1910,68.6354],[25.1672,25.6790,68.6354],[26.5782,26.3370,68.9087],[26.4847,26.5940,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[25.1672,25.6790,68.6354],[25.4396,25.2072,68.6354],[26.7149,26.1002,68.9087],[26.5782,26.3370,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[25.4396,25.2072,68.6354],[25.7898,24.7898,68.6354],[26.8907,25.8907,68.9087],[26.7149,26.1002,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[25.7898,24.7898,68.6354],[26.2072,24.4396,68.6354],[27.1002,25.7149,68.9087],[26.8907,25.8907,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.2072,24.4396,68.6354],[26.6790,24.1672,68.6354],[27.3370,25.5782,68.9087],[27.1002,25.7149,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.6790,24.1672,68.6354],[27.1910,23.9808,68.6354],[27.5940,25.4847,68.9087],[27.3370,25.5782,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.1910,23.9808,68.6354],[27.7276,23.8862,68.6354],[27.8633,25.4372,68.9087],[27.5940,25.4847,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.7276,23.8862,68.6354],[28.2724,23.8862,68.6354],[28.1367,25.4372,68.9087],[27.8633,25.4372,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.2724,23.8862,68.6354],[28.8090,23.9808,68.6354],[28.4060,25.4847,68.9087],[28.1367,25.4372,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.8090,23.9808,68.6354],[29.3210,24.1672,68.6354],[28.6630,25.5782,68.9087],[28.4060,25.4847,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.3210,24.1672,68.6354],[29.7928,24.4396,68.6354],[28.8998,25.7149,68.9087],[28.6630,25.5782,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.7928,24.4396,68.6354],[30.2102,24.7898,68.6354],[29.1093,25.8907,68.9087],[28.8998,25.7149,68.9087]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.1093,25.8907,68.9087],[29.2851,26.1002,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.2851,26.1002,68.9087],[29.4218,26.3370,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.4218,26.3370,68.9087],[29.5153,26.5940,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.5153,26.5940,68.9087],[29.5628,26.8633,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.5628,26.8633,68.9087],[29.5628,27.1367,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.5628,27.1367,68.9087],[29.5153,27.4060,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.5153,27.4060,68.9087],[29.4218,27.6630,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.4218,27.6630,68.9087],[29.2851,27.8998,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.2851,27.8998,68.9087],[29.1093,28.1093,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[29.1093,28.1093,68.9087],[28.8998,28.2851,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.8998,28.2851,68.9087],[28.6630,28.4218,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.6630,28.4218,68.9087],[28.4060,28.5153,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.4060,28.5153,68.9087],[28.1367,28.5628,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.1367,28.5628,68.9087],[27.8633,28.5628,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.8633,28.5628,68.9087],[27.5940,28.5153,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.5940,28.5153,68.9087],[27.3370,28.4218,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.3370,28.4218,68.9087],[27.1002,28.2851,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.1002,28.2851,68.9087],[26.8907,28.1093,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.8907,28.1093,68.9087],[26.7149,27.8998,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.7149,27.8998,68.9087],[26.5782,27.6630,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.5782,27.6630,68.9087],[26.4847,27.4060,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.4847,27.4060,68.9087],[26.4372,27.1367,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.4372,27.1367,68.9087],[26.4372,26.8633,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.4372,26.8633,68.9087],[26.4847,26.5940,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.4847,26.5940,68.9087],[26.5782,26.3370,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.5782,26.3370,68.9087],[26.7149,26.1002,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.7149,26.1002,68.9087],[26.8907,25.8907,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[26.8907,25.8907,68.9087],[27.1002,25.7149,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.1002,25.7149,68.9087],[27.3370,25.5782,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.3370,25.5782,68.9087],[27.5940,25.4847,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.5940,25.4847,68.9087],[27.8633,25.4372,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[27.8633,25.4372,68.9087],[28.1367,25.4372,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.1367,25.4372,68.9087],[28.4060,25.4847,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.4060,25.4847,68.9087],[28.6630,25.5782,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.6630,25.5782,68.9087],[28.8998,25.7149,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[28.8998,25.7149,68.9087],[29.1093,25.8907,68.9087],[28.0000,27.0000,69.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
 rescue => e
   puts 'skip oven_dome: ' + e.message
 end
@@ -1101,25 +1073,25 @@ begin
   g.name = 'oven_mouth'
   g.layer = layers['Pizza Oven Enclosure']
   ge = g.entities
-  begin; fc = ge.add_face([[39.0000,37.0000,45.0000],[57.0000,37.0000,45.0000],[57.0000,37.0000,52.0000],[39.0000,37.0000,52.0000],[39.3067,37.0000,53.0353],[40.2058,37.0000,54.0000],[41.6360,37.0000,54.8284],[43.5000,37.0000,55.4641],[45.6706,37.0000,55.8637],[48.0000,37.0000,56.0000],[50.3294,37.0000,55.8637],[52.5000,37.0000,55.4641],[54.3640,37.0000,54.8284],[55.7942,37.0000,54.0000],[56.6933,37.0000,53.0353],[57.0000,37.0000,52.0000],[39.0000,37.0000,52.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[39.0000,41.0000,45.0000],[57.0000,41.0000,45.0000],[57.0000,41.0000,52.0000],[39.0000,41.0000,52.0000],[39.3067,41.0000,53.0353],[40.2058,41.0000,54.0000],[41.6360,41.0000,54.8284],[43.5000,41.0000,55.4641],[45.6706,41.0000,55.8637],[48.0000,41.0000,56.0000],[50.3294,41.0000,55.8637],[52.5000,41.0000,55.4641],[54.3640,41.0000,54.8284],[55.7942,41.0000,54.0000],[56.6933,41.0000,53.0353],[57.0000,41.0000,52.0000],[39.0000,41.0000,52.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[39.0000,37.0000,45.0000],[57.0000,37.0000,45.0000],[57.0000,41.0000,45.0000],[39.0000,41.0000,45.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[57.0000,37.0000,45.0000],[57.0000,37.0000,52.0000],[57.0000,41.0000,52.0000],[57.0000,41.0000,45.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[57.0000,37.0000,52.0000],[39.0000,37.0000,52.0000],[39.0000,41.0000,52.0000],[57.0000,41.0000,52.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[39.0000,37.0000,52.0000],[39.3067,37.0000,53.0353],[39.3067,41.0000,53.0353],[39.0000,41.0000,52.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[39.3067,37.0000,53.0353],[40.2058,37.0000,54.0000],[40.2058,41.0000,54.0000],[39.3067,41.0000,53.0353]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[40.2058,37.0000,54.0000],[41.6360,37.0000,54.8284],[41.6360,41.0000,54.8284],[40.2058,41.0000,54.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[41.6360,37.0000,54.8284],[43.5000,37.0000,55.4641],[43.5000,41.0000,55.4641],[41.6360,41.0000,54.8284]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[43.5000,37.0000,55.4641],[45.6706,37.0000,55.8637],[45.6706,41.0000,55.8637],[43.5000,41.0000,55.4641]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[45.6706,37.0000,55.8637],[48.0000,37.0000,56.0000],[48.0000,41.0000,56.0000],[45.6706,41.0000,55.8637]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[48.0000,37.0000,56.0000],[50.3294,37.0000,55.8637],[50.3294,41.0000,55.8637],[48.0000,41.0000,56.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[50.3294,37.0000,55.8637],[52.5000,37.0000,55.4641],[52.5000,41.0000,55.4641],[50.3294,41.0000,55.8637]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[52.5000,37.0000,55.4641],[54.3640,37.0000,54.8284],[54.3640,41.0000,54.8284],[52.5000,41.0000,55.4641]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[54.3640,37.0000,54.8284],[55.7942,37.0000,54.0000],[55.7942,41.0000,54.0000],[54.3640,41.0000,54.8284]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[55.7942,37.0000,54.0000],[56.6933,37.0000,53.0353],[56.6933,41.0000,53.0353],[55.7942,41.0000,54.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[56.6933,37.0000,53.0353],[57.0000,37.0000,52.0000],[57.0000,41.0000,52.0000],[56.6933,41.0000,53.0353]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[57.0000,37.0000,52.0000],[39.0000,37.0000,52.0000],[39.0000,41.0000,52.0000],[57.0000,41.0000,52.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[39.0000,37.0000,52.0000],[39.0000,37.0000,45.0000],[39.0000,41.0000,45.0000],[39.0000,41.0000,52.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[33.6569,45.3848,45.0000],[46.3848,32.6569,45.0000],[46.3848,32.6569,52.0000],[33.6569,45.3848,52.0000],[33.8737,45.1679,53.0353],[34.5095,44.5322,54.0000],[35.5208,43.5208,54.8284],[36.8388,42.2028,55.4641],[38.3737,40.6679,55.8637],[40.0208,39.0208,56.0000],[41.6679,37.3737,55.8637],[43.2028,35.8388,55.4641],[44.5208,34.5208,54.8284],[45.5322,33.5095,54.0000],[46.1679,32.8737,53.0353],[46.3848,32.6569,52.0000],[33.6569,45.3848,52.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[36.4853,48.2132,45.0000],[49.2132,35.4853,45.0000],[49.2132,35.4853,52.0000],[36.4853,48.2132,52.0000],[36.7021,47.9964,53.0353],[37.3379,47.3606,54.0000],[38.3492,46.3492,54.8284],[39.6673,45.0312,55.4641],[41.2021,43.4964,55.8637],[42.8492,41.8492,56.0000],[44.4964,40.2021,55.8637],[46.0312,38.6673,55.4641],[47.3492,37.3492,54.8284],[48.3606,36.3379,54.0000],[48.9964,35.7021,53.0353],[49.2132,35.4853,52.0000],[36.4853,48.2132,52.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[33.6569,45.3848,45.0000],[46.3848,32.6569,45.0000],[49.2132,35.4853,45.0000],[36.4853,48.2132,45.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[46.3848,32.6569,45.0000],[46.3848,32.6569,52.0000],[49.2132,35.4853,52.0000],[49.2132,35.4853,45.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[46.3848,32.6569,52.0000],[33.6569,45.3848,52.0000],[36.4853,48.2132,52.0000],[49.2132,35.4853,52.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[33.6569,45.3848,52.0000],[33.8737,45.1679,53.0353],[36.7021,47.9964,53.0353],[36.4853,48.2132,52.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[33.8737,45.1679,53.0353],[34.5095,44.5322,54.0000],[37.3379,47.3606,54.0000],[36.7021,47.9964,53.0353]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[34.5095,44.5322,54.0000],[35.5208,43.5208,54.8284],[38.3492,46.3492,54.8284],[37.3379,47.3606,54.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[35.5208,43.5208,54.8284],[36.8388,42.2028,55.4641],[39.6673,45.0312,55.4641],[38.3492,46.3492,54.8284]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[36.8388,42.2028,55.4641],[38.3737,40.6679,55.8637],[41.2021,43.4964,55.8637],[39.6673,45.0312,55.4641]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[38.3737,40.6679,55.8637],[40.0208,39.0208,56.0000],[42.8492,41.8492,56.0000],[41.2021,43.4964,55.8637]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[40.0208,39.0208,56.0000],[41.6679,37.3737,55.8637],[44.4964,40.2021,55.8637],[42.8492,41.8492,56.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[41.6679,37.3737,55.8637],[43.2028,35.8388,55.4641],[46.0312,38.6673,55.4641],[44.4964,40.2021,55.8637]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[43.2028,35.8388,55.4641],[44.5208,34.5208,54.8284],[47.3492,37.3492,54.8284],[46.0312,38.6673,55.4641]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[44.5208,34.5208,54.8284],[45.5322,33.5095,54.0000],[48.3606,36.3379,54.0000],[47.3492,37.3492,54.8284]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[45.5322,33.5095,54.0000],[46.1679,32.8737,53.0353],[48.9964,35.7021,53.0353],[48.3606,36.3379,54.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[46.1679,32.8737,53.0353],[46.3848,32.6569,52.0000],[49.2132,35.4853,52.0000],[48.9964,35.7021,53.0353]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[46.3848,32.6569,52.0000],[33.6569,45.3848,52.0000],[36.4853,48.2132,52.0000],[49.2132,35.4853,52.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[33.6569,45.3848,52.0000],[33.6569,45.3848,45.0000],[36.4853,48.2132,45.0000],[36.4853,48.2132,52.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
 rescue => e
   puts 'skip oven_mouth: ' + e.message
 end
@@ -1128,12 +1100,12 @@ begin
   g.name = 'oven_ledge'
   g.layer = layers['Pizza Oven Enclosure']
   ge = g.entities
-  begin; fc = ge.add_face([[27.0000,40.0000,43.0000],[69.0000,40.0000,43.0000],[69.0000,46.0000,43.0000],[27.0000,46.0000,43.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[27.0000,40.0000,45.0000],[69.0000,40.0000,45.0000],[69.0000,46.0000,45.0000],[27.0000,46.0000,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[27.0000,40.0000,43.0000],[69.0000,40.0000,43.0000],[69.0000,40.0000,45.0000],[27.0000,40.0000,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[69.0000,46.0000,43.0000],[27.0000,46.0000,43.0000],[27.0000,46.0000,45.0000],[69.0000,46.0000,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[69.0000,40.0000,43.0000],[69.0000,46.0000,43.0000],[69.0000,46.0000,45.0000],[69.0000,40.0000,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
-  begin; fc = ge.add_face([[27.0000,46.0000,43.0000],[27.0000,40.0000,43.0000],[27.0000,40.0000,45.0000],[27.0000,46.0000,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[27.2929,55.9914,43.0000],[56.9914,26.2929,43.0000],[61.2340,30.5355,43.0000],[31.5355,60.2340,43.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[27.2929,55.9914,45.0000],[56.9914,26.2929,45.0000],[61.2340,30.5355,45.0000],[31.5355,60.2340,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[27.2929,55.9914,43.0000],[56.9914,26.2929,43.0000],[56.9914,26.2929,45.0000],[27.2929,55.9914,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[61.2340,30.5355,43.0000],[31.5355,60.2340,43.0000],[31.5355,60.2340,45.0000],[61.2340,30.5355,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[56.9914,26.2929,43.0000],[61.2340,30.5355,43.0000],[61.2340,30.5355,45.0000],[56.9914,26.2929,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
+  begin; fc = ge.add_face([[31.5355,60.2340,43.0000],[27.2929,55.9914,43.0000],[27.2929,55.9914,45.0000],[31.5355,60.2340,45.0000]]); fc.material = defs['concrete_gray']; fc.back_material = defs['concrete_gray']; rescue; end
 rescue => e
   puts 'skip oven_ledge: ' + e.message
 end
@@ -1142,13 +1114,13 @@ begin
   g.name = 'oven_chimney'
   g.layer = layers['Chimney']
   ge = g.entities
-  begin; fc = ge.add_face([[40.5000,16.5000,63.0000],[55.5000,16.5000,63.0000],[55.5000,31.5000,63.0000],[40.5000,31.5000,63.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[43.0000,19.0000,116.0000],[53.0000,19.0000,116.0000],[53.0000,29.0000,116.0000],[43.0000,29.0000,116.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[40.5000,16.5000,63.0000],[55.5000,16.5000,63.0000],[53.0000,19.0000,116.0000],[43.0000,19.0000,116.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[55.5000,16.5000,63.0000],[55.5000,31.5000,63.0000],[53.0000,29.0000,116.0000],[53.0000,19.0000,116.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[55.5000,31.5000,63.0000],[40.5000,31.5000,63.0000],[43.0000,29.0000,116.0000],[53.0000,29.0000,116.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[40.5000,31.5000,63.0000],[40.5000,16.5000,63.0000],[43.0000,19.0000,116.0000],[43.0000,29.0000,116.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  t = ents.add_text('6in flue in tapered stucco stack', [48.00,24.00,63.00]) rescue nil
+  begin; fc = ge.add_face([[22.3431,29.8284,63.0000],[30.8284,21.3431,63.0000],[39.3137,29.8284,63.0000],[30.8284,38.3137,63.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[25.1716,29.8284,116.0000],[30.8284,24.1716,116.0000],[36.4853,29.8284,116.0000],[30.8284,35.4853,116.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[22.3431,29.8284,63.0000],[30.8284,21.3431,63.0000],[30.8284,24.1716,116.0000],[25.1716,29.8284,116.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[30.8284,21.3431,63.0000],[39.3137,29.8284,63.0000],[36.4853,29.8284,116.0000],[30.8284,24.1716,116.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[39.3137,29.8284,63.0000],[30.8284,38.3137,63.0000],[30.8284,35.4853,116.0000],[36.4853,29.8284,116.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[30.8284,38.3137,63.0000],[22.3431,29.8284,63.0000],[25.1716,29.8284,116.0000],[30.8284,35.4853,116.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  t = ents.add_text('6in flue in tapered stucco stack', [28.00,31.00,63.00]) rescue nil
   t.layer = layers['Dimensions & Labels'] if t
 rescue => e
   puts 'skip oven_chimney: ' + e.message
@@ -1158,12 +1130,12 @@ begin
   g.name = 'island_stone_base'
   g.layer = layers['Island']
   ge = g.entities
-  begin; fc = ge.add_face([[78.0000,70.5000,0.0000],[162.0000,70.5000,0.0000],[162.0000,100.5000,0.0000],[78.0000,100.5000,0.0000]]); fc.material = defs['stone_gray']; fc.back_material = defs['stone_gray']; rescue; end
-  begin; fc = ge.add_face([[78.0000,70.5000,33.0000],[162.0000,70.5000,33.0000],[162.0000,100.5000,33.0000],[78.0000,100.5000,33.0000]]); fc.material = defs['stone_gray']; fc.back_material = defs['stone_gray']; rescue; end
-  begin; fc = ge.add_face([[78.0000,70.5000,0.0000],[162.0000,70.5000,0.0000],[162.0000,70.5000,33.0000],[78.0000,70.5000,33.0000]]); fc.material = defs['stone_gray']; fc.back_material = defs['stone_gray']; rescue; end
-  begin; fc = ge.add_face([[162.0000,100.5000,0.0000],[78.0000,100.5000,0.0000],[78.0000,100.5000,33.0000],[162.0000,100.5000,33.0000]]); fc.material = defs['stone_gray']; fc.back_material = defs['stone_gray']; rescue; end
-  begin; fc = ge.add_face([[162.0000,70.5000,0.0000],[162.0000,100.5000,0.0000],[162.0000,100.5000,33.0000],[162.0000,70.5000,33.0000]]); fc.material = defs['stone_gray']; fc.back_material = defs['stone_gray']; rescue; end
-  begin; fc = ge.add_face([[78.0000,100.5000,0.0000],[78.0000,70.5000,0.0000],[78.0000,70.5000,33.0000],[78.0000,100.5000,33.0000]]); fc.material = defs['stone_gray']; fc.back_material = defs['stone_gray']; rescue; end
+  begin; fc = ge.add_face([[72.0000,82.0000,0.0000],[152.0000,82.0000,0.0000],[152.0000,112.0000,0.0000],[72.0000,112.0000,0.0000]]); fc.material = defs['stone_gray']; fc.back_material = defs['stone_gray']; rescue; end
+  begin; fc = ge.add_face([[72.0000,82.0000,33.0000],[152.0000,82.0000,33.0000],[152.0000,112.0000,33.0000],[72.0000,112.0000,33.0000]]); fc.material = defs['stone_gray']; fc.back_material = defs['stone_gray']; rescue; end
+  begin; fc = ge.add_face([[72.0000,82.0000,0.0000],[152.0000,82.0000,0.0000],[152.0000,82.0000,33.0000],[72.0000,82.0000,33.0000]]); fc.material = defs['stone_gray']; fc.back_material = defs['stone_gray']; rescue; end
+  begin; fc = ge.add_face([[152.0000,112.0000,0.0000],[72.0000,112.0000,0.0000],[72.0000,112.0000,33.0000],[152.0000,112.0000,33.0000]]); fc.material = defs['stone_gray']; fc.back_material = defs['stone_gray']; rescue; end
+  begin; fc = ge.add_face([[152.0000,82.0000,0.0000],[152.0000,112.0000,0.0000],[152.0000,112.0000,33.0000],[152.0000,82.0000,33.0000]]); fc.material = defs['stone_gray']; fc.back_material = defs['stone_gray']; rescue; end
+  begin; fc = ge.add_face([[72.0000,112.0000,0.0000],[72.0000,82.0000,0.0000],[72.0000,82.0000,33.0000],[72.0000,112.0000,33.0000]]); fc.material = defs['stone_gray']; fc.back_material = defs['stone_gray']; rescue; end
 rescue => e
   puts 'skip island_stone_base: ' + e.message
 end
@@ -1172,12 +1144,12 @@ begin
   g.name = 'island_top'
   g.layer = layers['Island']
   ge = g.entities
-  begin; fc = ge.add_face([[76.5000,69.0000,33.0000],[163.5000,69.0000,33.0000],[163.5000,102.0000,33.0000],[76.5000,102.0000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[76.5000,69.0000,36.0000],[163.5000,69.0000,36.0000],[163.5000,102.0000,36.0000],[76.5000,102.0000,36.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[76.5000,69.0000,33.0000],[163.5000,69.0000,33.0000],[163.5000,69.0000,36.0000],[76.5000,69.0000,36.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[163.5000,102.0000,33.0000],[76.5000,102.0000,33.0000],[76.5000,102.0000,36.0000],[163.5000,102.0000,36.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[163.5000,69.0000,33.0000],[163.5000,102.0000,33.0000],[163.5000,102.0000,36.0000],[163.5000,69.0000,36.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[76.5000,102.0000,33.0000],[76.5000,69.0000,33.0000],[76.5000,69.0000,36.0000],[76.5000,102.0000,36.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[70.5000,80.5000,33.0000],[153.5000,80.5000,33.0000],[153.5000,113.5000,33.0000],[70.5000,113.5000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[70.5000,80.5000,36.0000],[153.5000,80.5000,36.0000],[153.5000,113.5000,36.0000],[70.5000,113.5000,36.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[70.5000,80.5000,33.0000],[153.5000,80.5000,33.0000],[153.5000,80.5000,36.0000],[70.5000,80.5000,36.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[153.5000,113.5000,33.0000],[70.5000,113.5000,33.0000],[70.5000,113.5000,36.0000],[153.5000,113.5000,36.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[153.5000,80.5000,33.0000],[153.5000,113.5000,33.0000],[153.5000,113.5000,36.0000],[153.5000,80.5000,36.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[70.5000,113.5000,33.0000],[70.5000,80.5000,33.0000],[70.5000,80.5000,36.0000],[70.5000,113.5000,36.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
 rescue => e
   puts 'skip island_top: ' + e.message
 end
@@ -1186,12 +1158,12 @@ begin
   g.name = 'island_leg_l'
   g.layer = layers['Island']
   ge = g.entities
-  begin; fc = ge.add_face([[76.5000,69.0000,0.0000],[79.5000,69.0000,0.0000],[79.5000,102.0000,0.0000],[76.5000,102.0000,0.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[76.5000,69.0000,33.0000],[79.5000,69.0000,33.0000],[79.5000,102.0000,33.0000],[76.5000,102.0000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[76.5000,69.0000,0.0000],[79.5000,69.0000,0.0000],[79.5000,69.0000,33.0000],[76.5000,69.0000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[79.5000,102.0000,0.0000],[76.5000,102.0000,0.0000],[76.5000,102.0000,33.0000],[79.5000,102.0000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[79.5000,69.0000,0.0000],[79.5000,102.0000,0.0000],[79.5000,102.0000,33.0000],[79.5000,69.0000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[76.5000,102.0000,0.0000],[76.5000,69.0000,0.0000],[76.5000,69.0000,33.0000],[76.5000,102.0000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[70.5000,80.5000,0.0000],[73.5000,80.5000,0.0000],[73.5000,113.5000,0.0000],[70.5000,113.5000,0.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[70.5000,80.5000,33.0000],[73.5000,80.5000,33.0000],[73.5000,113.5000,33.0000],[70.5000,113.5000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[70.5000,80.5000,0.0000],[73.5000,80.5000,0.0000],[73.5000,80.5000,33.0000],[70.5000,80.5000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[73.5000,113.5000,0.0000],[70.5000,113.5000,0.0000],[70.5000,113.5000,33.0000],[73.5000,113.5000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[73.5000,80.5000,0.0000],[73.5000,113.5000,0.0000],[73.5000,113.5000,33.0000],[73.5000,80.5000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[70.5000,113.5000,0.0000],[70.5000,80.5000,0.0000],[70.5000,80.5000,33.0000],[70.5000,113.5000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
 rescue => e
   puts 'skip island_leg_l: ' + e.message
 end
@@ -1200,12 +1172,12 @@ begin
   g.name = 'island_leg_r'
   g.layer = layers['Island']
   ge = g.entities
-  begin; fc = ge.add_face([[160.5000,69.0000,0.0000],[163.5000,69.0000,0.0000],[163.5000,102.0000,0.0000],[160.5000,102.0000,0.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[160.5000,69.0000,33.0000],[163.5000,69.0000,33.0000],[163.5000,102.0000,33.0000],[160.5000,102.0000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[160.5000,69.0000,0.0000],[163.5000,69.0000,0.0000],[163.5000,69.0000,33.0000],[160.5000,69.0000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[163.5000,102.0000,0.0000],[160.5000,102.0000,0.0000],[160.5000,102.0000,33.0000],[163.5000,102.0000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[163.5000,69.0000,0.0000],[163.5000,102.0000,0.0000],[163.5000,102.0000,33.0000],[163.5000,69.0000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
-  begin; fc = ge.add_face([[160.5000,102.0000,0.0000],[160.5000,69.0000,0.0000],[160.5000,69.0000,33.0000],[160.5000,102.0000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[150.5000,80.5000,0.0000],[153.5000,80.5000,0.0000],[153.5000,113.5000,0.0000],[150.5000,113.5000,0.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[150.5000,80.5000,33.0000],[153.5000,80.5000,33.0000],[153.5000,113.5000,33.0000],[150.5000,113.5000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[150.5000,80.5000,0.0000],[153.5000,80.5000,0.0000],[153.5000,80.5000,33.0000],[150.5000,80.5000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[153.5000,113.5000,0.0000],[150.5000,113.5000,0.0000],[150.5000,113.5000,33.0000],[153.5000,113.5000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[153.5000,80.5000,0.0000],[153.5000,113.5000,0.0000],[153.5000,113.5000,33.0000],[153.5000,80.5000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
+  begin; fc = ge.add_face([[150.5000,113.5000,0.0000],[150.5000,80.5000,0.0000],[150.5000,80.5000,33.0000],[150.5000,113.5000,33.0000]]); fc.material = defs['concrete_light']; fc.back_material = defs['concrete_light']; rescue; end
 rescue => e
   puts 'skip island_leg_r: ' + e.message
 end
@@ -1214,12 +1186,12 @@ begin
   g.name = 'island_shelf'
   g.layer = layers['Island']
   ge = g.entities
-  begin; fc = ge.add_face([[82.0000,86.5000,6.0000],[158.0000,86.5000,6.0000],[158.0000,98.5000,6.0000],[82.0000,98.5000,6.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[82.0000,86.5000,18.0000],[158.0000,86.5000,18.0000],[158.0000,98.5000,18.0000],[82.0000,98.5000,18.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[82.0000,86.5000,6.0000],[158.0000,86.5000,6.0000],[158.0000,86.5000,18.0000],[82.0000,86.5000,18.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[158.0000,98.5000,6.0000],[82.0000,98.5000,6.0000],[82.0000,98.5000,18.0000],[158.0000,98.5000,18.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[158.0000,86.5000,6.0000],[158.0000,98.5000,6.0000],[158.0000,98.5000,18.0000],[158.0000,86.5000,18.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[82.0000,98.5000,6.0000],[82.0000,86.5000,6.0000],[82.0000,86.5000,18.0000],[82.0000,98.5000,18.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[76.0000,98.0000,6.0000],[148.0000,98.0000,6.0000],[148.0000,110.0000,6.0000],[76.0000,110.0000,6.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[76.0000,98.0000,18.0000],[148.0000,98.0000,18.0000],[148.0000,110.0000,18.0000],[76.0000,110.0000,18.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[76.0000,98.0000,6.0000],[148.0000,98.0000,6.0000],[148.0000,98.0000,18.0000],[76.0000,98.0000,18.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[148.0000,110.0000,6.0000],[76.0000,110.0000,6.0000],[76.0000,110.0000,18.0000],[148.0000,110.0000,18.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[148.0000,98.0000,6.0000],[148.0000,110.0000,6.0000],[148.0000,110.0000,18.0000],[148.0000,98.0000,18.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[76.0000,110.0000,6.0000],[76.0000,98.0000,6.0000],[76.0000,98.0000,18.0000],[76.0000,110.0000,18.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
 rescue => e
   puts 'skip island_shelf: ' + e.message
 end
@@ -1242,12 +1214,12 @@ begin
   g.name = 'pergola_post_1'
   g.layer = layers['Pergola (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[170.0000,118.0000,0.0000],[176.0000,118.0000,0.0000],[176.0000,124.0000,0.0000],[170.0000,124.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[170.0000,118.0000,120.0000],[176.0000,118.0000,120.0000],[176.0000,124.0000,120.0000],[170.0000,124.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[170.0000,118.0000,0.0000],[176.0000,118.0000,0.0000],[176.0000,118.0000,120.0000],[170.0000,118.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[176.0000,124.0000,0.0000],[170.0000,124.0000,0.0000],[170.0000,124.0000,120.0000],[176.0000,124.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[176.0000,118.0000,0.0000],[176.0000,124.0000,0.0000],[176.0000,124.0000,120.0000],[176.0000,118.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[170.0000,124.0000,0.0000],[170.0000,118.0000,0.0000],[170.0000,118.0000,120.0000],[170.0000,124.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[150.0000,118.0000,0.0000],[156.0000,118.0000,0.0000],[156.0000,124.0000,0.0000],[150.0000,124.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[150.0000,118.0000,120.0000],[156.0000,118.0000,120.0000],[156.0000,124.0000,120.0000],[150.0000,124.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[150.0000,118.0000,0.0000],[156.0000,118.0000,0.0000],[156.0000,118.0000,120.0000],[150.0000,118.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[156.0000,124.0000,0.0000],[150.0000,124.0000,0.0000],[150.0000,124.0000,120.0000],[156.0000,124.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[156.0000,118.0000,0.0000],[156.0000,124.0000,0.0000],[156.0000,124.0000,120.0000],[156.0000,118.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[150.0000,124.0000,0.0000],[150.0000,118.0000,0.0000],[150.0000,118.0000,120.0000],[150.0000,124.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip pergola_post_1: ' + e.message
 end
@@ -1270,12 +1242,12 @@ begin
   g.name = 'pergola_post_3'
   g.layer = layers['Pergola (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[170.0000,-6.0000,0.0000],[176.0000,-6.0000,0.0000],[176.0000,0.0000,0.0000],[170.0000,0.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[170.0000,-6.0000,120.0000],[176.0000,-6.0000,120.0000],[176.0000,0.0000,120.0000],[170.0000,0.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[170.0000,-6.0000,0.0000],[176.0000,-6.0000,0.0000],[176.0000,-6.0000,120.0000],[170.0000,-6.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[176.0000,0.0000,0.0000],[170.0000,0.0000,0.0000],[170.0000,0.0000,120.0000],[176.0000,0.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[176.0000,-6.0000,0.0000],[176.0000,0.0000,0.0000],[176.0000,0.0000,120.0000],[176.0000,-6.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[170.0000,0.0000,0.0000],[170.0000,-6.0000,0.0000],[170.0000,-6.0000,120.0000],[170.0000,0.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[150.0000,-6.0000,0.0000],[156.0000,-6.0000,0.0000],[156.0000,0.0000,0.0000],[150.0000,0.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[150.0000,-6.0000,120.0000],[156.0000,-6.0000,120.0000],[156.0000,0.0000,120.0000],[150.0000,0.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[150.0000,-6.0000,0.0000],[156.0000,-6.0000,0.0000],[156.0000,-6.0000,120.0000],[150.0000,-6.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[156.0000,0.0000,0.0000],[150.0000,0.0000,0.0000],[150.0000,0.0000,120.0000],[156.0000,0.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[156.0000,-6.0000,0.0000],[156.0000,0.0000,0.0000],[156.0000,0.0000,120.0000],[156.0000,-6.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[150.0000,0.0000,0.0000],[150.0000,-6.0000,0.0000],[150.0000,-6.0000,120.0000],[150.0000,0.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip pergola_post_3: ' + e.message
 end
@@ -1298,12 +1270,12 @@ begin
   g.name = 'pergola_beam_r'
   g.layer = layers['Pergola (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[170.0000,-6.0000,120.0000],[176.0000,-6.0000,120.0000],[176.0000,124.0000,120.0000],[170.0000,124.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[170.0000,-6.0000,128.0000],[176.0000,-6.0000,128.0000],[176.0000,124.0000,128.0000],[170.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[170.0000,-6.0000,120.0000],[176.0000,-6.0000,120.0000],[176.0000,-6.0000,128.0000],[170.0000,-6.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[176.0000,124.0000,120.0000],[170.0000,124.0000,120.0000],[170.0000,124.0000,128.0000],[176.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[176.0000,-6.0000,120.0000],[176.0000,124.0000,120.0000],[176.0000,124.0000,128.0000],[176.0000,-6.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[170.0000,124.0000,120.0000],[170.0000,-6.0000,120.0000],[170.0000,-6.0000,128.0000],[170.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[150.0000,-6.0000,120.0000],[156.0000,-6.0000,120.0000],[156.0000,124.0000,120.0000],[150.0000,124.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[150.0000,-6.0000,128.0000],[156.0000,-6.0000,128.0000],[156.0000,124.0000,128.0000],[150.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[150.0000,-6.0000,120.0000],[156.0000,-6.0000,120.0000],[156.0000,-6.0000,128.0000],[150.0000,-6.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[156.0000,124.0000,120.0000],[150.0000,124.0000,120.0000],[150.0000,124.0000,128.0000],[156.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[156.0000,-6.0000,120.0000],[156.0000,124.0000,120.0000],[156.0000,124.0000,128.0000],[156.0000,-6.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[150.0000,124.0000,120.0000],[150.0000,-6.0000,120.0000],[150.0000,-6.0000,128.0000],[150.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip pergola_beam_r: ' + e.message
 end
@@ -1421,29 +1393,15 @@ rescue => e
 end
 begin
   g = ents.add_group
-  g.name = 'pergola_slat_8'
-  g.layer = layers['Pergola (context)']
-  ge = g.entities
-  begin; fc = ge.add_face([[166.0000,-6.0000,128.0000],[170.0000,-6.0000,128.0000],[170.0000,124.0000,128.0000],[166.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[166.0000,-6.0000,131.0000],[170.0000,-6.0000,131.0000],[170.0000,124.0000,131.0000],[166.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[166.0000,-6.0000,128.0000],[170.0000,-6.0000,128.0000],[170.0000,-6.0000,131.0000],[166.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[170.0000,124.0000,128.0000],[166.0000,124.0000,128.0000],[166.0000,124.0000,131.0000],[170.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[170.0000,-6.0000,128.0000],[170.0000,124.0000,128.0000],[170.0000,124.0000,131.0000],[170.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[166.0000,124.0000,128.0000],[166.0000,-6.0000,128.0000],[166.0000,-6.0000,131.0000],[166.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-rescue => e
-  puts 'skip pergola_slat_8: ' + e.message
-end
-begin
-  g = ents.add_group
   g.name = 'dining_top'
   g.layer = layers['Dining (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[34.0000,120.0000,29.0000],[106.0000,120.0000,29.0000],[106.0000,156.0000,29.0000],[34.0000,156.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[34.0000,120.0000,31.0000],[106.0000,120.0000,31.0000],[106.0000,156.0000,31.0000],[34.0000,156.0000,31.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[34.0000,120.0000,29.0000],[106.0000,120.0000,29.0000],[106.0000,120.0000,31.0000],[34.0000,120.0000,31.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[106.0000,156.0000,29.0000],[34.0000,156.0000,29.0000],[34.0000,156.0000,31.0000],[106.0000,156.0000,31.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[106.0000,120.0000,29.0000],[106.0000,156.0000,29.0000],[106.0000,156.0000,31.0000],[106.0000,120.0000,31.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[34.0000,156.0000,29.0000],[34.0000,120.0000,29.0000],[34.0000,120.0000,31.0000],[34.0000,156.0000,31.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[46.0000,126.0000,29.0000],[118.0000,126.0000,29.0000],[118.0000,162.0000,29.0000],[46.0000,162.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[46.0000,126.0000,31.0000],[118.0000,126.0000,31.0000],[118.0000,162.0000,31.0000],[46.0000,162.0000,31.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[46.0000,126.0000,29.0000],[118.0000,126.0000,29.0000],[118.0000,126.0000,31.0000],[46.0000,126.0000,31.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[118.0000,162.0000,29.0000],[46.0000,162.0000,29.0000],[46.0000,162.0000,31.0000],[118.0000,162.0000,31.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[118.0000,126.0000,29.0000],[118.0000,162.0000,29.0000],[118.0000,162.0000,31.0000],[118.0000,126.0000,31.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[46.0000,162.0000,29.0000],[46.0000,126.0000,29.0000],[46.0000,126.0000,31.0000],[46.0000,162.0000,31.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip dining_top: ' + e.message
 end
@@ -1452,12 +1410,12 @@ begin
   g.name = 'dining_leg_0'
   g.layer = layers['Dining (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[36.0000,122.0000,0.0000],[38.0000,122.0000,0.0000],[38.0000,124.0000,0.0000],[36.0000,124.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[36.0000,122.0000,29.0000],[38.0000,122.0000,29.0000],[38.0000,124.0000,29.0000],[36.0000,124.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[36.0000,122.0000,0.0000],[38.0000,122.0000,0.0000],[38.0000,122.0000,29.0000],[36.0000,122.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[38.0000,124.0000,0.0000],[36.0000,124.0000,0.0000],[36.0000,124.0000,29.0000],[38.0000,124.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[38.0000,122.0000,0.0000],[38.0000,124.0000,0.0000],[38.0000,124.0000,29.0000],[38.0000,122.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[36.0000,124.0000,0.0000],[36.0000,122.0000,0.0000],[36.0000,122.0000,29.0000],[36.0000,124.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[48.0000,128.0000,0.0000],[50.0000,128.0000,0.0000],[50.0000,130.0000,0.0000],[48.0000,130.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[48.0000,128.0000,29.0000],[50.0000,128.0000,29.0000],[50.0000,130.0000,29.0000],[48.0000,130.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[48.0000,128.0000,0.0000],[50.0000,128.0000,0.0000],[50.0000,128.0000,29.0000],[48.0000,128.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[50.0000,130.0000,0.0000],[48.0000,130.0000,0.0000],[48.0000,130.0000,29.0000],[50.0000,130.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[50.0000,128.0000,0.0000],[50.0000,130.0000,0.0000],[50.0000,130.0000,29.0000],[50.0000,128.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[48.0000,130.0000,0.0000],[48.0000,128.0000,0.0000],[48.0000,128.0000,29.0000],[48.0000,130.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip dining_leg_0: ' + e.message
 end
@@ -1466,12 +1424,12 @@ begin
   g.name = 'dining_leg_1'
   g.layer = layers['Dining (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[102.0000,122.0000,0.0000],[104.0000,122.0000,0.0000],[104.0000,124.0000,0.0000],[102.0000,124.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[102.0000,122.0000,29.0000],[104.0000,122.0000,29.0000],[104.0000,124.0000,29.0000],[102.0000,124.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[102.0000,122.0000,0.0000],[104.0000,122.0000,0.0000],[104.0000,122.0000,29.0000],[102.0000,122.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[104.0000,124.0000,0.0000],[102.0000,124.0000,0.0000],[102.0000,124.0000,29.0000],[104.0000,124.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[104.0000,122.0000,0.0000],[104.0000,124.0000,0.0000],[104.0000,124.0000,29.0000],[104.0000,122.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[102.0000,124.0000,0.0000],[102.0000,122.0000,0.0000],[102.0000,122.0000,29.0000],[102.0000,124.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[114.0000,128.0000,0.0000],[116.0000,128.0000,0.0000],[116.0000,130.0000,0.0000],[114.0000,130.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[114.0000,128.0000,29.0000],[116.0000,128.0000,29.0000],[116.0000,130.0000,29.0000],[114.0000,130.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[114.0000,128.0000,0.0000],[116.0000,128.0000,0.0000],[116.0000,128.0000,29.0000],[114.0000,128.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[116.0000,130.0000,0.0000],[114.0000,130.0000,0.0000],[114.0000,130.0000,29.0000],[116.0000,130.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[116.0000,128.0000,0.0000],[116.0000,130.0000,0.0000],[116.0000,130.0000,29.0000],[116.0000,128.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[114.0000,130.0000,0.0000],[114.0000,128.0000,0.0000],[114.0000,128.0000,29.0000],[114.0000,130.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip dining_leg_1: ' + e.message
 end
@@ -1480,12 +1438,12 @@ begin
   g.name = 'dining_leg_2'
   g.layer = layers['Dining (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[36.0000,152.0000,0.0000],[38.0000,152.0000,0.0000],[38.0000,154.0000,0.0000],[36.0000,154.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[36.0000,152.0000,29.0000],[38.0000,152.0000,29.0000],[38.0000,154.0000,29.0000],[36.0000,154.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[36.0000,152.0000,0.0000],[38.0000,152.0000,0.0000],[38.0000,152.0000,29.0000],[36.0000,152.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[38.0000,154.0000,0.0000],[36.0000,154.0000,0.0000],[36.0000,154.0000,29.0000],[38.0000,154.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[38.0000,152.0000,0.0000],[38.0000,154.0000,0.0000],[38.0000,154.0000,29.0000],[38.0000,152.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[36.0000,154.0000,0.0000],[36.0000,152.0000,0.0000],[36.0000,152.0000,29.0000],[36.0000,154.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[48.0000,158.0000,0.0000],[50.0000,158.0000,0.0000],[50.0000,160.0000,0.0000],[48.0000,160.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[48.0000,158.0000,29.0000],[50.0000,158.0000,29.0000],[50.0000,160.0000,29.0000],[48.0000,160.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[48.0000,158.0000,0.0000],[50.0000,158.0000,0.0000],[50.0000,158.0000,29.0000],[48.0000,158.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[50.0000,160.0000,0.0000],[48.0000,160.0000,0.0000],[48.0000,160.0000,29.0000],[50.0000,160.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[50.0000,158.0000,0.0000],[50.0000,160.0000,0.0000],[50.0000,160.0000,29.0000],[50.0000,158.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[48.0000,160.0000,0.0000],[48.0000,158.0000,0.0000],[48.0000,158.0000,29.0000],[48.0000,160.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip dining_leg_2: ' + e.message
 end
@@ -1494,12 +1452,12 @@ begin
   g.name = 'dining_leg_3'
   g.layer = layers['Dining (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[102.0000,152.0000,0.0000],[104.0000,152.0000,0.0000],[104.0000,154.0000,0.0000],[102.0000,154.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[102.0000,152.0000,29.0000],[104.0000,152.0000,29.0000],[104.0000,154.0000,29.0000],[102.0000,154.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[102.0000,152.0000,0.0000],[104.0000,152.0000,0.0000],[104.0000,152.0000,29.0000],[102.0000,152.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[104.0000,154.0000,0.0000],[102.0000,154.0000,0.0000],[102.0000,154.0000,29.0000],[104.0000,154.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[104.0000,152.0000,0.0000],[104.0000,154.0000,0.0000],[104.0000,154.0000,29.0000],[104.0000,152.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[102.0000,154.0000,0.0000],[102.0000,152.0000,0.0000],[102.0000,152.0000,29.0000],[102.0000,154.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[114.0000,158.0000,0.0000],[116.0000,158.0000,0.0000],[116.0000,160.0000,0.0000],[114.0000,160.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[114.0000,158.0000,29.0000],[116.0000,158.0000,29.0000],[116.0000,160.0000,29.0000],[114.0000,160.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[114.0000,158.0000,0.0000],[116.0000,158.0000,0.0000],[116.0000,158.0000,29.0000],[114.0000,158.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[116.0000,160.0000,0.0000],[114.0000,160.0000,0.0000],[114.0000,160.0000,29.0000],[116.0000,160.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[116.0000,158.0000,0.0000],[116.0000,160.0000,0.0000],[116.0000,160.0000,29.0000],[116.0000,158.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[114.0000,160.0000,0.0000],[114.0000,158.0000,0.0000],[114.0000,158.0000,29.0000],[114.0000,160.0000,29.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip dining_leg_3: ' + e.message
 end

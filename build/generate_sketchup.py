@@ -1,32 +1,7 @@
-from spec.geometry import (
-    MATERIALS, TAGS, box_faces, ellipsoid_dome_faces,
-    arch_prism_faces, frustum_faces,
-)
+from spec.geometry import MATERIALS, TAGS, part_faces
 
 def _faces_for(part):
-    s = part.shape
-    if s == "box":
-        return box_faces(part.origin, part.size)
-    if s == "dome":
-        cx, cy, z0 = part.origin; pr = part.params
-        verts, faces = ellipsoid_dome_faces(cx, cy, z0, pr["rx"], pr["ry"],
-                                             pr["height"], pr.get("nlat", 12),
-                                             pr.get("nlong", 24))
-        return [[verts[i] for i in f] for f in faces]
-    if s == "arch_niche":
-        x, y0, z0 = part.origin; pr = part.params
-        verts, faces = arch_prism_faces(x, y0, z0, pr["w"], pr["depth"],
-                                        pr["rect_h"], pr["arch_h"])
-        return [[verts[i] for i in f] for f in faces]
-    if s == "frustum":
-        cx, cy, z0 = part.origin; pr = part.params
-        verts, faces = frustum_faces(cx, cy, z0, pr["w0"], pr["d0"],
-                                     pr["w1"], pr["d1"], pr["height"])
-        return [[verts[i] for i in f] for f in faces]
-    if s == "cylinder":
-        cx, cy, z0 = part.origin; w, d, h = part.size
-        return box_faces((cx - w / 2, cy - d / 2, z0), (w, d, h))
-    return []
+    return part_faces(part)
 
 def _pt(v): return f"[{v[0]:.4f},{v[1]:.4f},{v[2]:.4f}]"
 

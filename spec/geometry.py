@@ -121,3 +121,58 @@ def frustum_faces(cx, cy, z0, w0, d0, w1, d1, height):
         k2 = (k + 1) % 4
         faces.append((k, k2, 4 + k2, 4 + k))
     return verts, faces
+
+
+# ---- Centralized face generation: rotation about Z + optional global X-mirror ----
+# All emitters (renderer, SketchUp generator, exporters) call part_faces() so
+# geometry is defined once and orientation stays consistent everywhere.
+MIRROR_X = False      # set True to mirror the whole model left<->right
+MIRROR_CX = 0.0       # X value the mirror reflects about
+
+def _raw_faces(part):
+    s = part.shape
+    if s == "box":
+        return box_faces(part.origin, part.size)
+    if s == "dome":
+        cx, cy, z0 = part.origin; pr = part.params
+        v, f = ellipsoid_dome_faces(cx, cy, z0, pr["rx"], pr["ry"], pr["height"],
+                                    pr.get("nlat", 12), pr.get("nlong", 24))
+        return [[v[i] for i in face] for face in f]
+    if s == "arch_niche":
+        x, y0, z0 = part.origin; pr = part.params
+        v, f = arch_prism_faces(x, y0, z0, pr["w"], pr["depth"], pr["rect_h"], pr["arch_h"])
+        return [[v[i] for i in face] for face in f]
+    if s == "frustum":
+        cx, cy, z0 = part.origin; pr = part.params
+        v, f = frustum_faces(cx, cy, z0, pr["w0"], pr["d0"], pr["w1"], pr["d1"], pr["height"])
+        return [[v[i] for i in face] for face in f]
+    if s == "cylinder":
+        cx, cy, z0 = part.origin; w, d, h = part.size
+        return box_faces((cx - w / 2, cy - d / 2, z0), (w, d, h))
+    return []
+
+def _rot_z(v, deg, px, py):
+    a = math.radians(deg); ca, sa = math.cos(a), math.sin(a)
+    x, y, z = v; dx, dy = x - px, y - py
+    return (px + dx * ca - dy * sa, py + dx * sa + dy * ca, z)
+
+def part_faces(part):
+    """Faces for any part, with per-part Z-rotation (params rot_deg about pivot)
+    and the global X-mirror applied. Winding is reversed on mirror to keep
+    outward normals."""
+    faces = _raw_faces(part)
+    rot = part.params.get("rot_deg")
+    if rot:
+        px, py = part.params.get("pivot", (0.0, 0.0))
+        faces = [[_rot_z(v, rot, px, py) for v in f] for f in faces]
+    if MIRROR_X:
+        faces = [[(2 * MIRROR_CX - v[0], v[1], v[2]) for v in reversed(f)] for f in faces]
+    return faces
+
+def footprint_xy(part):
+    """Axis-aligned XY bounds of a part after rotation/mirror (for plan + checks)."""
+    xs, ys = [], []
+    for f in part_faces(part):
+        for v in f:
+            xs.append(v[0]); ys.append(v[1])
+    return (min(xs), min(ys), max(xs), max(ys))
