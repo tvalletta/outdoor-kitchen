@@ -2,9 +2,15 @@ from spec import kitchen_spec as K
 
 def test_counter_constants():
     assert K.COUNTER_H == 36
-    assert K.COUNTER_DEPTH == 25.5
+    assert K.COUNTER_DEPTH == 28.5      # deep enough for the 29" griddle
+    assert K.BOX_DEPTH == 27
     assert K.BOX_H == 34 and K.TOP_T == 2
     assert K.WALL_H == 46
+
+def test_counter_deep_enough_for_griddle():
+    # griddle overall depth 29" must be within counter + a small front lip
+    assert K.COUNTER_DEPTH >= 24.25      # houses the 24.25" griddle cutout
+    assert 29 - K.COUNTER_DEPTH <= 1.5   # at most ~1.5" of front-control overhang
 
 def test_run_extents():
     assert K.BACK_END_X == 168

@@ -12,8 +12,8 @@ from spec.geometry import box, Part
 COUNTER_H = 36
 BOX_H = 34
 TOP_T = 2
-COUNTER_DEPTH = 25.5
-BOX_DEPTH = 24
+COUNTER_DEPTH = 28.5   # 27" box + 1.5" overhang — deep enough for the 29" griddle
+BOX_DEPTH = 27
 TOE_H = 4
 TOE_DEPTH = 3
 WALL_T = 6
@@ -120,10 +120,11 @@ def build_appliances():
                       (2, 2, 16.625), "stainless",
                       "Kohler Simplice K-596-VS (spout 9.6H reach 9)",
                       {"radius": 1.0}))
-    # Fire pit (freestanding, foreground-left — as in the photo)
-    parts.append(box("fire_pit", "Fire Pit", (-42, 150, 0), (60, 27, 17),
+    # Fire pit: perpendicular to the island (long axis along Y), aligned just off
+    # the island's left end, in the foreground-left — as in the photo.
+    parts.append(box("fire_pit", "Fire Pit", (45, 118, 0), (27, 60, 17),
                      "concrete_light", "Elementi Granville 60 OFG121LG (60x27x17)"))
-    parts.append(box("fire_pit_flame", "Fire Pit", (-32.65, 157.85, 17), (41.3, 11.3, 6),
+    parts.append(box("fire_pit_flame", "Fire Pit", (52.85, 127.35, 17), (11.3, 41.3, 6),
                      "flame_glow"))
     return parts
 
@@ -212,8 +213,9 @@ def build_island_and_context():
         parts.append(box(f"pergola_slat_{k}", "Pergola (context)",
                          (px0, y, PERGOLA_H + 8), (px1 - px0, 4, 3), "wood_teak"))
         y += 16; k += 1
-    # --- Dining table + chairs (context), positioned like the photo ---
-    tx0, tx1, ty0, ty1 = 60, 138, 148, 186
+    # --- Dining table + chairs (context) — shifted along the island axis (+X,
+    #     away from the griddle) and farther out from the pavilion (+Y). ---
+    tx0, tx1, ty0, ty1 = 84, 162, 170, 208
     parts.append(box("dining_top", "Dining (context)",
                      (tx0, ty0, 29), (tx1 - tx0, ty1 - ty0, 2), "wood_teak"))
     for i, (lx, ly) in enumerate([(tx0 + 2, ty0 + 2), (tx1 - 4, ty0 + 2),

@@ -8,7 +8,9 @@ def test_appliance_overall_dims_match_verified():
     # griddle & side burner sit on the west leg → rotated 90°: width runs along Y.
     assert p["griddle"].size == (29, 40, 16.3125)
     assert p["side_burner"].size == (19.5, 12.5, 4.5)
-    assert p["fire_pit"].size == (60, 27, 17)
+    # fire pit turned perpendicular to the island → 60" length now runs along Y
+    assert sorted(p["fire_pit"].size) == [17, 27, 60]
+    assert p["fire_pit"].size == (27, 60, 17)
 
 def test_appliances_have_model_labels():
     p = _by_name(K.build_appliances())
