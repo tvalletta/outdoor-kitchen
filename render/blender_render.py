@@ -80,7 +80,7 @@ ground.data.materials.append(gm)
 world = bpy.data.worlds.new("W"); bpy.context.scene.world = world
 world.use_nodes = True
 world.node_tree.nodes["Background"].inputs[0].default_value = (0.62, 0.72, 0.85, 1)
-world.node_tree.nodes["Background"].inputs[1].default_value = 0.6
+world.node_tree.nodes["Background"].inputs[1].default_value = 0.95  # ambient fill
 
 sun_data = bpy.data.lights.new("Sun", "SUN"); sun_data.energy = 4.0
 sun_data.color = (1.0, 0.93, 0.82); sun_data.angle = math.radians(2)
@@ -104,6 +104,14 @@ look_at = mathutils.Vector((center.x, center.y - size.y * 0.15, mins.z + size.z 
 direction = look_at - cam.location
 cam.rotation_euler = direction.to_track_quat("-Z", "Y").to_euler()
 bpy.context.scene.camera = cam
+
+# soft fill co-located with the camera so no camera-facing surface is unlit
+head_data = bpy.data.lights.new("Head", "POINT")
+head_data.energy = (size.x ** 2 + size.z ** 2) * 1.5
+head_data.shadow_soft_size = size.x
+head = bpy.data.objects.new("Head", head_data)
+bpy.context.collection.objects.link(head)
+head.location = cam.location
 
 # --- render settings (Cycles) ---
 scn = bpy.context.scene

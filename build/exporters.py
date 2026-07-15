@@ -69,7 +69,7 @@ def export_all(parts, outdir, include_context=True):
     v = web.vertices.copy()
     v[:, 0] = 2 * cx - v[:, 0]              # mirror X (model-viewer flips handedness)
     web.vertices = v
-    web.faces = np.fliplr(web.faces)         # reverse winding → normals stay OUTWARD
+    web.faces = np.fliplr(web.faces)         # reverse winding → normals back OUTWARD
     glb = os.path.join(outdir, "kitchen.glb")
     web.export(glb)
     paths["glb"] = glb

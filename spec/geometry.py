@@ -62,8 +62,8 @@ def box_faces(origin, size):
         (x, y, z + h), (x + w, y, z + h), (x + w, y + d, z + h), (x, y + d, z + h),
     ]
     return [
-        [v[0], v[1], v[2], v[3]],  # bottom
-        [v[4], v[5], v[6], v[7]],  # top
+        [v[0], v[3], v[2], v[1]],  # bottom (-z, outward-wound)
+        [v[4], v[5], v[6], v[7]],  # top (+z)
         [v[0], v[1], v[5], v[4]],  # front (-y)
         [v[2], v[3], v[7], v[6]],  # back (+y)
         [v[1], v[2], v[6], v[5]],  # right (+x)

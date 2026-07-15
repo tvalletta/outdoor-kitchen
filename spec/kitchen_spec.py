@@ -120,10 +120,10 @@ def build_appliances():
                       (2, 2, 16.625), "stainless",
                       "Kohler Simplice K-596-VS (spout 9.6H reach 9)",
                       {"radius": 1.0}))
-    # Fire pit (freestanding, foreground-left)
-    parts.append(box("fire_pit", "Fire Pit", (-30, 158, 0), (60, 27, 17),
+    # Fire pit (freestanding, foreground-left — as in the photo)
+    parts.append(box("fire_pit", "Fire Pit", (-42, 150, 0), (60, 27, 17),
                      "concrete_light", "Elementi Granville 60 OFG121LG (60x27x17)"))
-    parts.append(box("fire_pit_flame", "Fire Pit", (-19.35, 165.85, 17), (41.3, 11.3, 6),
+    parts.append(box("fire_pit_flame", "Fire Pit", (-32.65, 157.85, 17), (41.3, 11.3, 6),
                      "flame_glow"))
     return parts
 
@@ -141,10 +141,11 @@ def build_oven():
     # Masonry base tower (white stucco)
     parts.append(_oven_part(box("oven_base", "Pizza Oven Enclosure",
                      (x0, y0, 0), (OVEN_W, OVEN_D, OVEN_BASE_H), "stucco_white")))
-    # Wood-storage arched niche on the front face of the base
+    # Wood-storage arched niche: a shallow dark recess set INTO the front face
+    # (small depth, sitting just at the face so it reads as an opening, not a slab)
     parts.append(_oven_part(Part("oven_base_niche", "Pizza Oven Enclosure", "arch_niche",
-                     (OVEN_CX - 12, y0 + OVEN_D - 2, 6), (24, 2, 0), "oven_dark",
-                     None, {"w": 24, "depth": 2, "rect_h": 16, "arch_h": 6})))
+                     (OVEN_CX - 9, y0 + OVEN_D - 4, 8), (18, 3, 0), "oven_dark",
+                     None, {"w": 18, "depth": 3, "rect_h": 12, "arch_h": 5})))
     # Hearth slab (cooking floor at Z=45)
     parts.append(_oven_part(box("oven_hearth", "Pizza Oven Enclosure",
                      (x0, y0, OVEN_BASE_H), (OVEN_W, OVEN_D, HEARTH_TOP - OVEN_BASE_H),
@@ -192,46 +193,58 @@ def build_island_and_context():
                      "concrete_light"))
     parts.append(box("island_shelf", "Island",
                      (ISL_X0 + 4, ISL_Y0 + 16, 6), (ISL_W - 8, 12, 12), "oven_dark"))
-    # --- Pergola (context) — spans the full kitchen so the half-walls never
-    #     extend past the roof; posts land at the wall corners. ---
-    px0, px1 = -WALL_T, BACK_END_X                  # match back-wall X extent (-6..168)
-    py0, py1 = -WALL_T, LEFT_END_Y                   # match wall depth (-6..128)
+    # --- Pergola (context) — covers the full kitchen; posts sit just OUTSIDE the
+    #     wall corners (1" clearance) so the roof reaches the corners without the
+    #     posts embedding in the half-walls (which caused z-fighting). ---
+    px0, px1 = -13, BACK_END_X + 1          # -13..169 (walls span -6..168)
+    py0, py1 = -13, LEFT_END_Y + 1           # -13..129 (walls span -6..128)
     for i, (px, py) in enumerate([(px0, py0), (px1 - 6, py0),
                                    (px0, py1 - 6), (px1 - 6, py1 - 6)]):
         parts.append(box(f"pergola_post_{i}", "Pergola (context)",
                          (px, py, 0), (6, 6, PERGOLA_H), "wood_teak"))
-    # side beams run front→back at each edge
     parts.append(box("pergola_beam_l", "Pergola (context)",
                      (px0, py0, PERGOLA_H), (6, py1 - py0, 8), "wood_teak"))
     parts.append(box("pergola_beam_r", "Pergola (context)",
                      (px1 - 6, py0, PERGOLA_H), (6, py1 - py0, 8), "wood_teak"))
-    # slats run left→right across the full width, spaced in depth
     k = 0
     y = py0
     while y < py1:
         parts.append(box(f"pergola_slat_{k}", "Pergola (context)",
                          (px0, y, PERGOLA_H + 8), (px1 - px0, 4, 3), "wood_teak"))
         y += 16; k += 1
-    # --- Dining table + chairs (context) — centered in front, like the photo ---
-    tx0, tx1, ty0, ty1 = 54, 126, 132, 170
+    # --- Dining table + chairs (context), positioned like the photo ---
+    tx0, tx1, ty0, ty1 = 60, 138, 148, 186
     parts.append(box("dining_top", "Dining (context)",
                      (tx0, ty0, 29), (tx1 - tx0, ty1 - ty0, 2), "wood_teak"))
     for i, (lx, ly) in enumerate([(tx0 + 2, ty0 + 2), (tx1 - 4, ty0 + 2),
                                    (tx0 + 2, ty1 - 4), (tx1 - 4, ty1 - 4)]):
         parts.append(box(f"dining_leg_{i}", "Dining (context)",
                          (lx, ly, 0), (2, 2, 29), "wood_teak"))
-    # 3 chairs on each long side
-    for j, cx in enumerate((tx0 + 5, (tx0 + tx1) / 2 - 9, tx1 - 23)):
-        parts += _chair(f"chair_n{j}", cx, ty0 - 20)
-        parts += _chair(f"chair_s{j}", cx, ty1 + 2)
+    # chairs on all four sides, every one facing the table
+    for j, cx in enumerate((tx0 + 6, (tx0 + tx1) / 2 - 9, tx1 - 24)):
+        parts += _chair(f"chair_n{j}", cx, ty0 - 20, "+y")     # behind → faces +Y (table)
+        parts += _chair(f"chair_s{j}", cx, ty1 + 2, "-y")      # front → faces -Y (table)
+    cy = (ty0 + ty1) / 2 - 9
+    parts += _chair("chair_w", tx0 - 20, cy, "+x")             # west end → faces +X
+    parts += _chair("chair_e", tx1 + 2, cy, "-x")              # east end → faces -X
     return parts
 
 
-def _chair(name, x, y):
-    return [
-        box(f"{name}_seat", "Dining (context)", (x, y, 16.5), (18, 18, 1.5), "cabinet_gray"),
-        box(f"{name}_back", "Dining (context)", (x, y, 18), (18, 2, 15), "cabinet_gray"),
-    ]
+def _chair(name, x, y, facing):
+    """Seat 18x18 at (x,y) with the backrest on the side OPPOSITE `facing`,
+    so the chair faces the table."""
+    parts = [box(f"{name}_seat", "Dining (context)", (x, y, 16.5),
+                 (18, 18, 1.5), "cabinet_gray")]
+    if facing == "+y":
+        bo, bs = (x, y, 18), (18, 2, 15)
+    elif facing == "-y":
+        bo, bs = (x, y + 16, 18), (18, 2, 15)
+    elif facing == "+x":
+        bo, bs = (x, y, 18), (2, 18, 15)
+    else:  # "-x"
+        bo, bs = (x + 16, y, 18), (2, 18, 15)
+    parts.append(box(f"{name}_back", "Dining (context)", bo, bs, "cabinet_gray"))
+    return parts
 
 
 def build_parts():
