@@ -12,7 +12,7 @@ import bpy, sys, math, mathutils
 argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
 glb = argv[0] if argv else "out/kitchen.glb"
 out = argv[1] if len(argv) > 1 else "out/blender_render.png"
-do_mirror = "nomirror" not in argv        # default: mirror (matches plan/photo)
+do_mirror = "mirror" in argv    # glb is already X-mirrored for correct handedness
 
 # --- clean scene ---
 bpy.ops.wm.read_factory_settings(use_empty=True)

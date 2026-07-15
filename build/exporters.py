@@ -38,9 +38,12 @@ def build_scene(parts, include_context=True):
 
 def export_all(parts, outdir, include_context=True):
     """Write kitchen.obj + kitchen.dae (Z-up, for SketchUp import) and
-    kitchen.glb (Y-up, for glTF/browser). Returns {ext: path}. DAE is written
-    from a single concatenated mesh (trimesh scene export has no COLLADA writer);
-    if that fails it is skipped and reported under 'dae_error'."""
+    kitchen.glb (Y-up + X-mirror, for glTF/browser). Returns {ext: path}.
+
+    The GLB is Y-up AND mirrored in X: model-viewer (glTF, Y-up) renders with
+    the opposite handedness from the source, so without the mirror the browser
+    shows the layout flipped vs. the plan/photo. OBJ/DAE stay in native Z-up
+    spec coordinates (SketchUp imports them with correct handedness)."""
     os.makedirs(outdir, exist_ok=True)
     paths = {}
     scene_z = build_scene(parts, include_context)
@@ -49,17 +52,25 @@ def export_all(parts, outdir, include_context=True):
     scene_z.export(obj)
     paths["obj"] = obj
     # DAE (Z-up) — concatenate to one colored mesh, export via pycollada
+    combined = trimesh.util.concatenate(list(scene_z.dump()))
     try:
-        combined = trimesh.util.concatenate(list(scene_z.dump()))
         dae = os.path.join(outdir, "kitchen.dae")
         combined.export(dae)
         paths["dae"] = dae
     except Exception as e:  # pragma: no cover - depends on optional writer
         paths["dae_error"] = str(e)
-    # GLB (Y-up) for glTF/web viewers
-    scene_y = build_scene(parts, include_context)
-    scene_y.apply_transform(rotation_matrix(-np.pi / 2, [1, 0, 0]))
+    # GLB (Y-up + X-mirror) for glTF/web viewers. Mirror by negating X on the
+    # baked vertices and flipping winding via invert() so normals stay OUTWARD
+    # (a plain reflection matrix leaves normals inward → model-viewer culls them
+    # and the model renders invisible).
+    web = trimesh.util.concatenate(list(scene_z.dump()))
+    web.apply_transform(rotation_matrix(-np.pi / 2, [1, 0, 0]))
+    cx = float(web.bounds[:, 0].mean())
+    v = web.vertices.copy()
+    v[:, 0] = 2 * cx - v[:, 0]              # mirror X (model-viewer flips handedness)
+    web.vertices = v
+    web.faces = np.fliplr(web.faces)         # reverse winding → normals stay OUTWARD
     glb = os.path.join(outdir, "kitchen.glb")
-    scene_y.export(glb)
+    web.export(glb)
     paths["glb"] = glb
     return paths

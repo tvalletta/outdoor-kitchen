@@ -192,18 +192,26 @@ def build_island_and_context():
                      "concrete_light"))
     parts.append(box("island_shelf", "Island",
                      (ISL_X0 + 4, ISL_Y0 + 16, 6), (ISL_W - 8, 12, 12), "oven_dark"))
-    # --- Pergola (context) ---
-    posts = [(6, 118), (150, 118), (6, -6), (150, -6)]
-    for i, (px, py) in enumerate(posts):
+    # --- Pergola (context) — spans the full kitchen so the half-walls never
+    #     extend past the roof; posts land at the wall corners. ---
+    px0, px1 = -WALL_T, BACK_END_X                  # match back-wall X extent (-6..168)
+    py0, py1 = -WALL_T, LEFT_END_Y                   # match wall depth (-6..128)
+    for i, (px, py) in enumerate([(px0, py0), (px1 - 6, py0),
+                                   (px0, py1 - 6), (px1 - 6, py1 - 6)]):
         parts.append(box(f"pergola_post_{i}", "Pergola (context)",
                          (px, py, 0), (6, 6, PERGOLA_H), "wood_teak"))
+    # side beams run front→back at each edge
     parts.append(box("pergola_beam_l", "Pergola (context)",
-                     (6, -6, PERGOLA_H), (6, 130, 8), "wood_teak"))
+                     (px0, py0, PERGOLA_H), (6, py1 - py0, 8), "wood_teak"))
     parts.append(box("pergola_beam_r", "Pergola (context)",
-                     (150, -6, PERGOLA_H), (6, 130, 8), "wood_teak"))
-    for k in range(8):
+                     (px1 - 6, py0, PERGOLA_H), (6, py1 - py0, 8), "wood_teak"))
+    # slats run left→right across the full width, spaced in depth
+    k = 0
+    y = py0
+    while y < py1:
         parts.append(box(f"pergola_slat_{k}", "Pergola (context)",
-                         (6 + k * 20, -6, PERGOLA_H + 8), (4, 130, 3), "wood_teak"))
+                         (px0, y, PERGOLA_H + 8), (px1 - px0, 4, 3), "wood_teak"))
+        y += 16; k += 1
     # --- Dining table + chairs (context) — centered in front, like the photo ---
     tx0, tx1, ty0, ty1 = 54, 126, 132, 170
     parts.append(box("dining_top", "Dining (context)",

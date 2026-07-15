@@ -1200,12 +1200,12 @@ begin
   g.name = 'pergola_post_0'
   g.layer = layers['Pergola (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[6.0000,118.0000,0.0000],[12.0000,118.0000,0.0000],[12.0000,124.0000,0.0000],[6.0000,124.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[6.0000,118.0000,120.0000],[12.0000,118.0000,120.0000],[12.0000,124.0000,120.0000],[6.0000,124.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[6.0000,118.0000,0.0000],[12.0000,118.0000,0.0000],[12.0000,118.0000,120.0000],[6.0000,118.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[12.0000,124.0000,0.0000],[6.0000,124.0000,0.0000],[6.0000,124.0000,120.0000],[12.0000,124.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[12.0000,118.0000,0.0000],[12.0000,124.0000,0.0000],[12.0000,124.0000,120.0000],[12.0000,118.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[6.0000,124.0000,0.0000],[6.0000,118.0000,0.0000],[6.0000,118.0000,120.0000],[6.0000,124.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,-6.0000,0.0000],[0.0000,-6.0000,0.0000],[0.0000,0.0000,0.0000],[-6.0000,0.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,-6.0000,120.0000],[0.0000,-6.0000,120.0000],[0.0000,0.0000,120.0000],[-6.0000,0.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,-6.0000,0.0000],[0.0000,-6.0000,0.0000],[0.0000,-6.0000,120.0000],[-6.0000,-6.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[0.0000,0.0000,0.0000],[-6.0000,0.0000,0.0000],[-6.0000,0.0000,120.0000],[0.0000,0.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[0.0000,-6.0000,0.0000],[0.0000,0.0000,0.0000],[0.0000,0.0000,120.0000],[0.0000,-6.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,0.0000,0.0000],[-6.0000,-6.0000,0.0000],[-6.0000,-6.0000,120.0000],[-6.0000,0.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip pergola_post_0: ' + e.message
 end
@@ -1214,12 +1214,12 @@ begin
   g.name = 'pergola_post_1'
   g.layer = layers['Pergola (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[150.0000,118.0000,0.0000],[156.0000,118.0000,0.0000],[156.0000,124.0000,0.0000],[150.0000,124.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[150.0000,118.0000,120.0000],[156.0000,118.0000,120.0000],[156.0000,124.0000,120.0000],[150.0000,124.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[150.0000,118.0000,0.0000],[156.0000,118.0000,0.0000],[156.0000,118.0000,120.0000],[150.0000,118.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[156.0000,124.0000,0.0000],[150.0000,124.0000,0.0000],[150.0000,124.0000,120.0000],[156.0000,124.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[156.0000,118.0000,0.0000],[156.0000,124.0000,0.0000],[156.0000,124.0000,120.0000],[156.0000,118.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[150.0000,124.0000,0.0000],[150.0000,118.0000,0.0000],[150.0000,118.0000,120.0000],[150.0000,124.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[162.0000,-6.0000,0.0000],[168.0000,-6.0000,0.0000],[168.0000,0.0000,0.0000],[162.0000,0.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[162.0000,-6.0000,120.0000],[168.0000,-6.0000,120.0000],[168.0000,0.0000,120.0000],[162.0000,0.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[162.0000,-6.0000,0.0000],[168.0000,-6.0000,0.0000],[168.0000,-6.0000,120.0000],[162.0000,-6.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,0.0000,0.0000],[162.0000,0.0000,0.0000],[162.0000,0.0000,120.0000],[168.0000,0.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,-6.0000,0.0000],[168.0000,0.0000,0.0000],[168.0000,0.0000,120.0000],[168.0000,-6.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[162.0000,0.0000,0.0000],[162.0000,-6.0000,0.0000],[162.0000,-6.0000,120.0000],[162.0000,0.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip pergola_post_1: ' + e.message
 end
@@ -1228,12 +1228,12 @@ begin
   g.name = 'pergola_post_2'
   g.layer = layers['Pergola (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[6.0000,-6.0000,0.0000],[12.0000,-6.0000,0.0000],[12.0000,0.0000,0.0000],[6.0000,0.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[6.0000,-6.0000,120.0000],[12.0000,-6.0000,120.0000],[12.0000,0.0000,120.0000],[6.0000,0.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[6.0000,-6.0000,0.0000],[12.0000,-6.0000,0.0000],[12.0000,-6.0000,120.0000],[6.0000,-6.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[12.0000,0.0000,0.0000],[6.0000,0.0000,0.0000],[6.0000,0.0000,120.0000],[12.0000,0.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[12.0000,-6.0000,0.0000],[12.0000,0.0000,0.0000],[12.0000,0.0000,120.0000],[12.0000,-6.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[6.0000,0.0000,0.0000],[6.0000,-6.0000,0.0000],[6.0000,-6.0000,120.0000],[6.0000,0.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,122.0000,0.0000],[0.0000,122.0000,0.0000],[0.0000,128.0000,0.0000],[-6.0000,128.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,122.0000,120.0000],[0.0000,122.0000,120.0000],[0.0000,128.0000,120.0000],[-6.0000,128.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,122.0000,0.0000],[0.0000,122.0000,0.0000],[0.0000,122.0000,120.0000],[-6.0000,122.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[0.0000,128.0000,0.0000],[-6.0000,128.0000,0.0000],[-6.0000,128.0000,120.0000],[0.0000,128.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[0.0000,122.0000,0.0000],[0.0000,128.0000,0.0000],[0.0000,128.0000,120.0000],[0.0000,122.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,128.0000,0.0000],[-6.0000,122.0000,0.0000],[-6.0000,122.0000,120.0000],[-6.0000,128.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip pergola_post_2: ' + e.message
 end
@@ -1242,12 +1242,12 @@ begin
   g.name = 'pergola_post_3'
   g.layer = layers['Pergola (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[150.0000,-6.0000,0.0000],[156.0000,-6.0000,0.0000],[156.0000,0.0000,0.0000],[150.0000,0.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[150.0000,-6.0000,120.0000],[156.0000,-6.0000,120.0000],[156.0000,0.0000,120.0000],[150.0000,0.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[150.0000,-6.0000,0.0000],[156.0000,-6.0000,0.0000],[156.0000,-6.0000,120.0000],[150.0000,-6.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[156.0000,0.0000,0.0000],[150.0000,0.0000,0.0000],[150.0000,0.0000,120.0000],[156.0000,0.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[156.0000,-6.0000,0.0000],[156.0000,0.0000,0.0000],[156.0000,0.0000,120.0000],[156.0000,-6.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[150.0000,0.0000,0.0000],[150.0000,-6.0000,0.0000],[150.0000,-6.0000,120.0000],[150.0000,0.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[162.0000,122.0000,0.0000],[168.0000,122.0000,0.0000],[168.0000,128.0000,0.0000],[162.0000,128.0000,0.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[162.0000,122.0000,120.0000],[168.0000,122.0000,120.0000],[168.0000,128.0000,120.0000],[162.0000,128.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[162.0000,122.0000,0.0000],[168.0000,122.0000,0.0000],[168.0000,122.0000,120.0000],[162.0000,122.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,128.0000,0.0000],[162.0000,128.0000,0.0000],[162.0000,128.0000,120.0000],[168.0000,128.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,122.0000,0.0000],[168.0000,128.0000,0.0000],[168.0000,128.0000,120.0000],[168.0000,122.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[162.0000,128.0000,0.0000],[162.0000,122.0000,0.0000],[162.0000,122.0000,120.0000],[162.0000,128.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip pergola_post_3: ' + e.message
 end
@@ -1256,12 +1256,12 @@ begin
   g.name = 'pergola_beam_l'
   g.layer = layers['Pergola (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[6.0000,-6.0000,120.0000],[12.0000,-6.0000,120.0000],[12.0000,124.0000,120.0000],[6.0000,124.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[6.0000,-6.0000,128.0000],[12.0000,-6.0000,128.0000],[12.0000,124.0000,128.0000],[6.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[6.0000,-6.0000,120.0000],[12.0000,-6.0000,120.0000],[12.0000,-6.0000,128.0000],[6.0000,-6.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[12.0000,124.0000,120.0000],[6.0000,124.0000,120.0000],[6.0000,124.0000,128.0000],[12.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[12.0000,-6.0000,120.0000],[12.0000,124.0000,120.0000],[12.0000,124.0000,128.0000],[12.0000,-6.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[6.0000,124.0000,120.0000],[6.0000,-6.0000,120.0000],[6.0000,-6.0000,128.0000],[6.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,-6.0000,120.0000],[0.0000,-6.0000,120.0000],[0.0000,128.0000,120.0000],[-6.0000,128.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,-6.0000,128.0000],[0.0000,-6.0000,128.0000],[0.0000,128.0000,128.0000],[-6.0000,128.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,-6.0000,120.0000],[0.0000,-6.0000,120.0000],[0.0000,-6.0000,128.0000],[-6.0000,-6.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[0.0000,128.0000,120.0000],[-6.0000,128.0000,120.0000],[-6.0000,128.0000,128.0000],[0.0000,128.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[0.0000,-6.0000,120.0000],[0.0000,128.0000,120.0000],[0.0000,128.0000,128.0000],[0.0000,-6.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,128.0000,120.0000],[-6.0000,-6.0000,120.0000],[-6.0000,-6.0000,128.0000],[-6.0000,128.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip pergola_beam_l: ' + e.message
 end
@@ -1270,12 +1270,12 @@ begin
   g.name = 'pergola_beam_r'
   g.layer = layers['Pergola (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[150.0000,-6.0000,120.0000],[156.0000,-6.0000,120.0000],[156.0000,124.0000,120.0000],[150.0000,124.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[150.0000,-6.0000,128.0000],[156.0000,-6.0000,128.0000],[156.0000,124.0000,128.0000],[150.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[150.0000,-6.0000,120.0000],[156.0000,-6.0000,120.0000],[156.0000,-6.0000,128.0000],[150.0000,-6.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[156.0000,124.0000,120.0000],[150.0000,124.0000,120.0000],[150.0000,124.0000,128.0000],[156.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[156.0000,-6.0000,120.0000],[156.0000,124.0000,120.0000],[156.0000,124.0000,128.0000],[156.0000,-6.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[150.0000,124.0000,120.0000],[150.0000,-6.0000,120.0000],[150.0000,-6.0000,128.0000],[150.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[162.0000,-6.0000,120.0000],[168.0000,-6.0000,120.0000],[168.0000,128.0000,120.0000],[162.0000,128.0000,120.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[162.0000,-6.0000,128.0000],[168.0000,-6.0000,128.0000],[168.0000,128.0000,128.0000],[162.0000,128.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[162.0000,-6.0000,120.0000],[168.0000,-6.0000,120.0000],[168.0000,-6.0000,128.0000],[162.0000,-6.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,128.0000,120.0000],[162.0000,128.0000,120.0000],[162.0000,128.0000,128.0000],[168.0000,128.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,-6.0000,120.0000],[168.0000,128.0000,120.0000],[168.0000,128.0000,128.0000],[168.0000,-6.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[162.0000,128.0000,120.0000],[162.0000,-6.0000,120.0000],[162.0000,-6.0000,128.0000],[162.0000,128.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip pergola_beam_r: ' + e.message
 end
@@ -1284,12 +1284,12 @@ begin
   g.name = 'pergola_slat_0'
   g.layer = layers['Pergola (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[6.0000,-6.0000,128.0000],[10.0000,-6.0000,128.0000],[10.0000,124.0000,128.0000],[6.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[6.0000,-6.0000,131.0000],[10.0000,-6.0000,131.0000],[10.0000,124.0000,131.0000],[6.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[6.0000,-6.0000,128.0000],[10.0000,-6.0000,128.0000],[10.0000,-6.0000,131.0000],[6.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[10.0000,124.0000,128.0000],[6.0000,124.0000,128.0000],[6.0000,124.0000,131.0000],[10.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[10.0000,-6.0000,128.0000],[10.0000,124.0000,128.0000],[10.0000,124.0000,131.0000],[10.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[6.0000,124.0000,128.0000],[6.0000,-6.0000,128.0000],[6.0000,-6.0000,131.0000],[6.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,-6.0000,128.0000],[168.0000,-6.0000,128.0000],[168.0000,-2.0000,128.0000],[-6.0000,-2.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,-6.0000,131.0000],[168.0000,-6.0000,131.0000],[168.0000,-2.0000,131.0000],[-6.0000,-2.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,-6.0000,128.0000],[168.0000,-6.0000,128.0000],[168.0000,-6.0000,131.0000],[-6.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,-2.0000,128.0000],[-6.0000,-2.0000,128.0000],[-6.0000,-2.0000,131.0000],[168.0000,-2.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,-6.0000,128.0000],[168.0000,-2.0000,128.0000],[168.0000,-2.0000,131.0000],[168.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,-2.0000,128.0000],[-6.0000,-6.0000,128.0000],[-6.0000,-6.0000,131.0000],[-6.0000,-2.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip pergola_slat_0: ' + e.message
 end
@@ -1298,12 +1298,12 @@ begin
   g.name = 'pergola_slat_1'
   g.layer = layers['Pergola (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[26.0000,-6.0000,128.0000],[30.0000,-6.0000,128.0000],[30.0000,124.0000,128.0000],[26.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[26.0000,-6.0000,131.0000],[30.0000,-6.0000,131.0000],[30.0000,124.0000,131.0000],[26.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[26.0000,-6.0000,128.0000],[30.0000,-6.0000,128.0000],[30.0000,-6.0000,131.0000],[26.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[30.0000,124.0000,128.0000],[26.0000,124.0000,128.0000],[26.0000,124.0000,131.0000],[30.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[30.0000,-6.0000,128.0000],[30.0000,124.0000,128.0000],[30.0000,124.0000,131.0000],[30.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[26.0000,124.0000,128.0000],[26.0000,-6.0000,128.0000],[26.0000,-6.0000,131.0000],[26.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,10.0000,128.0000],[168.0000,10.0000,128.0000],[168.0000,14.0000,128.0000],[-6.0000,14.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,10.0000,131.0000],[168.0000,10.0000,131.0000],[168.0000,14.0000,131.0000],[-6.0000,14.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,10.0000,128.0000],[168.0000,10.0000,128.0000],[168.0000,10.0000,131.0000],[-6.0000,10.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,14.0000,128.0000],[-6.0000,14.0000,128.0000],[-6.0000,14.0000,131.0000],[168.0000,14.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,10.0000,128.0000],[168.0000,14.0000,128.0000],[168.0000,14.0000,131.0000],[168.0000,10.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,14.0000,128.0000],[-6.0000,10.0000,128.0000],[-6.0000,10.0000,131.0000],[-6.0000,14.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip pergola_slat_1: ' + e.message
 end
@@ -1312,12 +1312,12 @@ begin
   g.name = 'pergola_slat_2'
   g.layer = layers['Pergola (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[46.0000,-6.0000,128.0000],[50.0000,-6.0000,128.0000],[50.0000,124.0000,128.0000],[46.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[46.0000,-6.0000,131.0000],[50.0000,-6.0000,131.0000],[50.0000,124.0000,131.0000],[46.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[46.0000,-6.0000,128.0000],[50.0000,-6.0000,128.0000],[50.0000,-6.0000,131.0000],[46.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[50.0000,124.0000,128.0000],[46.0000,124.0000,128.0000],[46.0000,124.0000,131.0000],[50.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[50.0000,-6.0000,128.0000],[50.0000,124.0000,128.0000],[50.0000,124.0000,131.0000],[50.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[46.0000,124.0000,128.0000],[46.0000,-6.0000,128.0000],[46.0000,-6.0000,131.0000],[46.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,26.0000,128.0000],[168.0000,26.0000,128.0000],[168.0000,30.0000,128.0000],[-6.0000,30.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,26.0000,131.0000],[168.0000,26.0000,131.0000],[168.0000,30.0000,131.0000],[-6.0000,30.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,26.0000,128.0000],[168.0000,26.0000,128.0000],[168.0000,26.0000,131.0000],[-6.0000,26.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,30.0000,128.0000],[-6.0000,30.0000,128.0000],[-6.0000,30.0000,131.0000],[168.0000,30.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,26.0000,128.0000],[168.0000,30.0000,128.0000],[168.0000,30.0000,131.0000],[168.0000,26.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,30.0000,128.0000],[-6.0000,26.0000,128.0000],[-6.0000,26.0000,131.0000],[-6.0000,30.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip pergola_slat_2: ' + e.message
 end
@@ -1326,12 +1326,12 @@ begin
   g.name = 'pergola_slat_3'
   g.layer = layers['Pergola (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[66.0000,-6.0000,128.0000],[70.0000,-6.0000,128.0000],[70.0000,124.0000,128.0000],[66.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[66.0000,-6.0000,131.0000],[70.0000,-6.0000,131.0000],[70.0000,124.0000,131.0000],[66.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[66.0000,-6.0000,128.0000],[70.0000,-6.0000,128.0000],[70.0000,-6.0000,131.0000],[66.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[70.0000,124.0000,128.0000],[66.0000,124.0000,128.0000],[66.0000,124.0000,131.0000],[70.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[70.0000,-6.0000,128.0000],[70.0000,124.0000,128.0000],[70.0000,124.0000,131.0000],[70.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[66.0000,124.0000,128.0000],[66.0000,-6.0000,128.0000],[66.0000,-6.0000,131.0000],[66.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,42.0000,128.0000],[168.0000,42.0000,128.0000],[168.0000,46.0000,128.0000],[-6.0000,46.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,42.0000,131.0000],[168.0000,42.0000,131.0000],[168.0000,46.0000,131.0000],[-6.0000,46.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,42.0000,128.0000],[168.0000,42.0000,128.0000],[168.0000,42.0000,131.0000],[-6.0000,42.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,46.0000,128.0000],[-6.0000,46.0000,128.0000],[-6.0000,46.0000,131.0000],[168.0000,46.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,42.0000,128.0000],[168.0000,46.0000,128.0000],[168.0000,46.0000,131.0000],[168.0000,42.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,46.0000,128.0000],[-6.0000,42.0000,128.0000],[-6.0000,42.0000,131.0000],[-6.0000,46.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip pergola_slat_3: ' + e.message
 end
@@ -1340,12 +1340,12 @@ begin
   g.name = 'pergola_slat_4'
   g.layer = layers['Pergola (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[86.0000,-6.0000,128.0000],[90.0000,-6.0000,128.0000],[90.0000,124.0000,128.0000],[86.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[86.0000,-6.0000,131.0000],[90.0000,-6.0000,131.0000],[90.0000,124.0000,131.0000],[86.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[86.0000,-6.0000,128.0000],[90.0000,-6.0000,128.0000],[90.0000,-6.0000,131.0000],[86.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[90.0000,124.0000,128.0000],[86.0000,124.0000,128.0000],[86.0000,124.0000,131.0000],[90.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[90.0000,-6.0000,128.0000],[90.0000,124.0000,128.0000],[90.0000,124.0000,131.0000],[90.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[86.0000,124.0000,128.0000],[86.0000,-6.0000,128.0000],[86.0000,-6.0000,131.0000],[86.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,58.0000,128.0000],[168.0000,58.0000,128.0000],[168.0000,62.0000,128.0000],[-6.0000,62.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,58.0000,131.0000],[168.0000,58.0000,131.0000],[168.0000,62.0000,131.0000],[-6.0000,62.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,58.0000,128.0000],[168.0000,58.0000,128.0000],[168.0000,58.0000,131.0000],[-6.0000,58.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,62.0000,128.0000],[-6.0000,62.0000,128.0000],[-6.0000,62.0000,131.0000],[168.0000,62.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,58.0000,128.0000],[168.0000,62.0000,128.0000],[168.0000,62.0000,131.0000],[168.0000,58.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,62.0000,128.0000],[-6.0000,58.0000,128.0000],[-6.0000,58.0000,131.0000],[-6.0000,62.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip pergola_slat_4: ' + e.message
 end
@@ -1354,12 +1354,12 @@ begin
   g.name = 'pergola_slat_5'
   g.layer = layers['Pergola (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[106.0000,-6.0000,128.0000],[110.0000,-6.0000,128.0000],[110.0000,124.0000,128.0000],[106.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[106.0000,-6.0000,131.0000],[110.0000,-6.0000,131.0000],[110.0000,124.0000,131.0000],[106.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[106.0000,-6.0000,128.0000],[110.0000,-6.0000,128.0000],[110.0000,-6.0000,131.0000],[106.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[110.0000,124.0000,128.0000],[106.0000,124.0000,128.0000],[106.0000,124.0000,131.0000],[110.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[110.0000,-6.0000,128.0000],[110.0000,124.0000,128.0000],[110.0000,124.0000,131.0000],[110.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[106.0000,124.0000,128.0000],[106.0000,-6.0000,128.0000],[106.0000,-6.0000,131.0000],[106.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,74.0000,128.0000],[168.0000,74.0000,128.0000],[168.0000,78.0000,128.0000],[-6.0000,78.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,74.0000,131.0000],[168.0000,74.0000,131.0000],[168.0000,78.0000,131.0000],[-6.0000,78.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,74.0000,128.0000],[168.0000,74.0000,128.0000],[168.0000,74.0000,131.0000],[-6.0000,74.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,78.0000,128.0000],[-6.0000,78.0000,128.0000],[-6.0000,78.0000,131.0000],[168.0000,78.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,74.0000,128.0000],[168.0000,78.0000,128.0000],[168.0000,78.0000,131.0000],[168.0000,74.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,78.0000,128.0000],[-6.0000,74.0000,128.0000],[-6.0000,74.0000,131.0000],[-6.0000,78.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip pergola_slat_5: ' + e.message
 end
@@ -1368,12 +1368,12 @@ begin
   g.name = 'pergola_slat_6'
   g.layer = layers['Pergola (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[126.0000,-6.0000,128.0000],[130.0000,-6.0000,128.0000],[130.0000,124.0000,128.0000],[126.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[126.0000,-6.0000,131.0000],[130.0000,-6.0000,131.0000],[130.0000,124.0000,131.0000],[126.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[126.0000,-6.0000,128.0000],[130.0000,-6.0000,128.0000],[130.0000,-6.0000,131.0000],[126.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[130.0000,124.0000,128.0000],[126.0000,124.0000,128.0000],[126.0000,124.0000,131.0000],[130.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[130.0000,-6.0000,128.0000],[130.0000,124.0000,128.0000],[130.0000,124.0000,131.0000],[130.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[126.0000,124.0000,128.0000],[126.0000,-6.0000,128.0000],[126.0000,-6.0000,131.0000],[126.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,90.0000,128.0000],[168.0000,90.0000,128.0000],[168.0000,94.0000,128.0000],[-6.0000,94.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,90.0000,131.0000],[168.0000,90.0000,131.0000],[168.0000,94.0000,131.0000],[-6.0000,94.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,90.0000,128.0000],[168.0000,90.0000,128.0000],[168.0000,90.0000,131.0000],[-6.0000,90.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,94.0000,128.0000],[-6.0000,94.0000,128.0000],[-6.0000,94.0000,131.0000],[168.0000,94.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,90.0000,128.0000],[168.0000,94.0000,128.0000],[168.0000,94.0000,131.0000],[168.0000,90.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,94.0000,128.0000],[-6.0000,90.0000,128.0000],[-6.0000,90.0000,131.0000],[-6.0000,94.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip pergola_slat_6: ' + e.message
 end
@@ -1382,14 +1382,28 @@ begin
   g.name = 'pergola_slat_7'
   g.layer = layers['Pergola (context)']
   ge = g.entities
-  begin; fc = ge.add_face([[146.0000,-6.0000,128.0000],[150.0000,-6.0000,128.0000],[150.0000,124.0000,128.0000],[146.0000,124.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[146.0000,-6.0000,131.0000],[150.0000,-6.0000,131.0000],[150.0000,124.0000,131.0000],[146.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[146.0000,-6.0000,128.0000],[150.0000,-6.0000,128.0000],[150.0000,-6.0000,131.0000],[146.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[150.0000,124.0000,128.0000],[146.0000,124.0000,128.0000],[146.0000,124.0000,131.0000],[150.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[150.0000,-6.0000,128.0000],[150.0000,124.0000,128.0000],[150.0000,124.0000,131.0000],[150.0000,-6.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
-  begin; fc = ge.add_face([[146.0000,124.0000,128.0000],[146.0000,-6.0000,128.0000],[146.0000,-6.0000,131.0000],[146.0000,124.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,106.0000,128.0000],[168.0000,106.0000,128.0000],[168.0000,110.0000,128.0000],[-6.0000,110.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,106.0000,131.0000],[168.0000,106.0000,131.0000],[168.0000,110.0000,131.0000],[-6.0000,110.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,106.0000,128.0000],[168.0000,106.0000,128.0000],[168.0000,106.0000,131.0000],[-6.0000,106.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,110.0000,128.0000],[-6.0000,110.0000,128.0000],[-6.0000,110.0000,131.0000],[168.0000,110.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,106.0000,128.0000],[168.0000,110.0000,128.0000],[168.0000,110.0000,131.0000],[168.0000,106.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,110.0000,128.0000],[-6.0000,106.0000,128.0000],[-6.0000,106.0000,131.0000],[-6.0000,110.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
 rescue => e
   puts 'skip pergola_slat_7: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'pergola_slat_8'
+  g.layer = layers['Pergola (context)']
+  ge = g.entities
+  begin; fc = ge.add_face([[-6.0000,122.0000,128.0000],[168.0000,122.0000,128.0000],[168.0000,126.0000,128.0000],[-6.0000,126.0000,128.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,122.0000,131.0000],[168.0000,122.0000,131.0000],[168.0000,126.0000,131.0000],[-6.0000,126.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,122.0000,128.0000],[168.0000,122.0000,128.0000],[168.0000,122.0000,131.0000],[-6.0000,122.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,126.0000,128.0000],[-6.0000,126.0000,128.0000],[-6.0000,126.0000,131.0000],[168.0000,126.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[168.0000,122.0000,128.0000],[168.0000,126.0000,128.0000],[168.0000,126.0000,131.0000],[168.0000,122.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,126.0000,128.0000],[-6.0000,122.0000,128.0000],[-6.0000,122.0000,131.0000],[-6.0000,126.0000,131.0000]]); fc.material = defs['wood_teak']; fc.back_material = defs['wood_teak']; rescue; end
+rescue => e
+  puts 'skip pergola_slat_8: ' + e.message
 end
 begin
   g = ents.add_group
