@@ -2,3 +2,8 @@ out/*.png
 __pycache__/
 *.pyc
 .DS_Store
+out/kitchen.glb
+out/kitchen.obj
+out/kitchen.dae
+out/*_render.png
+out/browser_preview.png

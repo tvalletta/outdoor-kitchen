@@ -3,6 +3,7 @@ from spec.kitchen_spec import build_parts
 from spec.validate import validate
 from render.render import render_all
 from build.generate_sketchup import write_ruby
+from build.exporters import export_all
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -15,7 +16,9 @@ def run(outdir=None, rb_path=None, strict=False):
         raise SystemExit("Design-rule violations:\n  " + "\n  ".join(issues))
     renders = render_all(parts, outdir)
     write_ruby(parts, rb_path)
-    return {"parts": len(parts), "issues": issues, "renders": renders, "rb_path": rb_path}
+    exports = export_all(parts, outdir)
+    return {"parts": len(parts), "issues": issues, "renders": renders,
+            "rb_path": rb_path, "exports": exports}
 
 def main():
     res = run()
@@ -24,6 +27,9 @@ def main():
     for r in res["renders"]:
         print("  " + r)
     print("ruby:  " + res["rb_path"])
+    print("exports:")
+    for ext, p in res["exports"].items():
+        print(f"  {ext}: {p}")
 
 if __name__ == "__main__":
     main()

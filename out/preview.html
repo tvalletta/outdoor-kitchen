@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outdoor Kitchen — 3D Preview</title>
+<script type="module"
+  src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+<style>
+  html, body { margin: 0; height: 100%; background: #cfd8e3;
+    font-family: -apple-system, system-ui, sans-serif; }
+  model-viewer { width: 100vw; height: 100vh; --poster-color: #cfd8e3; }
+  .tag { position: fixed; top: 14px; left: 16px; padding: 8px 12px;
+    background: rgba(255,255,255,.82); border-radius: 8px; font-size: 13px;
+    color: #223; box-shadow: 0 1px 6px rgba(0,0,0,.15); }
+</style>
+</head>
+<body>
+<div class="tag">Outdoor Kitchen · drag to orbit · scroll to zoom</div>
+<model-viewer
+  src="kitchen.glb"
+  alt="Outdoor kitchen 3D model"
+  camera-controls
+  auto-rotate
+  auto-rotate-delay="4000"
+  rotation-per-second="10deg"
+  shadow-intensity="1.1"
+  exposure="1.05"
+  environment-image="neutral"
+  camera-orbit="203deg 70deg 360in"
+  camera-target="90in 34in -10in"
+  field-of-view="42deg">
+</model-viewer>
+</body>
+</html>

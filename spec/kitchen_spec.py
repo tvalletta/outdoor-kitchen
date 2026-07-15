@@ -10,7 +10,7 @@ OVERHANG = 1.5
 TOE_H = 4
 TOE_DEPTH = 3
 WALL_T = 6
-WALL_H = 66
+WALL_H = 46          # waist/chest-height back wall (open above, holds niches) — matches photo
 
 # ---- North run (back wall at Y=0) X segments ----
 CORNER = 25.5
@@ -78,9 +78,9 @@ def build_counters():
                       (-WALL_T, 0, 0), (WALL_T, WEST_END_Y, WALL_H), "stucco_white"))
     # Two lit herb niches in the north wall (dark recesses)
     parts.append(box("niche_1", "Back Walls & Niches",
-                      (95, -2, 40), (24, 2, 14), "oven_dark"))
+                      (95, -2, 28), (24, 2, 12), "oven_dark"))
     parts.append(box("niche_2", "Back Walls & Niches",
-                      (140, -2, 40), (24, 2, 14), "oven_dark"))
+                      (140, -2, 28), (24, 2, 12), "oven_dark"))
     return parts
 
 

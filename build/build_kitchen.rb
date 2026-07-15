@@ -16,13 +16,13 @@ m = mats.add('concrete_light') rescue m = mats['concrete_light']
 m.color = Sketchup::Color.new(210,209,205)
 defs['concrete_light'] = m
 m = mats.add('cabinet_gray') rescue m = mats['cabinet_gray']
-m.color = Sketchup::Color.new(150,142,131)
+m.color = Sketchup::Color.new(138,126,110)
 defs['cabinet_gray'] = m
 m = mats.add('stone_gray') rescue m = mats['stone_gray']
-m.color = Sketchup::Color.new(152,148,142)
+m.color = Sketchup::Color.new(150,145,137)
 defs['stone_gray'] = m
 m = mats.add('stainless') rescue m = mats['stainless']
-m.color = Sketchup::Color.new(191,193,196)
+m.color = Sketchup::Color.new(166,170,176)
 defs['stainless'] = m
 m = mats.add('wood_teak') rescue m = mats['wood_teak']
 m.color = Sketchup::Color.new(168,124,79)
@@ -183,11 +183,11 @@ begin
   g.layer = layers['Back Walls & Niches']
   ge = g.entities
   begin; fc = ge.add_face([[0.0000,-6.0000,0.0000],[186.0000,-6.0000,0.0000],[186.0000,0.0000,0.0000],[0.0000,0.0000,0.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[0.0000,-6.0000,66.0000],[186.0000,-6.0000,66.0000],[186.0000,0.0000,66.0000],[0.0000,0.0000,66.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[0.0000,-6.0000,0.0000],[186.0000,-6.0000,0.0000],[186.0000,-6.0000,66.0000],[0.0000,-6.0000,66.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[186.0000,0.0000,0.0000],[0.0000,0.0000,0.0000],[0.0000,0.0000,66.0000],[186.0000,0.0000,66.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[186.0000,-6.0000,0.0000],[186.0000,0.0000,0.0000],[186.0000,0.0000,66.0000],[186.0000,-6.0000,66.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[0.0000,0.0000,0.0000],[0.0000,-6.0000,0.0000],[0.0000,-6.0000,66.0000],[0.0000,0.0000,66.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[0.0000,-6.0000,46.0000],[186.0000,-6.0000,46.0000],[186.0000,0.0000,46.0000],[0.0000,0.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[0.0000,-6.0000,0.0000],[186.0000,-6.0000,0.0000],[186.0000,-6.0000,46.0000],[0.0000,-6.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[186.0000,0.0000,0.0000],[0.0000,0.0000,0.0000],[0.0000,0.0000,46.0000],[186.0000,0.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[186.0000,-6.0000,0.0000],[186.0000,0.0000,0.0000],[186.0000,0.0000,46.0000],[186.0000,-6.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[0.0000,0.0000,0.0000],[0.0000,-6.0000,0.0000],[0.0000,-6.0000,46.0000],[0.0000,0.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
 rescue => e
   puts 'skip back_wall_north: ' + e.message
 end
@@ -197,11 +197,11 @@ begin
   g.layer = layers['Back Walls & Niches']
   ge = g.entities
   begin; fc = ge.add_face([[-6.0000,0.0000,0.0000],[0.0000,0.0000,0.0000],[0.0000,99.0000,0.0000],[-6.0000,99.0000,0.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[-6.0000,0.0000,66.0000],[0.0000,0.0000,66.0000],[0.0000,99.0000,66.0000],[-6.0000,99.0000,66.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[-6.0000,0.0000,0.0000],[0.0000,0.0000,0.0000],[0.0000,0.0000,66.0000],[-6.0000,0.0000,66.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[0.0000,99.0000,0.0000],[-6.0000,99.0000,0.0000],[-6.0000,99.0000,66.0000],[0.0000,99.0000,66.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[0.0000,0.0000,0.0000],[0.0000,99.0000,0.0000],[0.0000,99.0000,66.0000],[0.0000,0.0000,66.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
-  begin; fc = ge.add_face([[-6.0000,99.0000,0.0000],[-6.0000,0.0000,0.0000],[-6.0000,0.0000,66.0000],[-6.0000,99.0000,66.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,0.0000,46.0000],[0.0000,0.0000,46.0000],[0.0000,99.0000,46.0000],[-6.0000,99.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,0.0000,0.0000],[0.0000,0.0000,0.0000],[0.0000,0.0000,46.0000],[-6.0000,0.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[0.0000,99.0000,0.0000],[-6.0000,99.0000,0.0000],[-6.0000,99.0000,46.0000],[0.0000,99.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[0.0000,0.0000,0.0000],[0.0000,99.0000,0.0000],[0.0000,99.0000,46.0000],[0.0000,0.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
+  begin; fc = ge.add_face([[-6.0000,99.0000,0.0000],[-6.0000,0.0000,0.0000],[-6.0000,0.0000,46.0000],[-6.0000,99.0000,46.0000]]); fc.material = defs['stucco_white']; fc.back_material = defs['stucco_white']; rescue; end
 rescue => e
   puts 'skip back_wall_west: ' + e.message
 end
@@ -210,12 +210,12 @@ begin
   g.name = 'niche_1'
   g.layer = layers['Back Walls & Niches']
   ge = g.entities
+  begin; fc = ge.add_face([[95.0000,-2.0000,28.0000],[119.0000,-2.0000,28.0000],[119.0000,0.0000,28.0000],[95.0000,0.0000,28.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
   begin; fc = ge.add_face([[95.0000,-2.0000,40.0000],[119.0000,-2.0000,40.0000],[119.0000,0.0000,40.0000],[95.0000,0.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[95.0000,-2.0000,54.0000],[119.0000,-2.0000,54.0000],[119.0000,0.0000,54.0000],[95.0000,0.0000,54.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[95.0000,-2.0000,40.0000],[119.0000,-2.0000,40.0000],[119.0000,-2.0000,54.0000],[95.0000,-2.0000,54.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[119.0000,0.0000,40.0000],[95.0000,0.0000,40.0000],[95.0000,0.0000,54.0000],[119.0000,0.0000,54.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[119.0000,-2.0000,40.0000],[119.0000,0.0000,40.0000],[119.0000,0.0000,54.0000],[119.0000,-2.0000,54.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[95.0000,0.0000,40.0000],[95.0000,-2.0000,40.0000],[95.0000,-2.0000,54.0000],[95.0000,0.0000,54.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[95.0000,-2.0000,28.0000],[119.0000,-2.0000,28.0000],[119.0000,-2.0000,40.0000],[95.0000,-2.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[119.0000,0.0000,28.0000],[95.0000,0.0000,28.0000],[95.0000,0.0000,40.0000],[119.0000,0.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[119.0000,-2.0000,28.0000],[119.0000,0.0000,28.0000],[119.0000,0.0000,40.0000],[119.0000,-2.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[95.0000,0.0000,28.0000],[95.0000,-2.0000,28.0000],[95.0000,-2.0000,40.0000],[95.0000,0.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
 rescue => e
   puts 'skip niche_1: ' + e.message
 end
@@ -224,12 +224,12 @@ begin
   g.name = 'niche_2'
   g.layer = layers['Back Walls & Niches']
   ge = g.entities
+  begin; fc = ge.add_face([[140.0000,-2.0000,28.0000],[164.0000,-2.0000,28.0000],[164.0000,0.0000,28.0000],[140.0000,0.0000,28.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
   begin; fc = ge.add_face([[140.0000,-2.0000,40.0000],[164.0000,-2.0000,40.0000],[164.0000,0.0000,40.0000],[140.0000,0.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[140.0000,-2.0000,54.0000],[164.0000,-2.0000,54.0000],[164.0000,0.0000,54.0000],[140.0000,0.0000,54.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[140.0000,-2.0000,40.0000],[164.0000,-2.0000,40.0000],[164.0000,-2.0000,54.0000],[140.0000,-2.0000,54.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[164.0000,0.0000,40.0000],[140.0000,0.0000,40.0000],[140.0000,0.0000,54.0000],[164.0000,0.0000,54.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[164.0000,-2.0000,40.0000],[164.0000,0.0000,40.0000],[164.0000,0.0000,54.0000],[164.0000,-2.0000,54.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
-  begin; fc = ge.add_face([[140.0000,0.0000,40.0000],[140.0000,-2.0000,40.0000],[140.0000,-2.0000,54.0000],[140.0000,0.0000,54.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[140.0000,-2.0000,28.0000],[164.0000,-2.0000,28.0000],[164.0000,-2.0000,40.0000],[140.0000,-2.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[164.0000,0.0000,28.0000],[140.0000,0.0000,28.0000],[140.0000,0.0000,40.0000],[164.0000,0.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[164.0000,-2.0000,28.0000],[164.0000,0.0000,28.0000],[164.0000,0.0000,40.0000],[164.0000,-2.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
+  begin; fc = ge.add_face([[140.0000,0.0000,28.0000],[140.0000,-2.0000,28.0000],[140.0000,-2.0000,40.0000],[140.0000,0.0000,40.0000]]); fc.material = defs['oven_dark']; fc.back_material = defs['oven_dark']; rescue; end
 rescue => e
   puts 'skip niche_2: ' + e.message
 end
