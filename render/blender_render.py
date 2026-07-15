@@ -12,6 +12,7 @@ import bpy, sys, math, mathutils
 argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
 glb = argv[0] if argv else "out/kitchen.glb"
 out = argv[1] if len(argv) > 1 else "out/blender_render.png"
+do_mirror = "nomirror" not in argv        # default: mirror (matches plan/photo)
 
 # --- clean scene ---
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -32,14 +33,15 @@ size = maxs - mins
 # Empirically the Blender camera view of the glb is mirrored in X vs. the
 # authoritative plan/photo (griddle/oven left, sink right, fire pit front-left).
 # Mirror about center X and flip normals so shading stays outward-facing.
-mirror = (mathutils.Matrix.Translation((center.x, 0, 0)) @
-          mathutils.Matrix.Diagonal((-1, 1, 1, 1)) @
-          mathutils.Matrix.Translation((-center.x, 0, 0)))
-for o in bpy.context.scene.objects:
-    if o.parent is None:
-        o.matrix_world = mirror @ o.matrix_world
-for o in meshes:
-    o.data.flip_normals()
+if do_mirror:
+    mirror = (mathutils.Matrix.Translation((center.x, 0, 0)) @
+              mathutils.Matrix.Diagonal((-1, 1, 1, 1)) @
+              mathutils.Matrix.Translation((-center.x, 0, 0)))
+    for o in bpy.context.scene.objects:
+        if o.parent is None:
+            o.matrix_world = mirror @ o.matrix_world
+    for o in meshes:
+        o.data.flip_normals()
 
 # --- material polish: bump metallic on light/cool grays (stainless) ---
 for m in bpy.data.materials:

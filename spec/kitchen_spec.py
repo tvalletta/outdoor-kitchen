@@ -204,13 +204,26 @@ def build_island_and_context():
     for k in range(8):
         parts.append(box(f"pergola_slat_{k}", "Pergola (context)",
                          (6 + k * 20, -6, PERGOLA_H + 8), (4, 130, 3), "wood_teak"))
-    # --- Dining table (context) ---
+    # --- Dining table + chairs (context) — centered in front, like the photo ---
+    tx0, tx1, ty0, ty1 = 54, 126, 132, 170
     parts.append(box("dining_top", "Dining (context)",
-                     (46, 126, 29), (72, 36, 2), "wood_teak"))
-    for i, (lx, ly) in enumerate([(48, 128), (114, 128), (48, 158), (114, 158)]):
+                     (tx0, ty0, 29), (tx1 - tx0, ty1 - ty0, 2), "wood_teak"))
+    for i, (lx, ly) in enumerate([(tx0 + 2, ty0 + 2), (tx1 - 4, ty0 + 2),
+                                   (tx0 + 2, ty1 - 4), (tx1 - 4, ty1 - 4)]):
         parts.append(box(f"dining_leg_{i}", "Dining (context)",
                          (lx, ly, 0), (2, 2, 29), "wood_teak"))
+    # 3 chairs on each long side
+    for j, cx in enumerate((tx0 + 5, (tx0 + tx1) / 2 - 9, tx1 - 23)):
+        parts += _chair(f"chair_n{j}", cx, ty0 - 20)
+        parts += _chair(f"chair_s{j}", cx, ty1 + 2)
     return parts
+
+
+def _chair(name, x, y):
+    return [
+        box(f"{name}_seat", "Dining (context)", (x, y, 16.5), (18, 18, 1.5), "cabinet_gray"),
+        box(f"{name}_back", "Dining (context)", (x, y, 18), (18, 2, 15), "cabinet_gray"),
+    ]
 
 
 def build_parts():
