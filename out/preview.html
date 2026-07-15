@@ -18,7 +18,7 @@
 <body>
 <div class="tag">Outdoor Kitchen · drag to orbit · scroll to zoom</div>
 <model-viewer
-  src="kitchen.glb"
+  id="mv"
   alt="Outdoor kitchen 3D model"
   camera-controls
   auto-rotate
@@ -29,5 +29,9 @@
   environment-image="neutral"
   camera-orbit="200deg 72deg auto">
 </model-viewer>
+<script>
+  // Cache-bust the GLB on every load so edits always show without a hard refresh
+  document.getElementById('mv').src = 'kitchen.glb?t=' + Date.now();
+</script>
 </body>
 </html>
