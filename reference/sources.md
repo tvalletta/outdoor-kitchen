@@ -20,6 +20,15 @@ All product dimensions verified against manufacturer manuals/spec sheets on 2026
 - Karran FCP30SBWH fireclay farmhouse sink: https://karran.com/products/fcp30sbwh
 - Kohler Simplice K-596-VS faucet: https://www.kohler.com/en/products/kitchen-faucets/shop-kitchen-faucets/simplice-pull-down-kitchen-sink-faucet-w-three-function-sprayhead-596
 
+## CBO-500 domed enclosure geometry (photo/drawing-derived)
+- CBO User Manual dimensioned drawings (core p.20, finished shroud p.21, 5" ledge, top-front flue): https://hvacdirect.com/media/pdf/CBO_500-750-1000_User_Manual_051222_English_V1_Digital.pdf
+- CBO Ready-to-Finish enclosure (base 40×44, 45" cooking surface): https://chicagobrickoven.com/products/chicago-brick-oven-cbo-750-ready-to-finish-enclosure-cabinet
+- Forno Bravo Toscana (Mediterranean igloo styling reference): https://www.fornobravo.com/product-series/toscana-series-pizza-ovens/
+- Forno Bravo proper dome height (63% rule): https://www.fornobravo.com/commercial-pizza-ovens/compare/proper-dome-height/
+- Forno Bravo applying stucco to the igloo: https://www.fornobravo.com/tech-resources/firenze-concept-pizza-oven/applying-stucco-to-the-igloo/
+- BrickWood Ovens stucco on front & chimney: https://www.brickwood.info/t/applying-stucco-on-the-front-of-the-oven-and-chimney-covering-the-firebrick/1683
+- Gozney Dome Gen 2 (exterior/interior delta sanity check): https://us.gozney.com/products/dome-gen-2
+
 ## Design standards
 - NKBA Kitchen Planning Guidelines: https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf
 - Concrete Network (heights, countertop thickness): https://www.concretenetwork.com/outdoor-kitchens/standard-heights.html

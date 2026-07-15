@@ -59,12 +59,27 @@ All values confirmed against manufacturer manuals/spec sheets (see `reference/so
 | 6 | Karran fireclay farmhouse sink | FCP30SBWH | 30 × 18 × 9.25 | white apron front, reversible face, fits 30" cabinet |
 | 7 | Kohler Simplice pull-down faucet | K-596-VS | spout 9.625"H, reach 9", OA 16.625"H | gooseneck, Vibrant Stainless |
 
-### 3a. Pizza-oven enclosure derivation (CBO-500)
-- Bare refractory dome: **28.5 W × 29.5 D × 18 H**, on the 42"-high hearth/base.
-- Insulation: model **3"** ceramic blanket over the dome (CBO's clad-product standard; kit ships 1" but serious enclosures reach 3").
-- CBO enclosure rule: add ≥8" width (4"/side) + 5" depth (rear) for cover+insulation.
-- **Modeled finished enclosure:** base footprint **46 W × 42 D**, hearth top at **Z=42**, white stucco dome/hood reaching **~30" above the hearth (top ≈ Z=72)**, arched mouth **17 W × 9.25 H** centered on the front (Y=42) face with sill at Z=42.
-- **Chimney:** decorative tapered white stucco flue housing the real **6" double-wall pipe**; base ~20×20 at Z=72 tapering to ~12×12, rising to **Z≈132** (into the pergola). Matches the photo's tall white chimney.
+### 3a. Pizza-oven DOMED enclosure — photo/drawing-derived geometry (CBO-500)
+
+Derived from CBO's official dimensioned engineering drawings (User Manual) + authentic white Tuscan-dome geometry (Forno Bravo/BrickWood/Pompeii). See `reference/sources.md`.
+
+**Critical insight:** the CBO-500 refractory core is intrinsically **squat** (~16–18" tall above the hearth); CBO's own tight factory shroud is only 34.25 W × 32.5 D × ~18 H. The tall rounded white dome we want (per the photo) is a **deliberate mortar/stucco build-up** over the core — so we model the outer skin to match the photo's proportions while keeping the internal oven dimensionally exact.
+
+Modeled oven tower, bottom → top (a freestanding white-stucco tower against the back wall, NOT sitting on the 36" counter):
+
+| Element | Value | Notes |
+|---|---|---|
+| **Masonry base (tower)** | **42 W × 40 D**, floor → Z=42 | white stucco; decorative arched wood-storage niche on front (photo detail) |
+| **Hearth / cooking floor** | top at **Z=45** | 3" hearth slab on the 42" base; puts mouth ~9" above the 36" counters (photo-correct) |
+| **Refractory core (interior)** | 28.5 W × 29.5 D × 18 H on hearth (Z 45–63) | 27×22 floor; modeled as a dark interior cavity + warm glow, visible through the mouth |
+| **Skin buildup** | **~3.5" radial** (3" blanket + lath + ~1.25" stucco) | baked into the dome skin, not separately drawn |
+| **Finished white dome** | **half-ellipsoid, base ⌀36 (r=18) × 24 tall**, Z 45–69 | surface of revolution (width=depth for clean revolve); H/W ≈ 0.67, slightly taller than a hemisphere; springs from a ~3" base band then arcs; centered X=48, Y=20 |
+| **Front face + arched opening** | flat white frame at Y≈38–40; outer arch **18 W × 11 H**, sill at Z=45 | interior mouth 17×9.25; dark cavity + glow behind |
+| **Front hearth landing ledge** | **6" deep** (Y 40–46) at Z=45 | flat stone/stucco peel-launch shelf |
+| **Chimney** | decorative tapered white stucco stack over the real **6" flue**; base ~10" (⌀ or square), from dome crown (~Z66, top-front @ X=48/Y≈24) tapering up to **Z≈116** (into the pergola) | exits TOP-FRONT (CBO collar location); ~50" dramatic stack matching the photo |
+
+**Overall:** dome crown ≈ **69" above grade**; chimney top ≈ **116"** (just under the ~120" pergola).
+**Alternative on request:** for the *authentic squat CBO look*, drop the dome to ~19" tall (near-hemisphere) — but the 24" beehive matches your photo better.
 
 ---
 
@@ -74,10 +89,10 @@ All values confirmed against manufacturer manuals/spec sheets (see `reference/so
   WEST leg (left)             NORTH run (back wall — white stucco, Y=0)
   X:0..25.5                   X:26 ────────────────────────────────► 186
   ┌────────┐──────────────────────────────────────────────────────────┐
-  │ corner │ [ PIZZA OVEN ] 15" [  GRILL  ] 18" [  SINK  ] 18"          │  Y:0
-  │        │  46w × 42d deep     33w seg      30w cab                    │
+  │ corner │ [ PIZZA OVEN ]18" [  GRILL  ] 18" [  SINK  ] 18"           │  Y:0
+  │        │  ⌀36 white dome    33w seg      30w cab                     │
   │GRIDDLE │  ▲ tapered white chimney → into pergola                    │
-  │ 40 seg │  (oven protrudes south to Y=42; mouth+glow on front)       │
+  │ 40 seg │  base 42×40, protrudes to Y=40 (+6" ledge); mouth+glow      │
   │[SIDE B]│                                                            │  Y:25.5 (counter face)
   │ prep   │                                                            │
   └────────┘         ← ~45" work aisle →                                │
@@ -100,8 +115,8 @@ All values confirmed against manufacturer manuals/spec sheets (see `reference/so
 | Segment | X-range | Width | Notes |
 |---|---|---|---|
 | Corner (shared w/ west leg) | 0 – 25.5 | 25.5 | L inside corner |
-| **Pizza oven enclosure** | 26 – 72 | 46 | protrudes to Y=42; hearth @ Z=42; dome+chimney |
-| Landing (oven→grill) | 72 – 87 | 15 | satisfies 15" grill landing |
+| **Pizza oven tower** | 27 – 69 | 42 | base 42×40 protrudes to Y=40 (+6" front ledge to Y=46); hearth @ Z=45; ⌀36 dome to Z=69; chimney to Z≈116 |
+| Landing (oven→grill) | 69 – 87 | 18 | satisfies 15" grill landing |
 | **Grill** BLZ-4LTE3 | 87 – 120 | 33 | cutout 30.625 centered; hood above |
 | Landing (grill→sink) | 120 – 138 | 18 | |
 | **Sink** FCP30SBWH + faucet | 138 – 168 | 30 | apron front visible; faucet at wall |
@@ -231,7 +246,7 @@ Each pass: render → list concrete discrepancies → fix `kitchen_spec.py` → 
 ## 8. Open Items / Known Gaps
 - Grill hood **fully-open** height is not published by Blaze — modeled hood closed; open swing approximated only if needed.
 - Karran sink **interior bowl** dimensions not published — modeled from 30×18×9.25 overall with a ~1.25" wall inset.
-- CBO enclosure exterior is a *modeled best-practice* (46×42, 30" hood) derived from CBO's additive rule + builder norms, not a single published drawing.
+- CBO domed enclosure is now anchored to CBO's dimensioned drawings (core, 34.25×32.5 shroud, 5" ledge, top-front 6" flue) + authentic Tuscan-dome geometry; the **24" dome height is a styling target** (photo-matched beehive) vs. the ~18" true tight-skin minimum. Squat-dome alternative documented in §3a.
 - Fire-pit and dining/pergola placement are aesthetic (photo-matched), not dimensioned to a real patio (footprint is appliance-driven per the chosen approach).
 
 ---
