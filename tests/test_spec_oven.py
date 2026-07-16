@@ -15,10 +15,10 @@ def test_oven_rotated_45_in_corner():
     for part in p.values():
         assert part.params.get("rot_deg") == -45
         assert part.params.get("pivot") == (K.OVEN_CX, K.OVEN_CY)
-    # rotated footprint tucks into the corner (near the X=0 / Y=0 walls)
+    # rotated footprint tucks into the back corner (Y unaffected by the X-mirror)
     fx0, fy0, fx1, fy1 = footprint_xy(p["oven_base"])
-    assert fx0 < 2 and fy0 < 2           # reaches the corner
-    assert fx1 < 60 and fy1 < 60         # stays in the corner zone
+    assert fy0 < 2 and fy1 < 60          # reaches/stays in the back-corner zone
+    assert (fx1 - fx0) < 62              # ~58" diagonal (45°) footprint
 
 def test_dome_is_ellipsoid_36_by_24_on_hearth():
     d = _by_name(K.build_oven())["oven_dome"]

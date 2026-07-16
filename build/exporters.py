@@ -84,17 +84,11 @@ def export_all(parts, outdir, include_context=True):
     stl = os.path.join(outdir, "kitchen.stl")
     combined.export(stl)
     paths["stl"] = stl
-    # GLB (Y-up + X-mirror) for glTF/web viewers. Mirror by negating X on the
-    # baked vertices and flipping winding via invert() so normals stay OUTWARD
-    # (a plain reflection matrix leaves normals inward → model-viewer culls them
-    # and the model renders invisible).
+    # GLB (Y-up) for glTF/web viewers. The source geometry is already X-mirrored
+    # at the spec level (spec.geometry.MIRROR_X), so here we only rotate Z-up →
+    # Y-up — no separate mirror needed (that would double-flip the browser).
     web = trimesh.util.concatenate(list(scene_z.dump()))
     web.apply_transform(rotation_matrix(-np.pi / 2, [1, 0, 0]))
-    cx = float(web.bounds[:, 0].mean())
-    v = web.vertices.copy()
-    v[:, 0] = 2 * cx - v[:, 0]              # mirror X (model-viewer flips handedness)
-    web.vertices = v
-    web.faces = np.fliplr(web.faces)         # reverse winding → normals back OUTWARD
     glb = os.path.join(outdir, "kitchen.glb")
     web.export(glb)
     paths["glb"] = glb

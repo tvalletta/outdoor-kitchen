@@ -126,8 +126,13 @@ def frustum_faces(cx, cy, z0, w0, d0, w1, d1, height):
 # ---- Centralized face generation: rotation about Z + optional global X-mirror ----
 # All emitters (renderer, SketchUp generator, exporters) call part_faces() so
 # geometry is defined once and orientation stays consistent everywhere.
-MIRROR_X = False      # set True to mirror the whole model left<->right
-MIRROR_CX = 0.0       # X value the mirror reflects about
+# The spec reads mirror-reversed from the photo when built in SketchUp's
+# right-handed space, so mirror every emitter about the model's X-center. This
+# makes Ruby/OBJ/DAE/STL/plan all match the photo (and the GLB, which no longer
+# needs its own separate mirror). Winding is reversed on mirror → normals stay
+# outward.
+MIRROR_X = True
+MIRROR_CX = 92.0      # model X-center (X spans -13..197)
 
 def _raw_faces(part):
     s = part.shape
