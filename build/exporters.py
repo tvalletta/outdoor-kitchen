@@ -36,6 +36,27 @@ def build_scene(parts, include_context=True):
             scene.add_geometry(m, node_name=p.name, geom_name=p.name)
     return scene
 
+def export_stl_by_material(parts, outdir, include_context=True):
+    """One STL per material color (Z-up), so free SketchUp Web users can import
+    each group and paint it a single color. Returns {color: path}."""
+    from collections import defaultdict
+    os.makedirs(outdir, exist_ok=True)
+    groups = defaultdict(list)
+    for p in parts:
+        if not include_context and p.tag in CONTEXT_TAGS:
+            continue
+        m = _mesh_for_part(p)
+        if m is not None:
+            groups[p.color].append(m)
+    written = {}
+    for color, meshes in groups.items():
+        combined = trimesh.util.concatenate(meshes)
+        path = os.path.join(outdir, f"kitchen_{color}.stl")
+        combined.export(path)
+        written[color] = path
+    return written
+
+
 def export_all(parts, outdir, include_context=True):
     """Write kitchen.obj + kitchen.dae (Z-up, for SketchUp import) and
     kitchen.glb (Y-up + X-mirror, for glTF/browser). Returns {ext: path}.
