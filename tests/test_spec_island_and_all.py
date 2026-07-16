@@ -18,4 +18,5 @@ def test_build_parts_unique_names_and_nonempty():
     names = [p.name for p in parts]
     assert len(names) == len(set(names)), "duplicate part names"
     assert len(parts) > 25
-    assert {"grill", "griddle", "side_burner", "fire_pit", "oven_dome"} <= set(names)
+    assert {"grill_body", "griddle_body", "side_burner_body", "fire_pit",
+            "oven_dome"} <= set(names)

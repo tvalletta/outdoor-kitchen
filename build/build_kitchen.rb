@@ -405,51 +405,404 @@ rescue => e
 end
 begin
   g = ents.add_group
-  g.name = 'grill'
+  g.name = 'grill_body'
   g.layer = layers['Grill']
   ge = g.entities
   begin; fc = ge.add_face([[79.2500,0.5000,36.0000],[79.2500,26.2500,36.0000],[111.7500,26.2500,36.0000],[111.7500,0.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[111.7500,26.2500,57.2500],[79.2500,26.2500,57.2500],[79.2500,0.5000,57.2500],[111.7500,0.5000,57.2500]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[111.7500,0.5000,57.2500],[79.2500,0.5000,57.2500],[79.2500,0.5000,36.0000],[111.7500,0.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[79.2500,26.2500,57.2500],[111.7500,26.2500,57.2500],[111.7500,26.2500,36.0000],[79.2500,26.2500,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[79.2500,0.5000,57.2500],[79.2500,26.2500,57.2500],[79.2500,26.2500,36.0000],[79.2500,0.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[111.7500,26.2500,57.2500],[111.7500,0.5000,57.2500],[111.7500,0.5000,36.0000],[111.7500,26.2500,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[111.7500,26.2500,44.3750],[79.2500,26.2500,44.3750],[79.2500,0.5000,44.3750],[111.7500,0.5000,44.3750]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[111.7500,0.5000,44.3750],[79.2500,0.5000,44.3750],[79.2500,0.5000,36.0000],[111.7500,0.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[79.2500,26.2500,44.3750],[111.7500,26.2500,44.3750],[111.7500,26.2500,36.0000],[79.2500,26.2500,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[79.2500,0.5000,44.3750],[79.2500,26.2500,44.3750],[79.2500,26.2500,36.0000],[79.2500,0.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[111.7500,26.2500,44.3750],[111.7500,0.5000,44.3750],[111.7500,0.5000,36.0000],[111.7500,26.2500,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
   t = ents.add_text('Blaze LTE+ 32in Grill BLZ-4LTE3 (32.5x25.75x21.25)', [72.25,0.50,36.00]) rescue nil
   t.layer = layers['Dimensions & Labels'] if t
 rescue => e
-  puts 'skip grill: ' + e.message
+  puts 'skip grill_body: ' + e.message
 end
 begin
   g = ents.add_group
-  g.name = 'griddle'
+  g.name = 'grill_hood'
+  g.layer = layers['Grill']
+  ge = g.entities
+  begin; fc = ge.add_face([[79.2500,0.5000,44.3750],[79.2500,0.7474,46.8868],[111.7500,0.7474,46.8868],[111.7500,0.5000,44.3750]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[79.2500,0.7474,46.8868],[79.2500,1.4801,49.3020],[111.7500,1.4801,49.3020],[111.7500,0.7474,46.8868]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[79.2500,1.4801,49.3020],[79.2500,2.6698,51.5280],[111.7500,2.6698,51.5280],[111.7500,1.4801,49.3020]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[79.2500,2.6698,51.5280],[79.2500,4.2710,53.4790],[111.7500,4.2710,53.4790],[111.7500,2.6698,51.5280]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[79.2500,4.2710,53.4790],[79.2500,6.2220,55.0802],[111.7500,6.2220,55.0802],[111.7500,4.2710,53.4790]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[79.2500,6.2220,55.0802],[79.2500,8.4480,56.2699],[111.7500,8.4480,56.2699],[111.7500,6.2220,55.0802]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[79.2500,8.4480,56.2699],[79.2500,10.8632,57.0026],[111.7500,10.8632,57.0026],[111.7500,8.4480,56.2699]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[79.2500,10.8632,57.0026],[79.2500,13.3750,57.2500],[111.7500,13.3750,57.2500],[111.7500,10.8632,57.0026]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[79.2500,13.3750,57.2500],[79.2500,15.8868,57.0026],[111.7500,15.8868,57.0026],[111.7500,13.3750,57.2500]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[79.2500,15.8868,57.0026],[79.2500,18.3020,56.2699],[111.7500,18.3020,56.2699],[111.7500,15.8868,57.0026]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[79.2500,18.3020,56.2699],[79.2500,20.5280,55.0802],[111.7500,20.5280,55.0802],[111.7500,18.3020,56.2699]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[79.2500,20.5280,55.0802],[79.2500,22.4790,53.4790],[111.7500,22.4790,53.4790],[111.7500,20.5280,55.0802]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[79.2500,22.4790,53.4790],[79.2500,24.0802,51.5280],[111.7500,24.0802,51.5280],[111.7500,22.4790,53.4790]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[79.2500,24.0802,51.5280],[79.2500,25.2699,49.3020],[111.7500,25.2699,49.3020],[111.7500,24.0802,51.5280]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[79.2500,25.2699,49.3020],[79.2500,26.0026,46.8868],[111.7500,26.0026,46.8868],[111.7500,25.2699,49.3020]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[79.2500,26.0026,46.8868],[79.2500,26.2500,44.3750],[111.7500,26.2500,44.3750],[111.7500,26.0026,46.8868]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[111.7500,26.2500,44.3750],[111.7500,26.0026,46.8868],[111.7500,25.2699,49.3020],[111.7500,24.0802,51.5280],[111.7500,22.4790,53.4790],[111.7500,20.5280,55.0802],[111.7500,18.3020,56.2699],[111.7500,15.8868,57.0026],[111.7500,13.3750,57.2500],[111.7500,10.8632,57.0026],[111.7500,8.4480,56.2699],[111.7500,6.2220,55.0802],[111.7500,4.2710,53.4790],[111.7500,2.6698,51.5280],[111.7500,1.4801,49.3020],[111.7500,0.7474,46.8868],[111.7500,0.5000,44.3750]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[79.2500,0.5000,44.3750],[79.2500,0.7474,46.8868],[79.2500,1.4801,49.3020],[79.2500,2.6698,51.5280],[79.2500,4.2710,53.4790],[79.2500,6.2220,55.0802],[79.2500,8.4480,56.2699],[79.2500,10.8632,57.0026],[79.2500,13.3750,57.2500],[79.2500,15.8868,57.0026],[79.2500,18.3020,56.2699],[79.2500,20.5280,55.0802],[79.2500,22.4790,53.4790],[79.2500,24.0802,51.5280],[79.2500,25.2699,49.3020],[79.2500,26.0026,46.8868],[79.2500,26.2500,44.3750]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[111.7500,26.2500,44.3750],[79.2500,26.2500,44.3750],[79.2500,0.5000,44.3750],[111.7500,0.5000,44.3750]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+rescue => e
+  puts 'skip grill_hood: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'grill_fascia'
+  g.layer = layers['Grill']
+  ge = g.entities
+  begin; fc = ge.add_face([[80.2500,25.7500,38.0000],[80.2500,26.2500,38.0000],[110.7500,26.2500,38.0000],[110.7500,25.7500,38.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[110.7500,26.2500,43.0000],[80.2500,26.2500,43.0000],[80.2500,25.7500,43.0000],[110.7500,25.7500,43.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[110.7500,25.7500,43.0000],[80.2500,25.7500,43.0000],[80.2500,25.7500,38.0000],[110.7500,25.7500,38.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[80.2500,26.2500,43.0000],[110.7500,26.2500,43.0000],[110.7500,26.2500,38.0000],[80.2500,26.2500,38.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[80.2500,25.7500,43.0000],[80.2500,26.2500,43.0000],[80.2500,26.2500,38.0000],[80.2500,25.7500,38.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[110.7500,26.2500,43.0000],[110.7500,25.7500,43.0000],[110.7500,25.7500,38.0000],[110.7500,26.2500,38.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+rescue => e
+  puts 'skip grill_fascia: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'grill_vent'
+  g.layer = layers['Grill']
+  ge = g.entities
+  begin; fc = ge.add_face([[81.2500,24.7000,44.0000],[81.2500,26.0000,44.0000],[109.7500,26.0000,44.0000],[109.7500,24.7000,44.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[109.7500,26.0000,44.7000],[81.2500,26.0000,44.7000],[81.2500,24.7000,44.7000],[109.7500,24.7000,44.7000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[109.7500,24.7000,44.7000],[81.2500,24.7000,44.7000],[81.2500,24.7000,44.0000],[109.7500,24.7000,44.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[81.2500,26.0000,44.7000],[109.7500,26.0000,44.7000],[109.7500,26.0000,44.0000],[81.2500,26.0000,44.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[81.2500,24.7000,44.7000],[81.2500,26.0000,44.7000],[81.2500,26.0000,44.0000],[81.2500,24.7000,44.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[109.7500,26.0000,44.7000],[109.7500,24.7000,44.7000],[109.7500,24.7000,44.0000],[109.7500,26.0000,44.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip grill_vent: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'grill_knob0'
+  g.layer = layers['Grill']
+  ge = g.entities
+  begin; fc = ge.add_face([[107.8139,26.2500,39.8750],[108.1250,26.2500,39.5639],[108.5500,26.2500,39.4500],[108.9750,26.2500,39.5639],[109.2861,26.2500,39.8750],[109.4000,26.2500,40.3000],[109.2861,26.2500,40.7250],[108.9750,26.2500,41.0361],[108.5500,26.2500,41.1500],[108.1250,26.2500,41.0361],[107.8139,26.2500,40.7250],[107.7000,26.2500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[107.7000,26.8500,40.3000],[107.8139,26.8500,40.7250],[108.1250,26.8500,41.0361],[108.5500,26.8500,41.1500],[108.9750,26.8500,41.0361],[109.2861,26.8500,40.7250],[109.4000,26.8500,40.3000],[109.2861,26.8500,39.8750],[108.9750,26.8500,39.5639],[108.5500,26.8500,39.4500],[108.1250,26.8500,39.5639],[107.8139,26.8500,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[107.7000,26.8500,40.3000],[107.8139,26.8500,40.7250],[107.8139,26.2500,40.7250],[107.7000,26.2500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[107.8139,26.8500,40.7250],[108.1250,26.8500,41.0361],[108.1250,26.2500,41.0361],[107.8139,26.2500,40.7250]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[108.1250,26.8500,41.0361],[108.5500,26.8500,41.1500],[108.5500,26.2500,41.1500],[108.1250,26.2500,41.0361]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[108.5500,26.8500,41.1500],[108.9750,26.8500,41.0361],[108.9750,26.2500,41.0361],[108.5500,26.2500,41.1500]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[108.9750,26.8500,41.0361],[109.2861,26.8500,40.7250],[109.2861,26.2500,40.7250],[108.9750,26.2500,41.0361]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[109.2861,26.8500,40.7250],[109.4000,26.8500,40.3000],[109.4000,26.2500,40.3000],[109.2861,26.2500,40.7250]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[109.4000,26.8500,40.3000],[109.2861,26.8500,39.8750],[109.2861,26.2500,39.8750],[109.4000,26.2500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[109.2861,26.8500,39.8750],[108.9750,26.8500,39.5639],[108.9750,26.2500,39.5639],[109.2861,26.2500,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[108.9750,26.8500,39.5639],[108.5500,26.8500,39.4500],[108.5500,26.2500,39.4500],[108.9750,26.2500,39.5639]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[108.5500,26.8500,39.4500],[108.1250,26.8500,39.5639],[108.1250,26.2500,39.5639],[108.5500,26.2500,39.4500]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[108.1250,26.8500,39.5639],[107.8139,26.8500,39.8750],[107.8139,26.2500,39.8750],[108.1250,26.2500,39.5639]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[107.8139,26.8500,39.8750],[107.7000,26.8500,40.3000],[107.7000,26.2500,40.3000],[107.8139,26.2500,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip grill_knob0: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'grill_knob1'
+  g.layer = layers['Grill']
+  ge = g.entities
+  begin; fc = ge.add_face([[101.4139,26.2500,39.8750],[101.7250,26.2500,39.5639],[102.1500,26.2500,39.4500],[102.5750,26.2500,39.5639],[102.8861,26.2500,39.8750],[103.0000,26.2500,40.3000],[102.8861,26.2500,40.7250],[102.5750,26.2500,41.0361],[102.1500,26.2500,41.1500],[101.7250,26.2500,41.0361],[101.4139,26.2500,40.7250],[101.3000,26.2500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[101.3000,26.8500,40.3000],[101.4139,26.8500,40.7250],[101.7250,26.8500,41.0361],[102.1500,26.8500,41.1500],[102.5750,26.8500,41.0361],[102.8861,26.8500,40.7250],[103.0000,26.8500,40.3000],[102.8861,26.8500,39.8750],[102.5750,26.8500,39.5639],[102.1500,26.8500,39.4500],[101.7250,26.8500,39.5639],[101.4139,26.8500,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[101.3000,26.8500,40.3000],[101.4139,26.8500,40.7250],[101.4139,26.2500,40.7250],[101.3000,26.2500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[101.4139,26.8500,40.7250],[101.7250,26.8500,41.0361],[101.7250,26.2500,41.0361],[101.4139,26.2500,40.7250]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[101.7250,26.8500,41.0361],[102.1500,26.8500,41.1500],[102.1500,26.2500,41.1500],[101.7250,26.2500,41.0361]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[102.1500,26.8500,41.1500],[102.5750,26.8500,41.0361],[102.5750,26.2500,41.0361],[102.1500,26.2500,41.1500]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[102.5750,26.8500,41.0361],[102.8861,26.8500,40.7250],[102.8861,26.2500,40.7250],[102.5750,26.2500,41.0361]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[102.8861,26.8500,40.7250],[103.0000,26.8500,40.3000],[103.0000,26.2500,40.3000],[102.8861,26.2500,40.7250]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[103.0000,26.8500,40.3000],[102.8861,26.8500,39.8750],[102.8861,26.2500,39.8750],[103.0000,26.2500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[102.8861,26.8500,39.8750],[102.5750,26.8500,39.5639],[102.5750,26.2500,39.5639],[102.8861,26.2500,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[102.5750,26.8500,39.5639],[102.1500,26.8500,39.4500],[102.1500,26.2500,39.4500],[102.5750,26.2500,39.5639]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[102.1500,26.8500,39.4500],[101.7250,26.8500,39.5639],[101.7250,26.2500,39.5639],[102.1500,26.2500,39.4500]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[101.7250,26.8500,39.5639],[101.4139,26.8500,39.8750],[101.4139,26.2500,39.8750],[101.7250,26.2500,39.5639]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[101.4139,26.8500,39.8750],[101.3000,26.8500,40.3000],[101.3000,26.2500,40.3000],[101.4139,26.2500,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip grill_knob1: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'grill_knob2'
+  g.layer = layers['Grill']
+  ge = g.entities
+  begin; fc = ge.add_face([[95.0139,26.2500,39.8750],[95.3250,26.2500,39.5639],[95.7500,26.2500,39.4500],[96.1750,26.2500,39.5639],[96.4861,26.2500,39.8750],[96.6000,26.2500,40.3000],[96.4861,26.2500,40.7250],[96.1750,26.2500,41.0361],[95.7500,26.2500,41.1500],[95.3250,26.2500,41.0361],[95.0139,26.2500,40.7250],[94.9000,26.2500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[94.9000,26.8500,40.3000],[95.0139,26.8500,40.7250],[95.3250,26.8500,41.0361],[95.7500,26.8500,41.1500],[96.1750,26.8500,41.0361],[96.4861,26.8500,40.7250],[96.6000,26.8500,40.3000],[96.4861,26.8500,39.8750],[96.1750,26.8500,39.5639],[95.7500,26.8500,39.4500],[95.3250,26.8500,39.5639],[95.0139,26.8500,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[94.9000,26.8500,40.3000],[95.0139,26.8500,40.7250],[95.0139,26.2500,40.7250],[94.9000,26.2500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[95.0139,26.8500,40.7250],[95.3250,26.8500,41.0361],[95.3250,26.2500,41.0361],[95.0139,26.2500,40.7250]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[95.3250,26.8500,41.0361],[95.7500,26.8500,41.1500],[95.7500,26.2500,41.1500],[95.3250,26.2500,41.0361]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[95.7500,26.8500,41.1500],[96.1750,26.8500,41.0361],[96.1750,26.2500,41.0361],[95.7500,26.2500,41.1500]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[96.1750,26.8500,41.0361],[96.4861,26.8500,40.7250],[96.4861,26.2500,40.7250],[96.1750,26.2500,41.0361]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[96.4861,26.8500,40.7250],[96.6000,26.8500,40.3000],[96.6000,26.2500,40.3000],[96.4861,26.2500,40.7250]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[96.6000,26.8500,40.3000],[96.4861,26.8500,39.8750],[96.4861,26.2500,39.8750],[96.6000,26.2500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[96.4861,26.8500,39.8750],[96.1750,26.8500,39.5639],[96.1750,26.2500,39.5639],[96.4861,26.2500,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[96.1750,26.8500,39.5639],[95.7500,26.8500,39.4500],[95.7500,26.2500,39.4500],[96.1750,26.2500,39.5639]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[95.7500,26.8500,39.4500],[95.3250,26.8500,39.5639],[95.3250,26.2500,39.5639],[95.7500,26.2500,39.4500]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[95.3250,26.8500,39.5639],[95.0139,26.8500,39.8750],[95.0139,26.2500,39.8750],[95.3250,26.2500,39.5639]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[95.0139,26.8500,39.8750],[94.9000,26.8500,40.3000],[94.9000,26.2500,40.3000],[95.0139,26.2500,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip grill_knob2: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'grill_knob3'
+  g.layer = layers['Grill']
+  ge = g.entities
+  begin; fc = ge.add_face([[88.6139,26.2500,39.8750],[88.9250,26.2500,39.5639],[89.3500,26.2500,39.4500],[89.7750,26.2500,39.5639],[90.0861,26.2500,39.8750],[90.2000,26.2500,40.3000],[90.0861,26.2500,40.7250],[89.7750,26.2500,41.0361],[89.3500,26.2500,41.1500],[88.9250,26.2500,41.0361],[88.6139,26.2500,40.7250],[88.5000,26.2500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[88.5000,26.8500,40.3000],[88.6139,26.8500,40.7250],[88.9250,26.8500,41.0361],[89.3500,26.8500,41.1500],[89.7750,26.8500,41.0361],[90.0861,26.8500,40.7250],[90.2000,26.8500,40.3000],[90.0861,26.8500,39.8750],[89.7750,26.8500,39.5639],[89.3500,26.8500,39.4500],[88.9250,26.8500,39.5639],[88.6139,26.8500,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[88.5000,26.8500,40.3000],[88.6139,26.8500,40.7250],[88.6139,26.2500,40.7250],[88.5000,26.2500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[88.6139,26.8500,40.7250],[88.9250,26.8500,41.0361],[88.9250,26.2500,41.0361],[88.6139,26.2500,40.7250]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[88.9250,26.8500,41.0361],[89.3500,26.8500,41.1500],[89.3500,26.2500,41.1500],[88.9250,26.2500,41.0361]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[89.3500,26.8500,41.1500],[89.7750,26.8500,41.0361],[89.7750,26.2500,41.0361],[89.3500,26.2500,41.1500]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[89.7750,26.8500,41.0361],[90.0861,26.8500,40.7250],[90.0861,26.2500,40.7250],[89.7750,26.2500,41.0361]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[90.0861,26.8500,40.7250],[90.2000,26.8500,40.3000],[90.2000,26.2500,40.3000],[90.0861,26.2500,40.7250]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[90.2000,26.8500,40.3000],[90.0861,26.8500,39.8750],[90.0861,26.2500,39.8750],[90.2000,26.2500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[90.0861,26.8500,39.8750],[89.7750,26.8500,39.5639],[89.7750,26.2500,39.5639],[90.0861,26.2500,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[89.7750,26.8500,39.5639],[89.3500,26.8500,39.4500],[89.3500,26.2500,39.4500],[89.7750,26.2500,39.5639]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[89.3500,26.8500,39.4500],[88.9250,26.8500,39.5639],[88.9250,26.2500,39.5639],[89.3500,26.2500,39.4500]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[88.9250,26.8500,39.5639],[88.6139,26.8500,39.8750],[88.6139,26.2500,39.8750],[88.9250,26.2500,39.5639]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[88.6139,26.8500,39.8750],[88.5000,26.8500,40.3000],[88.5000,26.2500,40.3000],[88.6139,26.2500,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip grill_knob3: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'grill_knob4'
+  g.layer = layers['Grill']
+  ge = g.entities
+  begin; fc = ge.add_face([[82.2139,26.2500,39.8750],[82.5250,26.2500,39.5639],[82.9500,26.2500,39.4500],[83.3750,26.2500,39.5639],[83.6861,26.2500,39.8750],[83.8000,26.2500,40.3000],[83.6861,26.2500,40.7250],[83.3750,26.2500,41.0361],[82.9500,26.2500,41.1500],[82.5250,26.2500,41.0361],[82.2139,26.2500,40.7250],[82.1000,26.2500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[82.1000,26.8500,40.3000],[82.2139,26.8500,40.7250],[82.5250,26.8500,41.0361],[82.9500,26.8500,41.1500],[83.3750,26.8500,41.0361],[83.6861,26.8500,40.7250],[83.8000,26.8500,40.3000],[83.6861,26.8500,39.8750],[83.3750,26.8500,39.5639],[82.9500,26.8500,39.4500],[82.5250,26.8500,39.5639],[82.2139,26.8500,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[82.1000,26.8500,40.3000],[82.2139,26.8500,40.7250],[82.2139,26.2500,40.7250],[82.1000,26.2500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[82.2139,26.8500,40.7250],[82.5250,26.8500,41.0361],[82.5250,26.2500,41.0361],[82.2139,26.2500,40.7250]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[82.5250,26.8500,41.0361],[82.9500,26.8500,41.1500],[82.9500,26.2500,41.1500],[82.5250,26.2500,41.0361]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[82.9500,26.8500,41.1500],[83.3750,26.8500,41.0361],[83.3750,26.2500,41.0361],[82.9500,26.2500,41.1500]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[83.3750,26.8500,41.0361],[83.6861,26.8500,40.7250],[83.6861,26.2500,40.7250],[83.3750,26.2500,41.0361]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[83.6861,26.8500,40.7250],[83.8000,26.8500,40.3000],[83.8000,26.2500,40.3000],[83.6861,26.2500,40.7250]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[83.8000,26.8500,40.3000],[83.6861,26.8500,39.8750],[83.6861,26.2500,39.8750],[83.8000,26.2500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[83.6861,26.8500,39.8750],[83.3750,26.8500,39.5639],[83.3750,26.2500,39.5639],[83.6861,26.2500,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[83.3750,26.8500,39.5639],[82.9500,26.8500,39.4500],[82.9500,26.2500,39.4500],[83.3750,26.2500,39.5639]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[82.9500,26.8500,39.4500],[82.5250,26.8500,39.5639],[82.5250,26.2500,39.5639],[82.9500,26.2500,39.4500]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[82.5250,26.8500,39.5639],[82.2139,26.8500,39.8750],[82.2139,26.2500,39.8750],[82.5250,26.2500,39.5639]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[82.2139,26.8500,39.8750],[82.1000,26.8500,40.3000],[82.1000,26.2500,40.3000],[82.2139,26.2500,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip grill_knob4: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'grill_handle'
+  g.layer = layers['Grill']
+  ge = g.entities
+  begin; fc = ge.add_face([[87.2500,25.9000,50.0000],[87.2500,26.6000,50.0000],[103.7500,26.6000,50.0000],[103.7500,25.9000,50.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[103.7500,26.6000,51.0000],[87.2500,26.6000,51.0000],[87.2500,25.9000,51.0000],[103.7500,25.9000,51.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[103.7500,25.9000,51.0000],[87.2500,25.9000,51.0000],[87.2500,25.9000,50.0000],[103.7500,25.9000,50.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[87.2500,26.6000,51.0000],[103.7500,26.6000,51.0000],[103.7500,26.6000,50.0000],[87.2500,26.6000,50.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[87.2500,25.9000,51.0000],[87.2500,26.6000,51.0000],[87.2500,26.6000,50.0000],[87.2500,25.9000,50.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[103.7500,26.6000,51.0000],[103.7500,25.9000,51.0000],[103.7500,25.9000,50.0000],[103.7500,26.6000,50.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip grill_handle: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'griddle_body'
   g.layer = layers['Griddle']
   ge = g.entities
   begin; fc = ge.add_face([[154.5000,60.0000,36.0000],[154.5000,100.0000,36.0000],[183.5000,100.0000,36.0000],[183.5000,60.0000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[183.5000,100.0000,52.3125],[154.5000,100.0000,52.3125],[154.5000,60.0000,52.3125],[183.5000,60.0000,52.3125]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[183.5000,60.0000,52.3125],[154.5000,60.0000,52.3125],[154.5000,60.0000,36.0000],[183.5000,60.0000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[154.5000,100.0000,52.3125],[183.5000,100.0000,52.3125],[183.5000,100.0000,36.0000],[154.5000,100.0000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[154.5000,60.0000,52.3125],[154.5000,100.0000,52.3125],[154.5000,100.0000,36.0000],[154.5000,60.0000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[183.5000,100.0000,52.3125],[183.5000,60.0000,52.3125],[183.5000,60.0000,36.0000],[183.5000,100.0000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[183.5000,100.0000,42.0000],[154.5000,100.0000,42.0000],[154.5000,60.0000,42.0000],[183.5000,60.0000,42.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[183.5000,60.0000,42.0000],[154.5000,60.0000,42.0000],[154.5000,60.0000,36.0000],[183.5000,60.0000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[154.5000,100.0000,42.0000],[183.5000,100.0000,42.0000],[183.5000,100.0000,36.0000],[154.5000,100.0000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[154.5000,60.0000,42.0000],[154.5000,100.0000,42.0000],[154.5000,100.0000,36.0000],[154.5000,60.0000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[183.5000,100.0000,42.0000],[183.5000,60.0000,42.0000],[183.5000,60.0000,36.0000],[183.5000,100.0000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
   t = ents.add_text('Blaze LTE PRO 40in Griddle BLZ-GRIDDLE40 (40x29x16.3)', [0.50,60.00,36.00]) rescue nil
   t.layer = layers['Dimensions & Labels'] if t
 rescue => e
-  puts 'skip griddle: ' + e.message
+  puts 'skip griddle_body: ' + e.message
 end
 begin
   g = ents.add_group
-  g.name = 'side_burner'
+  g.name = 'griddle_lid'
+  g.layer = layers['Griddle']
+  ge = g.entities
+  begin; fc = ge.add_face([[155.5000,61.0000,42.0000],[155.5000,99.0000,42.0000],[182.5000,99.0000,42.0000],[182.5000,61.0000,42.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[182.5000,99.0000,52.3125],[155.5000,99.0000,52.3125],[155.5000,61.0000,52.3125],[182.5000,61.0000,52.3125]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[182.5000,61.0000,52.3125],[155.5000,61.0000,52.3125],[155.5000,61.0000,42.0000],[182.5000,61.0000,42.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[155.5000,99.0000,52.3125],[182.5000,99.0000,52.3125],[182.5000,99.0000,42.0000],[155.5000,99.0000,42.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[155.5000,61.0000,52.3125],[155.5000,99.0000,52.3125],[155.5000,99.0000,42.0000],[155.5000,61.0000,42.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[182.5000,99.0000,52.3125],[182.5000,61.0000,52.3125],[182.5000,61.0000,42.0000],[182.5000,99.0000,42.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+rescue => e
+  puts 'skip griddle_lid: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'griddle_fascia'
+  g.layer = layers['Griddle']
+  ge = g.entities
+  begin; fc = ge.add_face([[154.5000,65.0000,38.0000],[154.5000,95.0000,38.0000],[155.0000,95.0000,38.0000],[155.0000,65.0000,38.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[155.0000,95.0000,43.0000],[154.5000,95.0000,43.0000],[154.5000,65.0000,43.0000],[155.0000,65.0000,43.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[155.0000,65.0000,43.0000],[154.5000,65.0000,43.0000],[154.5000,65.0000,38.0000],[155.0000,65.0000,38.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[154.5000,95.0000,43.0000],[155.0000,95.0000,43.0000],[155.0000,95.0000,38.0000],[154.5000,95.0000,38.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[154.5000,65.0000,43.0000],[154.5000,95.0000,43.0000],[154.5000,95.0000,38.0000],[154.5000,65.0000,38.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[155.0000,95.0000,43.0000],[155.0000,65.0000,43.0000],[155.0000,65.0000,38.0000],[155.0000,95.0000,38.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+rescue => e
+  puts 'skip griddle_fascia: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'griddle_screen'
+  g.layer = layers['Griddle']
+  ge = g.entities
+  begin; fc = ge.add_face([[154.5000,62.0000,41.0000],[154.5000,68.0000,41.0000],[155.0000,68.0000,41.0000],[155.0000,62.0000,41.0000]]); fc.material = defs['glass_dark']; fc.back_material = defs['glass_dark']; rescue; end
+  begin; fc = ge.add_face([[155.0000,68.0000,44.0000],[154.5000,68.0000,44.0000],[154.5000,62.0000,44.0000],[155.0000,62.0000,44.0000]]); fc.material = defs['glass_dark']; fc.back_material = defs['glass_dark']; rescue; end
+  begin; fc = ge.add_face([[155.0000,62.0000,44.0000],[154.5000,62.0000,44.0000],[154.5000,62.0000,41.0000],[155.0000,62.0000,41.0000]]); fc.material = defs['glass_dark']; fc.back_material = defs['glass_dark']; rescue; end
+  begin; fc = ge.add_face([[154.5000,68.0000,44.0000],[155.0000,68.0000,44.0000],[155.0000,68.0000,41.0000],[154.5000,68.0000,41.0000]]); fc.material = defs['glass_dark']; fc.back_material = defs['glass_dark']; rescue; end
+  begin; fc = ge.add_face([[154.5000,62.0000,44.0000],[154.5000,68.0000,44.0000],[154.5000,68.0000,41.0000],[154.5000,62.0000,41.0000]]); fc.material = defs['glass_dark']; fc.back_material = defs['glass_dark']; rescue; end
+  begin; fc = ge.add_face([[155.0000,68.0000,44.0000],[155.0000,62.0000,44.0000],[155.0000,62.0000,41.0000],[155.0000,68.0000,41.0000]]); fc.material = defs['glass_dark']; fc.back_material = defs['glass_dark']; rescue; end
+rescue => e
+  puts 'skip griddle_screen: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'griddle_knob0'
+  g.layer = layers['Griddle']
+  ge = g.entities
+  begin; fc = ge.add_face([[154.5000,69.7361,39.8750],[154.5000,69.4250,39.5639],[154.5000,69.0000,39.4500],[154.5000,68.5750,39.5639],[154.5000,68.2639,39.8750],[154.5000,68.1500,40.3000],[154.5000,68.2639,40.7250],[154.5000,68.5750,41.0361],[154.5000,69.0000,41.1500],[154.5000,69.4250,41.0361],[154.5000,69.7361,40.7250],[154.5000,69.8500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,69.8500,40.3000],[153.9000,69.7361,40.7250],[153.9000,69.4250,41.0361],[153.9000,69.0000,41.1500],[153.9000,68.5750,41.0361],[153.9000,68.2639,40.7250],[153.9000,68.1500,40.3000],[153.9000,68.2639,39.8750],[153.9000,68.5750,39.5639],[153.9000,69.0000,39.4500],[153.9000,69.4250,39.5639],[153.9000,69.7361,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,69.8500,40.3000],[153.9000,69.7361,40.7250],[154.5000,69.7361,40.7250],[154.5000,69.8500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,69.7361,40.7250],[153.9000,69.4250,41.0361],[154.5000,69.4250,41.0361],[154.5000,69.7361,40.7250]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,69.4250,41.0361],[153.9000,69.0000,41.1500],[154.5000,69.0000,41.1500],[154.5000,69.4250,41.0361]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,69.0000,41.1500],[153.9000,68.5750,41.0361],[154.5000,68.5750,41.0361],[154.5000,69.0000,41.1500]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,68.5750,41.0361],[153.9000,68.2639,40.7250],[154.5000,68.2639,40.7250],[154.5000,68.5750,41.0361]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,68.2639,40.7250],[153.9000,68.1500,40.3000],[154.5000,68.1500,40.3000],[154.5000,68.2639,40.7250]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,68.1500,40.3000],[153.9000,68.2639,39.8750],[154.5000,68.2639,39.8750],[154.5000,68.1500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,68.2639,39.8750],[153.9000,68.5750,39.5639],[154.5000,68.5750,39.5639],[154.5000,68.2639,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,68.5750,39.5639],[153.9000,69.0000,39.4500],[154.5000,69.0000,39.4500],[154.5000,68.5750,39.5639]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,69.0000,39.4500],[153.9000,69.4250,39.5639],[154.5000,69.4250,39.5639],[154.5000,69.0000,39.4500]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,69.4250,39.5639],[153.9000,69.7361,39.8750],[154.5000,69.7361,39.8750],[154.5000,69.4250,39.5639]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,69.7361,39.8750],[153.9000,69.8500,40.3000],[154.5000,69.8500,40.3000],[154.5000,69.7361,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip griddle_knob0: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'griddle_knob1'
+  g.layer = layers['Griddle']
+  ge = g.entities
+  begin; fc = ge.add_face([[154.5000,80.7361,39.8750],[154.5000,80.4250,39.5639],[154.5000,80.0000,39.4500],[154.5000,79.5750,39.5639],[154.5000,79.2639,39.8750],[154.5000,79.1500,40.3000],[154.5000,79.2639,40.7250],[154.5000,79.5750,41.0361],[154.5000,80.0000,41.1500],[154.5000,80.4250,41.0361],[154.5000,80.7361,40.7250],[154.5000,80.8500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,80.8500,40.3000],[153.9000,80.7361,40.7250],[153.9000,80.4250,41.0361],[153.9000,80.0000,41.1500],[153.9000,79.5750,41.0361],[153.9000,79.2639,40.7250],[153.9000,79.1500,40.3000],[153.9000,79.2639,39.8750],[153.9000,79.5750,39.5639],[153.9000,80.0000,39.4500],[153.9000,80.4250,39.5639],[153.9000,80.7361,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,80.8500,40.3000],[153.9000,80.7361,40.7250],[154.5000,80.7361,40.7250],[154.5000,80.8500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,80.7361,40.7250],[153.9000,80.4250,41.0361],[154.5000,80.4250,41.0361],[154.5000,80.7361,40.7250]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,80.4250,41.0361],[153.9000,80.0000,41.1500],[154.5000,80.0000,41.1500],[154.5000,80.4250,41.0361]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,80.0000,41.1500],[153.9000,79.5750,41.0361],[154.5000,79.5750,41.0361],[154.5000,80.0000,41.1500]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,79.5750,41.0361],[153.9000,79.2639,40.7250],[154.5000,79.2639,40.7250],[154.5000,79.5750,41.0361]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,79.2639,40.7250],[153.9000,79.1500,40.3000],[154.5000,79.1500,40.3000],[154.5000,79.2639,40.7250]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,79.1500,40.3000],[153.9000,79.2639,39.8750],[154.5000,79.2639,39.8750],[154.5000,79.1500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,79.2639,39.8750],[153.9000,79.5750,39.5639],[154.5000,79.5750,39.5639],[154.5000,79.2639,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,79.5750,39.5639],[153.9000,80.0000,39.4500],[154.5000,80.0000,39.4500],[154.5000,79.5750,39.5639]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,80.0000,39.4500],[153.9000,80.4250,39.5639],[154.5000,80.4250,39.5639],[154.5000,80.0000,39.4500]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,80.4250,39.5639],[153.9000,80.7361,39.8750],[154.5000,80.7361,39.8750],[154.5000,80.4250,39.5639]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,80.7361,39.8750],[153.9000,80.8500,40.3000],[154.5000,80.8500,40.3000],[154.5000,80.7361,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip griddle_knob1: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'griddle_knob2'
+  g.layer = layers['Griddle']
+  ge = g.entities
+  begin; fc = ge.add_face([[154.5000,91.7361,39.8750],[154.5000,91.4250,39.5639],[154.5000,91.0000,39.4500],[154.5000,90.5750,39.5639],[154.5000,90.2639,39.8750],[154.5000,90.1500,40.3000],[154.5000,90.2639,40.7250],[154.5000,90.5750,41.0361],[154.5000,91.0000,41.1500],[154.5000,91.4250,41.0361],[154.5000,91.7361,40.7250],[154.5000,91.8500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,91.8500,40.3000],[153.9000,91.7361,40.7250],[153.9000,91.4250,41.0361],[153.9000,91.0000,41.1500],[153.9000,90.5750,41.0361],[153.9000,90.2639,40.7250],[153.9000,90.1500,40.3000],[153.9000,90.2639,39.8750],[153.9000,90.5750,39.5639],[153.9000,91.0000,39.4500],[153.9000,91.4250,39.5639],[153.9000,91.7361,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,91.8500,40.3000],[153.9000,91.7361,40.7250],[154.5000,91.7361,40.7250],[154.5000,91.8500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,91.7361,40.7250],[153.9000,91.4250,41.0361],[154.5000,91.4250,41.0361],[154.5000,91.7361,40.7250]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,91.4250,41.0361],[153.9000,91.0000,41.1500],[154.5000,91.0000,41.1500],[154.5000,91.4250,41.0361]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,91.0000,41.1500],[153.9000,90.5750,41.0361],[154.5000,90.5750,41.0361],[154.5000,91.0000,41.1500]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,90.5750,41.0361],[153.9000,90.2639,40.7250],[154.5000,90.2639,40.7250],[154.5000,90.5750,41.0361]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,90.2639,40.7250],[153.9000,90.1500,40.3000],[154.5000,90.1500,40.3000],[154.5000,90.2639,40.7250]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,90.1500,40.3000],[153.9000,90.2639,39.8750],[154.5000,90.2639,39.8750],[154.5000,90.1500,40.3000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,90.2639,39.8750],[153.9000,90.5750,39.5639],[154.5000,90.5750,39.5639],[154.5000,90.2639,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,90.5750,39.5639],[153.9000,91.0000,39.4500],[154.5000,91.0000,39.4500],[154.5000,90.5750,39.5639]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,91.0000,39.4500],[153.9000,91.4250,39.5639],[154.5000,91.4250,39.5639],[154.5000,91.0000,39.4500]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,91.4250,39.5639],[153.9000,91.7361,39.8750],[154.5000,91.7361,39.8750],[154.5000,91.4250,39.5639]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.9000,91.7361,39.8750],[153.9000,91.8500,40.3000],[154.5000,91.8500,40.3000],[154.5000,91.7361,39.8750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip griddle_knob2: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'griddle_handle'
+  g.layer = layers['Griddle']
+  ge = g.entities
+  begin; fc = ge.add_face([[153.8000,70.0000,47.0000],[153.8000,90.0000,47.0000],[154.5000,90.0000,47.0000],[154.5000,70.0000,47.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[154.5000,90.0000,48.0000],[153.8000,90.0000,48.0000],[153.8000,70.0000,48.0000],[154.5000,70.0000,48.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[154.5000,70.0000,48.0000],[153.8000,70.0000,48.0000],[153.8000,70.0000,47.0000],[154.5000,70.0000,47.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.8000,90.0000,48.0000],[154.5000,90.0000,48.0000],[154.5000,90.0000,47.0000],[153.8000,90.0000,47.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[153.8000,70.0000,48.0000],[153.8000,90.0000,48.0000],[153.8000,90.0000,47.0000],[153.8000,70.0000,47.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[154.5000,90.0000,48.0000],[154.5000,70.0000,48.0000],[154.5000,70.0000,47.0000],[154.5000,90.0000,47.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip griddle_handle: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'side_burner_body'
   g.layer = layers['Side Burner']
   ge = g.entities
   begin; fc = ge.add_face([[62.2500,0.5000,36.0000],[62.2500,20.0000,36.0000],[74.7500,20.0000,36.0000],[74.7500,0.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[74.7500,20.0000,40.5000],[62.2500,20.0000,40.5000],[62.2500,0.5000,40.5000],[74.7500,0.5000,40.5000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[74.7500,0.5000,40.5000],[62.2500,0.5000,40.5000],[62.2500,0.5000,36.0000],[74.7500,0.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[62.2500,20.0000,40.5000],[74.7500,20.0000,40.5000],[74.7500,20.0000,36.0000],[62.2500,20.0000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[62.2500,0.5000,40.5000],[62.2500,20.0000,40.5000],[62.2500,20.0000,36.0000],[62.2500,0.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[74.7500,20.0000,40.5000],[74.7500,0.5000,40.5000],[74.7500,0.5000,36.0000],[74.7500,20.0000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[74.7500,20.0000,38.0000],[62.2500,20.0000,38.0000],[62.2500,0.5000,38.0000],[74.7500,0.5000,38.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[74.7500,0.5000,38.0000],[62.2500,0.5000,38.0000],[62.2500,0.5000,36.0000],[74.7500,0.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[62.2500,20.0000,38.0000],[74.7500,20.0000,38.0000],[74.7500,20.0000,36.0000],[62.2500,20.0000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[62.2500,0.5000,38.0000],[62.2500,20.0000,38.0000],[62.2500,20.0000,36.0000],[62.2500,0.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[74.7500,20.0000,38.0000],[74.7500,0.5000,38.0000],[74.7500,0.5000,36.0000],[74.7500,20.0000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
   t = ents.add_text('Blaze LTE+ Side Burner BLZ-SB1 (12.5x19.5x4.5)', [109.25,0.50,36.00]) rescue nil
   t.layer = layers['Dimensions & Labels'] if t
 rescue => e
-  puts 'skip side_burner: ' + e.message
+  puts 'skip side_burner_body: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'side_burner_grate'
+  g.layer = layers['Side Burner']
+  ge = g.entities
+  begin; fc = ge.add_face([[64.2202,8.8594,38.0000],[64.8594,7.6050,38.0000],[65.8550,6.6094,38.0000],[67.1094,5.9702,38.0000],[68.5000,5.7500,38.0000],[69.8906,5.9702,38.0000],[71.1450,6.6094,38.0000],[72.1406,7.6050,38.0000],[72.7798,8.8594,38.0000],[73.0000,10.2500,38.0000],[72.7798,11.6406,38.0000],[72.1406,12.8950,38.0000],[71.1450,13.8906,38.0000],[69.8906,14.5298,38.0000],[68.5000,14.7500,38.0000],[67.1094,14.5298,38.0000],[65.8550,13.8906,38.0000],[64.8594,12.8950,38.0000],[64.2202,11.6406,38.0000],[64.0000,10.2500,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[64.0000,10.2500,40.5000],[64.2202,11.6406,40.5000],[64.8594,12.8950,40.5000],[65.8550,13.8906,40.5000],[67.1094,14.5298,40.5000],[68.5000,14.7500,40.5000],[69.8906,14.5298,40.5000],[71.1450,13.8906,40.5000],[72.1406,12.8950,40.5000],[72.7798,11.6406,40.5000],[73.0000,10.2500,40.5000],[72.7798,8.8594,40.5000],[72.1406,7.6050,40.5000],[71.1450,6.6094,40.5000],[69.8906,5.9702,40.5000],[68.5000,5.7500,40.5000],[67.1094,5.9702,40.5000],[65.8550,6.6094,40.5000],[64.8594,7.6050,40.5000],[64.2202,8.8594,40.5000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[64.0000,10.2500,40.5000],[64.2202,11.6406,40.5000],[64.2202,11.6406,38.0000],[64.0000,10.2500,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[64.2202,11.6406,40.5000],[64.8594,12.8950,40.5000],[64.8594,12.8950,38.0000],[64.2202,11.6406,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[64.8594,12.8950,40.5000],[65.8550,13.8906,40.5000],[65.8550,13.8906,38.0000],[64.8594,12.8950,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[65.8550,13.8906,40.5000],[67.1094,14.5298,40.5000],[67.1094,14.5298,38.0000],[65.8550,13.8906,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[67.1094,14.5298,40.5000],[68.5000,14.7500,40.5000],[68.5000,14.7500,38.0000],[67.1094,14.5298,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[68.5000,14.7500,40.5000],[69.8906,14.5298,40.5000],[69.8906,14.5298,38.0000],[68.5000,14.7500,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[69.8906,14.5298,40.5000],[71.1450,13.8906,40.5000],[71.1450,13.8906,38.0000],[69.8906,14.5298,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[71.1450,13.8906,40.5000],[72.1406,12.8950,40.5000],[72.1406,12.8950,38.0000],[71.1450,13.8906,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[72.1406,12.8950,40.5000],[72.7798,11.6406,40.5000],[72.7798,11.6406,38.0000],[72.1406,12.8950,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[72.7798,11.6406,40.5000],[73.0000,10.2500,40.5000],[73.0000,10.2500,38.0000],[72.7798,11.6406,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[73.0000,10.2500,40.5000],[72.7798,8.8594,40.5000],[72.7798,8.8594,38.0000],[73.0000,10.2500,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[72.7798,8.8594,40.5000],[72.1406,7.6050,40.5000],[72.1406,7.6050,38.0000],[72.7798,8.8594,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[72.1406,7.6050,40.5000],[71.1450,6.6094,40.5000],[71.1450,6.6094,38.0000],[72.1406,7.6050,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[71.1450,6.6094,40.5000],[69.8906,5.9702,40.5000],[69.8906,5.9702,38.0000],[71.1450,6.6094,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[69.8906,5.9702,40.5000],[68.5000,5.7500,40.5000],[68.5000,5.7500,38.0000],[69.8906,5.9702,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[68.5000,5.7500,40.5000],[67.1094,5.9702,40.5000],[67.1094,5.9702,38.0000],[68.5000,5.7500,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[67.1094,5.9702,40.5000],[65.8550,6.6094,40.5000],[65.8550,6.6094,38.0000],[67.1094,5.9702,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[65.8550,6.6094,40.5000],[64.8594,7.6050,40.5000],[64.8594,7.6050,38.0000],[65.8550,6.6094,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[64.8594,7.6050,40.5000],[64.2202,8.8594,40.5000],[64.2202,8.8594,38.0000],[64.8594,7.6050,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[64.2202,8.8594,40.5000],[64.0000,10.2500,40.5000],[64.0000,10.2500,38.0000],[64.2202,8.8594,38.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip side_burner_grate: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'side_burner_knob'
+  g.layer = layers['Side Burner']
+  ge = g.entities
+  begin; fc = ge.add_face([[67.7639,20.0000,36.5750],[68.0750,20.0000,36.2639],[68.5000,20.0000,36.1500],[68.9250,20.0000,36.2639],[69.2361,20.0000,36.5750],[69.3500,20.0000,37.0000],[69.2361,20.0000,37.4250],[68.9250,20.0000,37.7361],[68.5000,20.0000,37.8500],[68.0750,20.0000,37.7361],[67.7639,20.0000,37.4250],[67.6500,20.0000,37.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[67.6500,20.6000,37.0000],[67.7639,20.6000,37.4250],[68.0750,20.6000,37.7361],[68.5000,20.6000,37.8500],[68.9250,20.6000,37.7361],[69.2361,20.6000,37.4250],[69.3500,20.6000,37.0000],[69.2361,20.6000,36.5750],[68.9250,20.6000,36.2639],[68.5000,20.6000,36.1500],[68.0750,20.6000,36.2639],[67.7639,20.6000,36.5750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[67.6500,20.6000,37.0000],[67.7639,20.6000,37.4250],[67.7639,20.0000,37.4250],[67.6500,20.0000,37.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[67.7639,20.6000,37.4250],[68.0750,20.6000,37.7361],[68.0750,20.0000,37.7361],[67.7639,20.0000,37.4250]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[68.0750,20.6000,37.7361],[68.5000,20.6000,37.8500],[68.5000,20.0000,37.8500],[68.0750,20.0000,37.7361]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[68.5000,20.6000,37.8500],[68.9250,20.6000,37.7361],[68.9250,20.0000,37.7361],[68.5000,20.0000,37.8500]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[68.9250,20.6000,37.7361],[69.2361,20.6000,37.4250],[69.2361,20.0000,37.4250],[68.9250,20.0000,37.7361]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[69.2361,20.6000,37.4250],[69.3500,20.6000,37.0000],[69.3500,20.0000,37.0000],[69.2361,20.0000,37.4250]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[69.3500,20.6000,37.0000],[69.2361,20.6000,36.5750],[69.2361,20.0000,36.5750],[69.3500,20.0000,37.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[69.2361,20.6000,36.5750],[68.9250,20.6000,36.2639],[68.9250,20.0000,36.2639],[69.2361,20.0000,36.5750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[68.9250,20.6000,36.2639],[68.5000,20.6000,36.1500],[68.5000,20.0000,36.1500],[68.9250,20.0000,36.2639]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[68.5000,20.6000,36.1500],[68.0750,20.6000,36.2639],[68.0750,20.0000,36.2639],[68.5000,20.0000,36.1500]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[68.0750,20.6000,36.2639],[67.7639,20.6000,36.5750],[67.7639,20.0000,36.5750],[68.0750,20.0000,36.2639]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[67.7639,20.6000,36.5750],[67.6500,20.6000,37.0000],[67.6500,20.0000,37.0000],[67.7639,20.0000,36.5750]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip side_burner_knob: ' + e.message
 end
 begin
   g = ents.add_group
@@ -497,31 +850,113 @@ rescue => e
 end
 begin
   g = ents.add_group
-  g.name = 'faucet'
+  g.name = 'sink_drain'
   g.layer = layers['Sink & Faucet']
   ge = g.entities
-  begin; fc = ge.add_face([[20.0761,3.1173,36.0000],[20.2929,2.7929,36.0000],[20.6173,2.5761,36.0000],[21.0000,2.5000,36.0000],[21.3827,2.5761,36.0000],[21.7071,2.7929,36.0000],[21.9239,3.1173,36.0000],[22.0000,3.5000,36.0000],[21.9239,3.8827,36.0000],[21.7071,4.2071,36.0000],[21.3827,4.4239,36.0000],[21.0000,4.5000,36.0000],[20.6173,4.4239,36.0000],[20.2929,4.2071,36.0000],[20.0761,3.8827,36.0000],[20.0000,3.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[20.0000,3.5000,52.6250],[20.0761,3.8827,52.6250],[20.2929,4.2071,52.6250],[20.6173,4.4239,52.6250],[21.0000,4.5000,52.6250],[21.3827,4.4239,52.6250],[21.7071,4.2071,52.6250],[21.9239,3.8827,52.6250],[22.0000,3.5000,52.6250],[21.9239,3.1173,52.6250],[21.7071,2.7929,52.6250],[21.3827,2.5761,52.6250],[21.0000,2.5000,52.6250],[20.6173,2.5761,52.6250],[20.2929,2.7929,52.6250],[20.0761,3.1173,52.6250]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[20.0000,3.5000,52.6250],[20.0761,3.8827,52.6250],[20.0761,3.8827,36.0000],[20.0000,3.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[20.0761,3.8827,52.6250],[20.2929,4.2071,52.6250],[20.2929,4.2071,36.0000],[20.0761,3.8827,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[20.2929,4.2071,52.6250],[20.6173,4.4239,52.6250],[20.6173,4.4239,36.0000],[20.2929,4.2071,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[20.6173,4.4239,52.6250],[21.0000,4.5000,52.6250],[21.0000,4.5000,36.0000],[20.6173,4.4239,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[21.0000,4.5000,52.6250],[21.3827,4.4239,52.6250],[21.3827,4.4239,36.0000],[21.0000,4.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[21.3827,4.4239,52.6250],[21.7071,4.2071,52.6250],[21.7071,4.2071,36.0000],[21.3827,4.4239,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[21.7071,4.2071,52.6250],[21.9239,3.8827,52.6250],[21.9239,3.8827,36.0000],[21.7071,4.2071,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[21.9239,3.8827,52.6250],[22.0000,3.5000,52.6250],[22.0000,3.5000,36.0000],[21.9239,3.8827,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[22.0000,3.5000,52.6250],[21.9239,3.1173,52.6250],[21.9239,3.1173,36.0000],[22.0000,3.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[21.9239,3.1173,52.6250],[21.7071,2.7929,52.6250],[21.7071,2.7929,36.0000],[21.9239,3.1173,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[21.7071,2.7929,52.6250],[21.3827,2.5761,52.6250],[21.3827,2.5761,36.0000],[21.7071,2.7929,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[21.3827,2.5761,52.6250],[21.0000,2.5000,52.6250],[21.0000,2.5000,36.0000],[21.3827,2.5761,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[21.0000,2.5000,52.6250],[20.6173,2.5761,52.6250],[20.6173,2.5761,36.0000],[21.0000,2.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[20.6173,2.5761,52.6250],[20.2929,2.7929,52.6250],[20.2929,2.7929,36.0000],[20.6173,2.5761,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[20.2929,2.7929,52.6250],[20.0761,3.1173,52.6250],[20.0761,3.1173,36.0000],[20.2929,2.7929,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[20.0761,3.1173,52.6250],[20.0000,3.5000,52.6250],[20.0000,3.5000,36.0000],[20.0761,3.1173,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.1340,9.5000,28.0000],[20.5000,9.1340,28.0000],[21.0000,9.0000,28.0000],[21.5000,9.1340,28.0000],[21.8660,9.5000,28.0000],[22.0000,10.0000,28.0000],[21.8660,10.5000,28.0000],[21.5000,10.8660,28.0000],[21.0000,11.0000,28.0000],[20.5000,10.8660,28.0000],[20.1340,10.5000,28.0000],[20.0000,10.0000,28.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.0000,10.0000,28.4000],[20.1340,10.5000,28.4000],[20.5000,10.8660,28.4000],[21.0000,11.0000,28.4000],[21.5000,10.8660,28.4000],[21.8660,10.5000,28.4000],[22.0000,10.0000,28.4000],[21.8660,9.5000,28.4000],[21.5000,9.1340,28.4000],[21.0000,9.0000,28.4000],[20.5000,9.1340,28.4000],[20.1340,9.5000,28.4000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.0000,10.0000,28.4000],[20.1340,10.5000,28.4000],[20.1340,10.5000,28.0000],[20.0000,10.0000,28.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.1340,10.5000,28.4000],[20.5000,10.8660,28.4000],[20.5000,10.8660,28.0000],[20.1340,10.5000,28.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.5000,10.8660,28.4000],[21.0000,11.0000,28.4000],[21.0000,11.0000,28.0000],[20.5000,10.8660,28.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.0000,11.0000,28.4000],[21.5000,10.8660,28.4000],[21.5000,10.8660,28.0000],[21.0000,11.0000,28.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.5000,10.8660,28.4000],[21.8660,10.5000,28.4000],[21.8660,10.5000,28.0000],[21.5000,10.8660,28.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.8660,10.5000,28.4000],[22.0000,10.0000,28.4000],[22.0000,10.0000,28.0000],[21.8660,10.5000,28.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[22.0000,10.0000,28.4000],[21.8660,9.5000,28.4000],[21.8660,9.5000,28.0000],[22.0000,10.0000,28.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.8660,9.5000,28.4000],[21.5000,9.1340,28.4000],[21.5000,9.1340,28.0000],[21.8660,9.5000,28.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.5000,9.1340,28.4000],[21.0000,9.0000,28.4000],[21.0000,9.0000,28.0000],[21.5000,9.1340,28.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.0000,9.0000,28.4000],[20.5000,9.1340,28.4000],[20.5000,9.1340,28.0000],[21.0000,9.0000,28.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.5000,9.1340,28.4000],[20.1340,9.5000,28.4000],[20.1340,9.5000,28.0000],[20.5000,9.1340,28.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.1340,9.5000,28.4000],[20.0000,10.0000,28.4000],[20.0000,10.0000,28.0000],[20.1340,9.5000,28.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+rescue => e
+  puts 'skip sink_drain: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'faucet_riser'
+  g.layer = layers['Sink & Faucet']
+  ge = g.entities
+  begin; fc = ge.add_face([[20.0990,3.0661,36.0000],[20.3765,2.7182,36.0000],[20.7775,2.5251,36.0000],[21.2225,2.5251,36.0000],[21.6235,2.7182,36.0000],[21.9010,3.0661,36.0000],[22.0000,3.5000,36.0000],[21.9010,3.9339,36.0000],[21.6235,4.2818,36.0000],[21.2225,4.4749,36.0000],[20.7775,4.4749,36.0000],[20.3765,4.2818,36.0000],[20.0990,3.9339,36.0000],[20.0000,3.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.0000,3.5000,51.0000],[20.0990,3.9339,51.0000],[20.3765,4.2818,51.0000],[20.7775,4.4749,51.0000],[21.2225,4.4749,51.0000],[21.6235,4.2818,51.0000],[21.9010,3.9339,51.0000],[22.0000,3.5000,51.0000],[21.9010,3.0661,51.0000],[21.6235,2.7182,51.0000],[21.2225,2.5251,51.0000],[20.7775,2.5251,51.0000],[20.3765,2.7182,51.0000],[20.0990,3.0661,51.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.0000,3.5000,51.0000],[20.0990,3.9339,51.0000],[20.0990,3.9339,36.0000],[20.0000,3.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.0990,3.9339,51.0000],[20.3765,4.2818,51.0000],[20.3765,4.2818,36.0000],[20.0990,3.9339,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.3765,4.2818,51.0000],[20.7775,4.4749,51.0000],[20.7775,4.4749,36.0000],[20.3765,4.2818,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.7775,4.4749,51.0000],[21.2225,4.4749,51.0000],[21.2225,4.4749,36.0000],[20.7775,4.4749,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.2225,4.4749,51.0000],[21.6235,4.2818,51.0000],[21.6235,4.2818,36.0000],[21.2225,4.4749,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.6235,4.2818,51.0000],[21.9010,3.9339,51.0000],[21.9010,3.9339,36.0000],[21.6235,4.2818,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.9010,3.9339,51.0000],[22.0000,3.5000,51.0000],[22.0000,3.5000,36.0000],[21.9010,3.9339,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[22.0000,3.5000,51.0000],[21.9010,3.0661,51.0000],[21.9010,3.0661,36.0000],[22.0000,3.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.9010,3.0661,51.0000],[21.6235,2.7182,51.0000],[21.6235,2.7182,36.0000],[21.9010,3.0661,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.6235,2.7182,51.0000],[21.2225,2.5251,51.0000],[21.2225,2.5251,36.0000],[21.6235,2.7182,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.2225,2.5251,51.0000],[20.7775,2.5251,51.0000],[20.7775,2.5251,36.0000],[21.2225,2.5251,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.7775,2.5251,51.0000],[20.3765,2.7182,51.0000],[20.3765,2.7182,36.0000],[20.7775,2.5251,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.3765,2.7182,51.0000],[20.0990,3.0661,51.0000],[20.0990,3.0661,36.0000],[20.3765,2.7182,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.0990,3.0661,51.0000],[20.0000,3.5000,51.0000],[20.0000,3.5000,36.0000],[20.0990,3.0661,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
   t = ents.add_text('Kohler Simplice K-596-VS (spout 9.6H reach 9)', [163.00,3.50,36.00]) rescue nil
   t.layer = layers['Dimensions & Labels'] if t
 rescue => e
-  puts 'skip faucet: ' + e.message
+  puts 'skip faucet_riser: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'faucet_arm'
+  g.layer = layers['Sink & Faucet']
+  ge = g.entities
+  begin; fc = ge.add_face([[20.0990,3.5000,50.0661],[20.3765,3.5000,49.7182],[20.7775,3.5000,49.5251],[21.2225,3.5000,49.5251],[21.6235,3.5000,49.7182],[21.9010,3.5000,50.0661],[22.0000,3.5000,50.5000],[21.9010,3.5000,50.9339],[21.6235,3.5000,51.2818],[21.2225,3.5000,51.4749],[20.7775,3.5000,51.4749],[20.3765,3.5000,51.2818],[20.0990,3.5000,50.9339],[20.0000,3.5000,50.5000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.0000,12.5000,50.5000],[20.0990,12.5000,50.9339],[20.3765,12.5000,51.2818],[20.7775,12.5000,51.4749],[21.2225,12.5000,51.4749],[21.6235,12.5000,51.2818],[21.9010,12.5000,50.9339],[22.0000,12.5000,50.5000],[21.9010,12.5000,50.0661],[21.6235,12.5000,49.7182],[21.2225,12.5000,49.5251],[20.7775,12.5000,49.5251],[20.3765,12.5000,49.7182],[20.0990,12.5000,50.0661]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.0000,12.5000,50.5000],[20.0990,12.5000,50.9339],[20.0990,3.5000,50.9339],[20.0000,3.5000,50.5000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.0990,12.5000,50.9339],[20.3765,12.5000,51.2818],[20.3765,3.5000,51.2818],[20.0990,3.5000,50.9339]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.3765,12.5000,51.2818],[20.7775,12.5000,51.4749],[20.7775,3.5000,51.4749],[20.3765,3.5000,51.2818]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.7775,12.5000,51.4749],[21.2225,12.5000,51.4749],[21.2225,3.5000,51.4749],[20.7775,3.5000,51.4749]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.2225,12.5000,51.4749],[21.6235,12.5000,51.2818],[21.6235,3.5000,51.2818],[21.2225,3.5000,51.4749]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.6235,12.5000,51.2818],[21.9010,12.5000,50.9339],[21.9010,3.5000,50.9339],[21.6235,3.5000,51.2818]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.9010,12.5000,50.9339],[22.0000,12.5000,50.5000],[22.0000,3.5000,50.5000],[21.9010,3.5000,50.9339]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[22.0000,12.5000,50.5000],[21.9010,12.5000,50.0661],[21.9010,3.5000,50.0661],[22.0000,3.5000,50.5000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.9010,12.5000,50.0661],[21.6235,12.5000,49.7182],[21.6235,3.5000,49.7182],[21.9010,3.5000,50.0661]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.6235,12.5000,49.7182],[21.2225,12.5000,49.5251],[21.2225,3.5000,49.5251],[21.6235,3.5000,49.7182]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.2225,12.5000,49.5251],[20.7775,12.5000,49.5251],[20.7775,3.5000,49.5251],[21.2225,3.5000,49.5251]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.7775,12.5000,49.5251],[20.3765,12.5000,49.7182],[20.3765,3.5000,49.7182],[20.7775,3.5000,49.5251]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.3765,12.5000,49.7182],[20.0990,12.5000,50.0661],[20.0990,3.5000,50.0661],[20.3765,3.5000,49.7182]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.0990,12.5000,50.0661],[20.0000,12.5000,50.5000],[20.0000,3.5000,50.5000],[20.0990,3.5000,50.0661]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+rescue => e
+  puts 'skip faucet_arm: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'faucet_spout'
+  g.layer = layers['Sink & Faucet']
+  ge = g.entities
+  begin; fc = ge.add_face([[20.1891,12.1095,45.0000],[20.4389,11.7964,45.0000],[20.7997,11.6226,45.0000],[21.2003,11.6226,45.0000],[21.5611,11.7964,45.0000],[21.8109,12.1095,45.0000],[21.9000,12.5000,45.0000],[21.8109,12.8905,45.0000],[21.5611,13.2036,45.0000],[21.2003,13.3774,45.0000],[20.7997,13.3774,45.0000],[20.4389,13.2036,45.0000],[20.1891,12.8905,45.0000],[20.1000,12.5000,45.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.1000,12.5000,50.5000],[20.1891,12.8905,50.5000],[20.4389,13.2036,50.5000],[20.7997,13.3774,50.5000],[21.2003,13.3774,50.5000],[21.5611,13.2036,50.5000],[21.8109,12.8905,50.5000],[21.9000,12.5000,50.5000],[21.8109,12.1095,50.5000],[21.5611,11.7964,50.5000],[21.2003,11.6226,50.5000],[20.7997,11.6226,50.5000],[20.4389,11.7964,50.5000],[20.1891,12.1095,50.5000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.1000,12.5000,50.5000],[20.1891,12.8905,50.5000],[20.1891,12.8905,45.0000],[20.1000,12.5000,45.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.1891,12.8905,50.5000],[20.4389,13.2036,50.5000],[20.4389,13.2036,45.0000],[20.1891,12.8905,45.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.4389,13.2036,50.5000],[20.7997,13.3774,50.5000],[20.7997,13.3774,45.0000],[20.4389,13.2036,45.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.7997,13.3774,50.5000],[21.2003,13.3774,50.5000],[21.2003,13.3774,45.0000],[20.7997,13.3774,45.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.2003,13.3774,50.5000],[21.5611,13.2036,50.5000],[21.5611,13.2036,45.0000],[21.2003,13.3774,45.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.5611,13.2036,50.5000],[21.8109,12.8905,50.5000],[21.8109,12.8905,45.0000],[21.5611,13.2036,45.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.8109,12.8905,50.5000],[21.9000,12.5000,50.5000],[21.9000,12.5000,45.0000],[21.8109,12.8905,45.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.9000,12.5000,50.5000],[21.8109,12.1095,50.5000],[21.8109,12.1095,45.0000],[21.9000,12.5000,45.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.8109,12.1095,50.5000],[21.5611,11.7964,50.5000],[21.5611,11.7964,45.0000],[21.8109,12.1095,45.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.5611,11.7964,50.5000],[21.2003,11.6226,50.5000],[21.2003,11.6226,45.0000],[21.5611,11.7964,45.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.2003,11.6226,50.5000],[20.7997,11.6226,50.5000],[20.7997,11.6226,45.0000],[21.2003,11.6226,45.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.7997,11.6226,50.5000],[20.4389,11.7964,50.5000],[20.4389,11.7964,45.0000],[20.7997,11.6226,45.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.4389,11.7964,50.5000],[20.1891,12.1095,50.5000],[20.1891,12.1095,45.0000],[20.4389,11.7964,45.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.1891,12.1095,50.5000],[20.1000,12.5000,50.5000],[20.1000,12.5000,45.0000],[20.1891,12.1095,45.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+rescue => e
+  puts 'skip faucet_spout: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'faucet_lever'
+  g.layer = layers['Sink & Faucet']
+  ge = g.entities
+  begin; fc = ge.add_face([[16.8000,3.0000,40.0000],[16.8000,4.0000,40.0000],[19.8000,4.0000,40.0000],[19.8000,3.0000,40.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[19.8000,4.0000,41.0000],[16.8000,4.0000,41.0000],[16.8000,3.0000,41.0000],[19.8000,3.0000,41.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[19.8000,3.0000,41.0000],[16.8000,3.0000,41.0000],[16.8000,3.0000,40.0000],[19.8000,3.0000,40.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[16.8000,4.0000,41.0000],[19.8000,4.0000,41.0000],[19.8000,4.0000,40.0000],[16.8000,4.0000,40.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[16.8000,3.0000,41.0000],[16.8000,4.0000,41.0000],[16.8000,4.0000,40.0000],[16.8000,3.0000,40.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[19.8000,4.0000,41.0000],[19.8000,3.0000,41.0000],[19.8000,3.0000,40.0000],[19.8000,4.0000,40.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+rescue => e
+  puts 'skip faucet_lever: ' + e.message
 end
 begin
   g = ents.add_group

@@ -139,19 +139,54 @@ def build_counters():
 
 def build_appliances():
     parts = []
-    # Grill (back run, centered in its 33" segment, faces +Y)
+    def _knob(name, tag, cx, cy, z, axis, r=0.85, ln=0.6):
+        return Part(name, tag, "cylinder", (cx, cy, z), (2 * r, 2 * r, ln),
+                    "metal_dark", None, {"radius": r, "length": ln, "axis": axis, "nseg": 12})
+
+    # ---- Grill: body + lift-assist hood + fascia + 5 knobs + handle (faces +Y) ----
     gx = (GRILL_X0 + GRILL_X1) / 2 - 32.5 / 2
-    parts.append(box("grill", "Grill", (gx, 0.5, COUNTER_H), (32.5, 25.75, 21.25),
+    parts.append(box("grill_body", "Grill", (gx, 0.5, COUNTER_H), (32.5, 25.75, 8.375),
                      "stainless", "Blaze LTE+ 32in Grill BLZ-4LTE3 (32.5x25.75x21.25)"))
-    # Griddle (left leg): rotated footprint — 40" width along Y, 29" depth along X
+    parts.append(Part("grill_hood", "Grill", "half_cylinder",
+                      (gx, 0.5 + 12.875, COUNTER_H + 8.375), (32.5, 25.75, 12.875),
+                      "stainless", None, {"length": 32.5, "radius": 12.875, "nseg": 16}))
+    parts.append(box("grill_fascia", "Grill", (gx + 1, 25.75, COUNTER_H + 2),
+                     (30.5, 0.5, 5), "stainless"))
+    parts.append(box("grill_vent", "Grill", (gx + 2, 24.7, COUNTER_H + 8.0),
+                     (28.5, 1.3, 0.7), "metal_dark"))
+    for i in range(5):
+        parts.append(_knob(f"grill_knob{i}", "Grill", gx + 3.2 + i * 6.4, 26.25,
+                           COUNTER_H + 4.3, "y"))
+    parts.append(box("grill_handle", "Grill", (gx + 8, 25.9, COUNTER_H + 14),
+                     (16.5, 0.7, 1.0), "metal_dark"))
+
+    # ---- Griddle (left leg, faces +X): body + lid + fascia + screen + 3 knobs + handle ----
     gy = (GRIDDLE_Y0 + GRIDDLE_Y1) / 2 - 40 / 2
-    parts.append(box("griddle", "Griddle", (0.5, gy, COUNTER_H), (29, 40, 16.3125),
+    parts.append(box("griddle_body", "Griddle", (0.5, gy, COUNTER_H), (29, 40, 6),
                      "stainless", "Blaze LTE PRO 40in Griddle BLZ-GRIDDLE40 (40x29x16.3)"))
-    # Side burner (back run, grouped next to the grill), faces +Y like the grill
+    parts.append(box("griddle_lid", "Griddle", (1.5, gy + 1, COUNTER_H + 6),
+                     (27, 38, 10.3125), "stainless"))
+    parts.append(box("griddle_fascia", "Griddle", (29, gy + 5, COUNTER_H + 2),
+                     (0.5, 30, 5), "stainless"))
+    parts.append(box("griddle_screen", "Griddle", (29, gy + 2, COUNTER_H + 5),
+                     (0.5, 6, 3), "glass_dark"))
+    for i in range(3):
+        parts.append(_knob(f"griddle_knob{i}", "Griddle", 29.5, gy + 9 + i * 11,
+                           COUNTER_H + 4.3, "x"))
+    parts.append(box("griddle_handle", "Griddle", (29.5, gy + 10, COUNTER_H + 11),
+                     (0.7, 20, 1.0), "metal_dark"))
+
+    # ---- Side burner (back run, faces +Y): body + round burner grate + knob ----
     sbx = (SIDEB_X0 + SIDEB_X1) / 2 - 12.5 / 2
-    parts.append(box("side_burner", "Side Burner", (sbx, 0.5, COUNTER_H), (12.5, 19.5, 4.5),
-                     "stainless", "Blaze LTE+ Side Burner BLZ-SB1 (12.5x19.5x4.5)"))
-    # --- Farmhouse sink: apron protrudes down/forward on the counter face ---
+    parts.append(box("side_burner_body", "Side Burner", (sbx, 0.5, COUNTER_H),
+                     (12.5, 19.5, 2), "stainless",
+                     "Blaze LTE+ Side Burner BLZ-SB1 (12.5x19.5x4.5)"))
+    parts.append(Part("side_burner_grate", "Side Burner", "cylinder",
+                      (sbx + 6.25, 10.25, COUNTER_H + 2), (9, 9, 2.5), "metal_dark",
+                      None, {"radius": 4.5, "length": 2.5, "axis": "z", "nseg": 20}))
+    parts.append(_knob("side_burner_knob", "Side Burner", sbx + 6.25, 20, COUNTER_H + 1, "y"))
+
+    # ---- Farmhouse sink: apron + deck + bowl + drain ----
     sx0 = SINK_X0 + 1
     parts.append(box("sink_apron", "Sink & Faucet",
                      (sx0, COUNTER_DEPTH - 2.5, COUNTER_H - 9),
@@ -161,12 +196,25 @@ def build_appliances():
                      (SINK_X0, 1, COUNTER_H), (30, 18, 0.75), "stucco_white"))
     parts.append(box("sink_bowl", "Sink & Faucet",
                      (sx0 + 0.5, 3, COUNTER_H - 8), (27, 14.5, 8), "oven_dark"))
-    # Faucet: tall gooseneck (vertical cylinder) behind the basin
-    parts.append(Part("faucet", "Sink & Faucet", "cylinder",
-                      ((SINK_X0 + SINK_X1) / 2, 3.5, COUNTER_H),
-                      (2, 2, 16.625), "stainless",
+    parts.append(Part("sink_drain", "Sink & Faucet", "cylinder",
+                      (sx0 + 14, 10, COUNTER_H - 8), (2, 2, 0.4), "stainless",
+                      None, {"radius": 1.0, "length": 0.4, "axis": "z", "nseg": 12}))
+
+    # ---- Faucet: gooseneck — riser + arm + downspout + lever ----
+    fx = (SINK_X0 + SINK_X1) / 2
+    fy = 3.5
+    parts.append(Part("faucet_riser", "Sink & Faucet", "cylinder",
+                      (fx, fy, COUNTER_H), (2, 2, 15), "stainless",
                       "Kohler Simplice K-596-VS (spout 9.6H reach 9)",
-                      {"radius": 1.0}))
+                      {"radius": 1.0, "length": 15, "axis": "z", "nseg": 14}))
+    parts.append(Part("faucet_arm", "Sink & Faucet", "cylinder",
+                      (fx, fy, COUNTER_H + 14.5), (2, 2, 9), "stainless",
+                      None, {"radius": 1.0, "length": 9, "axis": "y", "nseg": 14}))
+    parts.append(Part("faucet_spout", "Sink & Faucet", "cylinder",
+                      (fx, fy + 9, COUNTER_H + 9), (1.8, 1.8, 5.5), "stainless",
+                      None, {"radius": 0.9, "length": 5.5, "axis": "z", "nseg": 14}))
+    parts.append(box("faucet_lever", "Sink & Faucet", (fx + 1.2, fy - 0.5, COUNTER_H + 4),
+                     (3, 1, 1), "stainless"))
     # Fire pit: perpendicular to the island, aligned just off the island's left
     # end (which moved to X=78), foreground-left — as in the photo.
     parts.append(box("fire_pit", "Fire Pit", (51, 118, 0), (27, 60, 17),
