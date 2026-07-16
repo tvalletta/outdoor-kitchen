@@ -324,41 +324,56 @@ def build_island_and_context():
                      "concrete_light"))
     parts.append(box("island_shelf", "Island",
                      (ISL_X0 + 4, ISL_Y0 + 16, 6), (ISL_W - 8, 12, 12), "oven_dark"))
-    # --- Pergola (context) — covers the full kitchen; posts sit just OUTSIDE the
-    #     wall corners (1" clearance) so the roof reaches the corners without the
-    #     posts embedding in the half-walls (which caused z-fighting). ---
-    px0, px1 = -13, BACK_END_X + 1          # -13..169 (walls span -6..168)
-    py0, py1 = -13, LEFT_END_Y + 1           # -13..129 (walls span -6..128)
-    for i, (px, py) in enumerate([(px0, py0), (px1 - 6, py0),
-                                   (px0, py1 - 6), (px1 - 6, py1 - 6)]):
-        parts.append(box(f"pergola_post_{i}", "Pergola (context)",
-                         (px, py, 0), (6, 6, PERGOLA_H), "wood_teak"))
-    parts.append(box("pergola_beam_l", "Pergola (context)",
-                     (px0, py0, PERGOLA_H), (6, py1 - py0, 8), "wood_teak"))
-    parts.append(box("pergola_beam_r", "Pergola (context)",
-                     (px1 - 6, py0, PERGOLA_H), (6, py1 - py0, 8), "wood_teak"))
-    k = 0
-    y = py0
-    while y < py1:
-        parts.append(box(f"pergola_slat_{k}", "Pergola (context)",
-                         (px0, y, PERGOLA_H + 8), (px1 - px0, 4, 3), "wood_teak"))
-        y += 16; k += 1
-    # --- Dining table + chairs (context) — shifted along the island axis (+X,
-    #     away from the griddle) and farther out from the pavilion (+Y). ---
-    tx0, tx1, ty0, ty1 = 84, 162, 170, 208
+    # --- Paragon Lugano 12x20 louvered pergola (replaces the old stick-frame).
+    #     Covers most of the kitchen and extends RIGHT past the sink end (opposite
+    #     the oven), forming a covered dining zone. 6 posts, 2 louver zones. ---
+    LUG_X0, LUG_X1 = 60, 300          # 240" width along X (kitchen + right extension)
+    LUG_Y0, LUG_Y1 = -13, 133         # 146" depth along Y
+    LUG_H, BEAM, POST = 93, 8, 5
+    mid_x = (LUG_X0 + LUG_X1) / 2 - POST / 2
+    p = 0
+    for px in (LUG_X0, mid_x, LUG_X1 - POST):
+        for py in (LUG_Y0, LUG_Y1 - POST):
+            parts.append(box(f"lug_base{p}", "Louvered Pergola",
+                             (px - 1.5, py - 1.5, 0), (POST + 3, POST + 3, 1), "alu_frame"))
+            parts.append(box(f"lug_post{p}", "Louvered Pergola",
+                             (px, py, 0), (POST, POST, LUG_H), "alu_frame"))
+            p += 1
+    parts.append(box("lug_beam_back", "Louvered Pergola",
+                     (LUG_X0, LUG_Y0, LUG_H), (LUG_X1 - LUG_X0, POST, BEAM), "alu_frame"))
+    parts.append(box("lug_beam_front", "Louvered Pergola",
+                     (LUG_X0, LUG_Y1 - POST, LUG_H), (LUG_X1 - LUG_X0, POST, BEAM), "alu_frame"))
+    parts.append(box("lug_beam_left", "Louvered Pergola",
+                     (LUG_X0, LUG_Y0, LUG_H), (POST, LUG_Y1 - LUG_Y0, BEAM), "alu_frame"))
+    parts.append(box("lug_beam_right", "Louvered Pergola",
+                     (LUG_X1 - POST, LUG_Y0, LUG_H), (POST, LUG_Y1 - LUG_Y0, BEAM), "alu_frame"))
+    parts.append(box("lug_beam_mid", "Louvered Pergola",
+                     (mid_x, LUG_Y0, LUG_H), (POST, LUG_Y1 - LUG_Y0, BEAM), "alu_frame"))
+    # louver blades — two zones split by the middle beam, tilted ~35° open
+    blen = LUG_Y1 - LUG_Y0 - 2 * POST
+    li = 0
+    for zx0, zx1 in ((LUG_X0 + POST, mid_x), (mid_x + POST, LUG_X1 - POST)):
+        nblade = max(2, int((zx1 - zx0) / 6.5))
+        step = (zx1 - zx0) / nblade
+        for k in range(nblade):
+            bx = zx0 + k * step + (step - 5) / 2
+            parts.append(Part(f"lug_louver{li}", "Louvered Pergola", "box",
+                             (bx, LUG_Y0 + POST, LUG_H + 1), (5, blen, 1), "alu_louver",
+                             None, {"tilt_deg": 35, "tilt_axis": "y",
+                                    "tilt_pivot": (bx + 2.5, LUG_Y0 + POST + blen / 2, LUG_H + 1.5)}))
+            li += 1
+    # --- Dining table + chairs under the right-side canopy extension (past the kitchen) ---
+    tx0, tx1, ty0, ty1 = 206, 284, 44, 82
     parts.append(box("dining_top", "Dining (context)",
                      (tx0, ty0, 29), (tx1 - tx0, ty1 - ty0, 2), "wood_teak"))
     for i, (lx, ly) in enumerate([(tx0 + 2, ty0 + 2), (tx1 - 4, ty0 + 2),
                                    (tx0 + 2, ty1 - 4), (tx1 - 4, ty1 - 4)]):
         parts.append(box(f"dining_leg_{i}", "Dining (context)",
                          (lx, ly, 0), (2, 2, 29), "wood_teak"))
-    # chairs on all four sides, every one facing the table
     for j, cx in enumerate((tx0 + 6, (tx0 + tx1) / 2 - 9, tx1 - 24)):
-        parts += _chair(f"chair_n{j}", cx, ty0 - 20, "+y")     # behind → faces +Y (table)
-        parts += _chair(f"chair_s{j}", cx, ty1 + 2, "-y")      # front → faces -Y (table)
-    cy = (ty0 + ty1) / 2 - 9
-    parts += _chair("chair_w", tx0 - 20, cy, "+x")             # west end → faces +X
-    parts += _chair("chair_e", tx1 + 2, cy, "-x")              # east end → faces -X
+        parts += _chair(f"chair_n{j}", cx, ty0 - 20, "+y")     # faces +Y (toward table)
+        parts += _chair(f"chair_s{j}", cx, ty1 + 2, "-y")      # faces -Y (toward table)
+    parts += _chair("chair_w", tx0 - 20, (ty0 + ty1) / 2 - 9, "+x")   # west end
     return parts
 
 

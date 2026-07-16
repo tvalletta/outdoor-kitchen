@@ -10,7 +10,7 @@ def test_island_footprint_and_aisle():
 
 def test_context_tags_present():
     tags = {x.tag for x in K.build_island_and_context()}
-    assert "Pergola (context)" in tags
+    assert "Louvered Pergola" in tags      # replaced the old stick-frame pergola
     assert "Dining (context)" in tags
 
 def test_build_parts_unique_names_and_nonempty():
