@@ -63,6 +63,39 @@ def _cabinet_run(name_prefix, tag, origin, size):
     ]
 
 
+def _cabinet_fronts(prefix, axis, base, length, skip=None):
+    """Overlay door fronts + bar pulls along a cabinet run.
+    axis 'x': run along X from `base`, doors on the +Y face at Y=BOX_DEPTH.
+    axis 'y': run along Y from `base`, doors on the +X face at X=BOX_DEPTH.
+    `skip` = (lo, hi) run-range to leave open (e.g. under the sink apron)."""
+    parts = []
+    n = max(1, round(length / 24))
+    dw = length / n
+    z0 = TOE_H + 0.5
+    zt = BOX_H - 1.0
+    dh = zt - z0
+    dwid = dw - 2.0
+    for i in range(n):
+        lo = base + i * dw
+        if skip and not (lo + dw <= skip[0] or lo >= skip[1]):
+            continue
+        if axis == "x":
+            x = lo + 1.0
+            parts.append(box(f"{prefix}_door{i}", "Cabinets",
+                             (x, BOX_DEPTH, z0), (dwid, 0.75, dh), "cabinet_gray"))
+            parts.append(box(f"{prefix}_pull{i}", "Cabinets",
+                             (x + dwid / 2 - 4, BOX_DEPTH + 0.75, zt - 5),
+                             (8, 1.0, 1.2), "metal_dark"))
+        else:
+            y = lo + 1.0
+            parts.append(box(f"{prefix}_door{i}", "Cabinets",
+                             (BOX_DEPTH, y, z0), (0.75, dwid, dh), "cabinet_gray"))
+            parts.append(box(f"{prefix}_pull{i}", "Cabinets",
+                             (BOX_DEPTH + 0.75, y + dwid / 2 - 4, zt - 5),
+                             (1.2, 8, 1.0), "metal_dark"))
+    return parts
+
+
 def build_counters():
     parts = []
     # Back cabinet run + concrete top
@@ -77,6 +110,19 @@ def build_counters():
     parts.append(box("left_counter_top", "Concrete Counters",
                       (0, LEFT_Y0, BOX_H), (COUNTER_DEPTH, LEFT_END_Y - LEFT_Y0, TOP_T),
                       "concrete_gray"))
+    # Door fronts + pulls (skip the sink module — it gets its own doors below the apron)
+    parts += _cabinet_fronts("backc", "x", BACK_X0, BACK_END_X - BACK_X0,
+                             skip=(SINK_X0 - 2, SINK_X1 + 2))
+    parts += _cabinet_fronts("leftc", "y", LEFT_Y0, LEFT_END_Y - LEFT_Y0)
+    # Sink base: double doors below the apron (apron bottom ~Z27)
+    z0 = TOE_H + 0.5
+    half = (SINK_X1 - SINK_X0) / 2 - 3
+    for j, dx in enumerate((SINK_X0 + 2, (SINK_X0 + SINK_X1) / 2 + 1)):
+        parts.append(box(f"sink_door{j}", "Cabinets",
+                         (dx, BOX_DEPTH, z0), (half, 0.75, 25 - z0), "cabinet_gray"))
+        parts.append(box(f"sink_pull{j}", "Cabinets",
+                         (dx + (half - 2 if j == 0 else 1), BOX_DEPTH + 0.75, 16),
+                         (1.2, 1.0, 6), "metal_dark"))
     # Back + left walls (white stucco, waist height)
     parts.append(box("back_wall_north", "Back Walls & Niches",
                       (-WALL_T, -WALL_T, 0), (BACK_END_X + WALL_T, WALL_T, WALL_H),

@@ -153,6 +153,202 @@ rescue => e
 end
 begin
   g = ents.add_group
+  g.name = 'backc_door0'
+  g.layer = layers['Cabinets']
+  ge = g.entities
+  begin; fc = ge.add_face([[105.6667,27.0000,4.5000],[105.6667,27.7500,4.5000],[127.0000,27.7500,4.5000],[127.0000,27.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[127.0000,27.7500,33.0000],[105.6667,27.7500,33.0000],[105.6667,27.0000,33.0000],[127.0000,27.0000,33.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[127.0000,27.0000,33.0000],[105.6667,27.0000,33.0000],[105.6667,27.0000,4.5000],[127.0000,27.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[105.6667,27.7500,33.0000],[127.0000,27.7500,33.0000],[127.0000,27.7500,4.5000],[105.6667,27.7500,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[105.6667,27.0000,33.0000],[105.6667,27.7500,33.0000],[105.6667,27.7500,4.5000],[105.6667,27.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[127.0000,27.7500,33.0000],[127.0000,27.0000,33.0000],[127.0000,27.0000,4.5000],[127.0000,27.7500,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+rescue => e
+  puts 'skip backc_door0: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'backc_pull0'
+  g.layer = layers['Cabinets']
+  ge = g.entities
+  begin; fc = ge.add_face([[112.3333,27.7500,28.0000],[112.3333,28.7500,28.0000],[120.3333,28.7500,28.0000],[120.3333,27.7500,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[120.3333,28.7500,29.2000],[112.3333,28.7500,29.2000],[112.3333,27.7500,29.2000],[120.3333,27.7500,29.2000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[120.3333,27.7500,29.2000],[112.3333,27.7500,29.2000],[112.3333,27.7500,28.0000],[120.3333,27.7500,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[112.3333,28.7500,29.2000],[120.3333,28.7500,29.2000],[120.3333,28.7500,28.0000],[112.3333,28.7500,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[112.3333,27.7500,29.2000],[112.3333,28.7500,29.2000],[112.3333,28.7500,28.0000],[112.3333,27.7500,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[120.3333,28.7500,29.2000],[120.3333,27.7500,29.2000],[120.3333,27.7500,28.0000],[120.3333,28.7500,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip backc_pull0: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'backc_door1'
+  g.layer = layers['Cabinets']
+  ge = g.entities
+  begin; fc = ge.add_face([[82.3333,27.0000,4.5000],[82.3333,27.7500,4.5000],[103.6667,27.7500,4.5000],[103.6667,27.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[103.6667,27.7500,33.0000],[82.3333,27.7500,33.0000],[82.3333,27.0000,33.0000],[103.6667,27.0000,33.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[103.6667,27.0000,33.0000],[82.3333,27.0000,33.0000],[82.3333,27.0000,4.5000],[103.6667,27.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[82.3333,27.7500,33.0000],[103.6667,27.7500,33.0000],[103.6667,27.7500,4.5000],[82.3333,27.7500,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[82.3333,27.0000,33.0000],[82.3333,27.7500,33.0000],[82.3333,27.7500,4.5000],[82.3333,27.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[103.6667,27.7500,33.0000],[103.6667,27.0000,33.0000],[103.6667,27.0000,4.5000],[103.6667,27.7500,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+rescue => e
+  puts 'skip backc_door1: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'backc_pull1'
+  g.layer = layers['Cabinets']
+  ge = g.entities
+  begin; fc = ge.add_face([[89.0000,27.7500,28.0000],[89.0000,28.7500,28.0000],[97.0000,28.7500,28.0000],[97.0000,27.7500,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[97.0000,28.7500,29.2000],[89.0000,28.7500,29.2000],[89.0000,27.7500,29.2000],[97.0000,27.7500,29.2000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[97.0000,27.7500,29.2000],[89.0000,27.7500,29.2000],[89.0000,27.7500,28.0000],[97.0000,27.7500,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[89.0000,28.7500,29.2000],[97.0000,28.7500,29.2000],[97.0000,28.7500,28.0000],[89.0000,28.7500,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[89.0000,27.7500,29.2000],[89.0000,28.7500,29.2000],[89.0000,28.7500,28.0000],[89.0000,27.7500,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[97.0000,28.7500,29.2000],[97.0000,27.7500,29.2000],[97.0000,27.7500,28.0000],[97.0000,28.7500,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip backc_pull1: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'backc_door2'
+  g.layer = layers['Cabinets']
+  ge = g.entities
+  begin; fc = ge.add_face([[59.0000,27.0000,4.5000],[59.0000,27.7500,4.5000],[80.3333,27.7500,4.5000],[80.3333,27.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[80.3333,27.7500,33.0000],[59.0000,27.7500,33.0000],[59.0000,27.0000,33.0000],[80.3333,27.0000,33.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[80.3333,27.0000,33.0000],[59.0000,27.0000,33.0000],[59.0000,27.0000,4.5000],[80.3333,27.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[59.0000,27.7500,33.0000],[80.3333,27.7500,33.0000],[80.3333,27.7500,4.5000],[59.0000,27.7500,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[59.0000,27.0000,33.0000],[59.0000,27.7500,33.0000],[59.0000,27.7500,4.5000],[59.0000,27.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[80.3333,27.7500,33.0000],[80.3333,27.0000,33.0000],[80.3333,27.0000,4.5000],[80.3333,27.7500,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+rescue => e
+  puts 'skip backc_door2: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'backc_pull2'
+  g.layer = layers['Cabinets']
+  ge = g.entities
+  begin; fc = ge.add_face([[65.6667,27.7500,28.0000],[65.6667,28.7500,28.0000],[73.6667,28.7500,28.0000],[73.6667,27.7500,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[73.6667,28.7500,29.2000],[65.6667,28.7500,29.2000],[65.6667,27.7500,29.2000],[73.6667,27.7500,29.2000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[73.6667,27.7500,29.2000],[65.6667,27.7500,29.2000],[65.6667,27.7500,28.0000],[73.6667,27.7500,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[65.6667,28.7500,29.2000],[73.6667,28.7500,29.2000],[73.6667,28.7500,28.0000],[65.6667,28.7500,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[65.6667,27.7500,29.2000],[65.6667,28.7500,29.2000],[65.6667,28.7500,28.0000],[65.6667,27.7500,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[73.6667,28.7500,29.2000],[73.6667,27.7500,29.2000],[73.6667,27.7500,28.0000],[73.6667,28.7500,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip backc_pull2: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'leftc_door0'
+  g.layer = layers['Cabinets']
+  ge = g.entities
+  begin; fc = ge.add_face([[156.2500,57.0000,4.5000],[156.2500,83.0000,4.5000],[157.0000,83.0000,4.5000],[157.0000,57.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[157.0000,83.0000,33.0000],[156.2500,83.0000,33.0000],[156.2500,57.0000,33.0000],[157.0000,57.0000,33.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[157.0000,57.0000,33.0000],[156.2500,57.0000,33.0000],[156.2500,57.0000,4.5000],[157.0000,57.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[156.2500,83.0000,33.0000],[157.0000,83.0000,33.0000],[157.0000,83.0000,4.5000],[156.2500,83.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[156.2500,57.0000,33.0000],[156.2500,83.0000,33.0000],[156.2500,83.0000,4.5000],[156.2500,57.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[157.0000,83.0000,33.0000],[157.0000,57.0000,33.0000],[157.0000,57.0000,4.5000],[157.0000,83.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+rescue => e
+  puts 'skip leftc_door0: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'leftc_pull0'
+  g.layer = layers['Cabinets']
+  ge = g.entities
+  begin; fc = ge.add_face([[155.0500,66.0000,28.0000],[155.0500,74.0000,28.0000],[156.2500,74.0000,28.0000],[156.2500,66.0000,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[156.2500,74.0000,29.0000],[155.0500,74.0000,29.0000],[155.0500,66.0000,29.0000],[156.2500,66.0000,29.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[156.2500,66.0000,29.0000],[155.0500,66.0000,29.0000],[155.0500,66.0000,28.0000],[156.2500,66.0000,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[155.0500,74.0000,29.0000],[156.2500,74.0000,29.0000],[156.2500,74.0000,28.0000],[155.0500,74.0000,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[155.0500,66.0000,29.0000],[155.0500,74.0000,29.0000],[155.0500,74.0000,28.0000],[155.0500,66.0000,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[156.2500,74.0000,29.0000],[156.2500,66.0000,29.0000],[156.2500,66.0000,28.0000],[156.2500,74.0000,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip leftc_pull0: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'leftc_door1'
+  g.layer = layers['Cabinets']
+  ge = g.entities
+  begin; fc = ge.add_face([[156.2500,85.0000,4.5000],[156.2500,111.0000,4.5000],[157.0000,111.0000,4.5000],[157.0000,85.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[157.0000,111.0000,33.0000],[156.2500,111.0000,33.0000],[156.2500,85.0000,33.0000],[157.0000,85.0000,33.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[157.0000,85.0000,33.0000],[156.2500,85.0000,33.0000],[156.2500,85.0000,4.5000],[157.0000,85.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[156.2500,111.0000,33.0000],[157.0000,111.0000,33.0000],[157.0000,111.0000,4.5000],[156.2500,111.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[156.2500,85.0000,33.0000],[156.2500,111.0000,33.0000],[156.2500,111.0000,4.5000],[156.2500,85.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[157.0000,111.0000,33.0000],[157.0000,85.0000,33.0000],[157.0000,85.0000,4.5000],[157.0000,111.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+rescue => e
+  puts 'skip leftc_door1: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'leftc_pull1'
+  g.layer = layers['Cabinets']
+  ge = g.entities
+  begin; fc = ge.add_face([[155.0500,94.0000,28.0000],[155.0500,102.0000,28.0000],[156.2500,102.0000,28.0000],[156.2500,94.0000,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[156.2500,102.0000,29.0000],[155.0500,102.0000,29.0000],[155.0500,94.0000,29.0000],[156.2500,94.0000,29.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[156.2500,94.0000,29.0000],[155.0500,94.0000,29.0000],[155.0500,94.0000,28.0000],[156.2500,94.0000,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[155.0500,102.0000,29.0000],[156.2500,102.0000,29.0000],[156.2500,102.0000,28.0000],[155.0500,102.0000,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[155.0500,94.0000,29.0000],[155.0500,102.0000,29.0000],[155.0500,102.0000,28.0000],[155.0500,94.0000,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[156.2500,102.0000,29.0000],[156.2500,94.0000,29.0000],[156.2500,94.0000,28.0000],[156.2500,102.0000,28.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip leftc_pull1: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'sink_door0'
+  g.layer = layers['Cabinets']
+  ge = g.entities
+  begin; fc = ge.add_face([[22.0000,27.0000,4.5000],[22.0000,27.7500,4.5000],[34.0000,27.7500,4.5000],[34.0000,27.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[34.0000,27.7500,25.0000],[22.0000,27.7500,25.0000],[22.0000,27.0000,25.0000],[34.0000,27.0000,25.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[34.0000,27.0000,25.0000],[22.0000,27.0000,25.0000],[22.0000,27.0000,4.5000],[34.0000,27.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[22.0000,27.7500,25.0000],[34.0000,27.7500,25.0000],[34.0000,27.7500,4.5000],[22.0000,27.7500,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[22.0000,27.0000,25.0000],[22.0000,27.7500,25.0000],[22.0000,27.7500,4.5000],[22.0000,27.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[34.0000,27.7500,25.0000],[34.0000,27.0000,25.0000],[34.0000,27.0000,4.5000],[34.0000,27.7500,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+rescue => e
+  puts 'skip sink_door0: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'sink_pull0'
+  g.layer = layers['Cabinets']
+  ge = g.entities
+  begin; fc = ge.add_face([[22.8000,27.7500,16.0000],[22.8000,28.7500,16.0000],[24.0000,28.7500,16.0000],[24.0000,27.7500,16.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[24.0000,28.7500,22.0000],[22.8000,28.7500,22.0000],[22.8000,27.7500,22.0000],[24.0000,27.7500,22.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[24.0000,27.7500,22.0000],[22.8000,27.7500,22.0000],[22.8000,27.7500,16.0000],[24.0000,27.7500,16.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[22.8000,28.7500,22.0000],[24.0000,28.7500,22.0000],[24.0000,28.7500,16.0000],[22.8000,28.7500,16.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[22.8000,27.7500,22.0000],[22.8000,28.7500,22.0000],[22.8000,28.7500,16.0000],[22.8000,27.7500,16.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[24.0000,28.7500,22.0000],[24.0000,27.7500,22.0000],[24.0000,27.7500,16.0000],[24.0000,28.7500,16.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip sink_pull0: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'sink_door1'
+  g.layer = layers['Cabinets']
+  ge = g.entities
+  begin; fc = ge.add_face([[8.0000,27.0000,4.5000],[8.0000,27.7500,4.5000],[20.0000,27.7500,4.5000],[20.0000,27.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[20.0000,27.7500,25.0000],[8.0000,27.7500,25.0000],[8.0000,27.0000,25.0000],[20.0000,27.0000,25.0000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[20.0000,27.0000,25.0000],[8.0000,27.0000,25.0000],[8.0000,27.0000,4.5000],[20.0000,27.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[8.0000,27.7500,25.0000],[20.0000,27.7500,25.0000],[20.0000,27.7500,4.5000],[8.0000,27.7500,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[8.0000,27.0000,25.0000],[8.0000,27.7500,25.0000],[8.0000,27.7500,4.5000],[8.0000,27.0000,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+  begin; fc = ge.add_face([[20.0000,27.7500,25.0000],[20.0000,27.0000,25.0000],[20.0000,27.0000,4.5000],[20.0000,27.7500,4.5000]]); fc.material = defs['cabinet_gray']; fc.back_material = defs['cabinet_gray']; rescue; end
+rescue => e
+  puts 'skip sink_door1: ' + e.message
+end
+begin
+  g = ents.add_group
+  g.name = 'sink_pull1'
+  g.layer = layers['Cabinets']
+  ge = g.entities
+  begin; fc = ge.add_face([[17.8000,27.7500,16.0000],[17.8000,28.7500,16.0000],[19.0000,28.7500,16.0000],[19.0000,27.7500,16.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[19.0000,28.7500,22.0000],[17.8000,28.7500,22.0000],[17.8000,27.7500,22.0000],[19.0000,27.7500,22.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[19.0000,27.7500,22.0000],[17.8000,27.7500,22.0000],[17.8000,27.7500,16.0000],[19.0000,27.7500,16.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[17.8000,28.7500,22.0000],[19.0000,28.7500,22.0000],[19.0000,28.7500,16.0000],[17.8000,28.7500,16.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[17.8000,27.7500,22.0000],[17.8000,28.7500,22.0000],[17.8000,28.7500,16.0000],[17.8000,27.7500,16.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+  begin; fc = ge.add_face([[19.0000,28.7500,22.0000],[19.0000,27.7500,22.0000],[19.0000,27.7500,16.0000],[19.0000,28.7500,16.0000]]); fc.material = defs['metal_dark']; fc.back_material = defs['metal_dark']; rescue; end
+rescue => e
+  puts 'skip sink_pull1: ' + e.message
+end
+begin
+  g = ents.add_group
   g.name = 'back_wall_north'
   g.layer = layers['Back Walls & Niches']
   ge = g.entities
