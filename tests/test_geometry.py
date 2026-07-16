@@ -2,7 +2,28 @@ import math
 from spec.geometry import (
     Part, MATERIALS, TAGS, box, bbox_xy, overlaps_xy,
     box_faces, ellipsoid_dome_faces, arch_prism_faces, frustum_faces,
+    cylinder_faces, half_cylinder_faces, part_faces,
 )
+
+def test_cylinder_faces_radius_and_caps():
+    faces = cylinder_faces(0, 0, 0, 2.0, 10.0, nseg=16)
+    assert len(faces) == 18            # 2 caps + 16 sides
+    pts = [p for f in faces for p in f]
+    r = max(math.hypot(x, y) for x, y, z in pts)
+    assert abs(r - 2.0) < 1e-6         # radius honored
+    assert max(z for _, _, z in pts) == 10.0
+
+def test_half_cylinder_flat_bottom_and_arch():
+    faces = half_cylinder_faces(0, 5, 34, 20, 3, nseg=8)
+    zs = [p[2] for f in faces for p in f]
+    assert min(zs) == 34               # flat bottom on the counter
+    assert abs(max(zs) - 37) < 1e-6    # arch peak = z0 + radius
+
+def test_tilt_rotation_applied():
+    p = Part("lv", "Louvered Pergola", "box", (0, 0, 100), (40, 4, 1), "alu_louver",
+             None, {"tilt_deg": 90, "tilt_axis": "y", "tilt_pivot": (20, 2, 100.5)})
+    zs = [v[2] for f in part_faces(p) for v in f]
+    assert max(zs) - min(zs) > 30       # a 40"-long blade tilted 90° stands tall
 
 def test_box_factory_and_bbox():
     p = box("grill", "Grill", (10, 0, 34), (33, 25.5, 2), "concrete_gray")

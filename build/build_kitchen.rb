@@ -36,6 +36,21 @@ defs['oven_dark'] = m
 m = mats.add('glass_dark') rescue m = mats['glass_dark']
 m.color = Sketchup::Color.new(70,80,90)
 defs['glass_dark'] = m
+m = mats.add('alu_frame') rescue m = mats['alu_frame']
+m.color = Sketchup::Color.new(92,96,102)
+defs['alu_frame'] = m
+m = mats.add('alu_louver') rescue m = mats['alu_louver']
+m.color = Sketchup::Color.new(150,154,160)
+defs['alu_louver'] = m
+m = mats.add('metal_dark') rescue m = mats['metal_dark']
+m.color = Sketchup::Color.new(55,58,62)
+defs['metal_dark'] = m
+m = mats.add('wood_log') rescue m = mats['wood_log']
+m.color = Sketchup::Color.new(120,84,52)
+defs['wood_log'] = m
+m = mats.add('ember') rescue m = mats['ember']
+m.color = Sketchup::Color.new(255,90,20)
+defs['ember'] = m
 layers.add('Cabinets') unless layers['Cabinets']
 layers.add('Concrete Counters') unless layers['Concrete Counters']
 layers.add('Pizza Oven Enclosure') unless layers['Pizza Oven Enclosure']
@@ -48,6 +63,7 @@ layers.add('Island') unless layers['Island']
 layers.add('Fire Pit') unless layers['Fire Pit']
 layers.add('Back Walls & Niches') unless layers['Back Walls & Niches']
 layers.add('Pergola (context)') unless layers['Pergola (context)']
+layers.add('Louvered Pergola') unless layers['Louvered Pergola']
 layers.add('Dining (context)') unless layers['Dining (context)']
 layers.add('Dimensions & Labels') unless layers['Dimensions & Labels']
 model.set_attribute('units','length','inches') rescue nil
@@ -288,12 +304,24 @@ begin
   g.name = 'faucet'
   g.layer = layers['Sink & Faucet']
   ge = g.entities
-  begin; fc = ge.add_face([[20.0000,2.5000,36.0000],[20.0000,4.5000,36.0000],[22.0000,4.5000,36.0000],[22.0000,2.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[22.0000,4.5000,52.6250],[20.0000,4.5000,52.6250],[20.0000,2.5000,52.6250],[22.0000,2.5000,52.6250]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[22.0000,2.5000,52.6250],[20.0000,2.5000,52.6250],[20.0000,2.5000,36.0000],[22.0000,2.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[20.0000,4.5000,52.6250],[22.0000,4.5000,52.6250],[22.0000,4.5000,36.0000],[20.0000,4.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[20.0000,2.5000,52.6250],[20.0000,4.5000,52.6250],[20.0000,4.5000,36.0000],[20.0000,2.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
-  begin; fc = ge.add_face([[22.0000,4.5000,52.6250],[22.0000,2.5000,52.6250],[22.0000,2.5000,36.0000],[22.0000,4.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.0761,3.1173,36.0000],[20.2929,2.7929,36.0000],[20.6173,2.5761,36.0000],[21.0000,2.5000,36.0000],[21.3827,2.5761,36.0000],[21.7071,2.7929,36.0000],[21.9239,3.1173,36.0000],[22.0000,3.5000,36.0000],[21.9239,3.8827,36.0000],[21.7071,4.2071,36.0000],[21.3827,4.4239,36.0000],[21.0000,4.5000,36.0000],[20.6173,4.4239,36.0000],[20.2929,4.2071,36.0000],[20.0761,3.8827,36.0000],[20.0000,3.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.0000,3.5000,52.6250],[20.0761,3.8827,52.6250],[20.2929,4.2071,52.6250],[20.6173,4.4239,52.6250],[21.0000,4.5000,52.6250],[21.3827,4.4239,52.6250],[21.7071,4.2071,52.6250],[21.9239,3.8827,52.6250],[22.0000,3.5000,52.6250],[21.9239,3.1173,52.6250],[21.7071,2.7929,52.6250],[21.3827,2.5761,52.6250],[21.0000,2.5000,52.6250],[20.6173,2.5761,52.6250],[20.2929,2.7929,52.6250],[20.0761,3.1173,52.6250]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.0000,3.5000,52.6250],[20.0761,3.8827,52.6250],[20.0761,3.8827,36.0000],[20.0000,3.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.0761,3.8827,52.6250],[20.2929,4.2071,52.6250],[20.2929,4.2071,36.0000],[20.0761,3.8827,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.2929,4.2071,52.6250],[20.6173,4.4239,52.6250],[20.6173,4.4239,36.0000],[20.2929,4.2071,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.6173,4.4239,52.6250],[21.0000,4.5000,52.6250],[21.0000,4.5000,36.0000],[20.6173,4.4239,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.0000,4.5000,52.6250],[21.3827,4.4239,52.6250],[21.3827,4.4239,36.0000],[21.0000,4.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.3827,4.4239,52.6250],[21.7071,4.2071,52.6250],[21.7071,4.2071,36.0000],[21.3827,4.4239,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.7071,4.2071,52.6250],[21.9239,3.8827,52.6250],[21.9239,3.8827,36.0000],[21.7071,4.2071,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.9239,3.8827,52.6250],[22.0000,3.5000,52.6250],[22.0000,3.5000,36.0000],[21.9239,3.8827,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[22.0000,3.5000,52.6250],[21.9239,3.1173,52.6250],[21.9239,3.1173,36.0000],[22.0000,3.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.9239,3.1173,52.6250],[21.7071,2.7929,52.6250],[21.7071,2.7929,36.0000],[21.9239,3.1173,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.7071,2.7929,52.6250],[21.3827,2.5761,52.6250],[21.3827,2.5761,36.0000],[21.7071,2.7929,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.3827,2.5761,52.6250],[21.0000,2.5000,52.6250],[21.0000,2.5000,36.0000],[21.3827,2.5761,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[21.0000,2.5000,52.6250],[20.6173,2.5761,52.6250],[20.6173,2.5761,36.0000],[21.0000,2.5000,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.6173,2.5761,52.6250],[20.2929,2.7929,52.6250],[20.2929,2.7929,36.0000],[20.6173,2.5761,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.2929,2.7929,52.6250],[20.0761,3.1173,52.6250],[20.0761,3.1173,36.0000],[20.2929,2.7929,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
+  begin; fc = ge.add_face([[20.0761,3.1173,52.6250],[20.0000,3.5000,52.6250],[20.0000,3.5000,36.0000],[20.0761,3.1173,36.0000]]); fc.material = defs['stainless']; fc.back_material = defs['stainless']; rescue; end
   t = ents.add_text('Kohler Simplice K-596-VS (spout 9.6H reach 9)', [163.00,3.50,36.00]) rescue nil
   t.layer = layers['Dimensions & Labels'] if t
 rescue => e

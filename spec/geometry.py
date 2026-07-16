@@ -13,16 +13,22 @@ MATERIALS = {
     "flame_glow":     (240, 120, 40),
     "oven_dark":      (30, 25, 22),
     "glass_dark":     (70, 80, 90),
+    # v1.1 fidelity additions
+    "alu_frame":      (92, 96, 102),    # Lugano frame (slate gray)
+    "alu_louver":     (150, 154, 160),  # Lugano louver blades (light gray)
+    "metal_dark":     (55, 58, 62),     # grill/griddle grates, dark metal
+    "wood_log":       (120, 84, 52),    # firewood logs
+    "ember":          (255, 90, 20),    # hot glow inside the oven / fire
 }
 
 TAGS = [
     "Cabinets", "Concrete Counters", "Pizza Oven Enclosure", "Chimney",
     "Grill", "Griddle", "Side Burner", "Sink & Faucet", "Island",
-    "Fire Pit", "Back Walls & Niches", "Pergola (context)",
+    "Fire Pit", "Back Walls & Niches", "Pergola (context)", "Louvered Pergola",
     "Dining (context)", "Dimensions & Labels",
 ]
 
-SHAPES = {"box", "dome", "arch_niche", "frustum", "cylinder"}
+SHAPES = {"box", "dome", "arch_niche", "frustum", "cylinder", "half_cylinder"}
 
 @dataclass
 class Part:
@@ -123,6 +129,41 @@ def frustum_faces(cx, cy, z0, w0, d0, w1, d1, height):
     return verts, faces
 
 
+def cylinder_faces(cx, cy, z0, radius, height, nseg=16, axis="z"):
+    """Faces (list of point-loops) for a cylinder of `radius`/`height` along axis."""
+    b, t = [], []
+    for k in range(nseg):
+        a = 2 * math.pi * k / nseg
+        c, s = math.cos(a) * radius, math.sin(a) * radius
+        if axis == "z":
+            b.append((cx + c, cy + s, z0)); t.append((cx + c, cy + s, z0 + height))
+        elif axis == "x":
+            b.append((cx, cy + c, z0 + s)); t.append((cx + height, cy + c, z0 + s))
+        else:  # "y"
+            b.append((cx + c, cy, z0 + s)); t.append((cx + c, cy + height, z0 + s))
+    faces = [list(b), list(reversed(t))]
+    for k in range(nseg):
+        k2 = (k + 1) % nseg
+        faces.append([b[k], b[k2], t[k2], t[k]])
+    return faces
+
+def half_cylinder_faces(x0, cy, z0, length, radius, nseg=12):
+    """A lengthwise half-cylinder (flat bottom at z0, arch over Y, extruded +X) —
+    e.g. a grill lift-assist hood / griddle lid."""
+    a0, a1 = [], []
+    for k in range(nseg + 1):
+        a = math.pi * k / nseg
+        yy = cy - radius * math.cos(a); zz = z0 + radius * math.sin(a)
+        a0.append((x0, yy, zz)); a1.append((x0 + length, yy, zz))
+    faces = []
+    for k in range(nseg):                       # curved top
+        faces.append([a0[k], a0[k + 1], a1[k + 1], a1[k]])
+    faces.append(list(a0))                       # end cap (semicircle) at x0
+    faces.append(list(reversed(a1)))             # end cap at x0+length
+    faces.append([a0[0], a1[0], a1[nseg], a0[nseg]])   # flat bottom
+    return faces
+
+
 # ---- Centralized face generation: rotation about Z + optional global X-mirror ----
 # All emitters (renderer, SketchUp generator, exporters) call part_faces() so
 # geometry is defined once and orientation stays consistent everywhere.
@@ -153,7 +194,12 @@ def _raw_faces(part):
         return [[v[i] for i in face] for face in f]
     if s == "cylinder":
         cx, cy, z0 = part.origin; w, d, h = part.size
-        return box_faces((cx - w / 2, cy - d / 2, z0), (w, d, h))
+        pr = part.params
+        r = pr.get("radius", min(w, d) / 2)
+        return cylinder_faces(cx, cy, z0, r, h, pr.get("nseg", 16), pr.get("axis", "z"))
+    if s == "half_cylinder":
+        x0, cy, z0 = part.origin; pr = part.params
+        return half_cylinder_faces(x0, cy, z0, pr["length"], pr["radius"], pr.get("nseg", 12))
     return []
 
 def _rot_z(v, deg, px, py):
@@ -161,11 +207,24 @@ def _rot_z(v, deg, px, py):
     x, y, z = v; dx, dy = x - px, y - py
     return (px + dx * ca - dy * sa, py + dx * sa + dy * ca, z)
 
+def _rot_axis(v, deg, axis, piv):
+    """Rotate a point about a horizontal axis (x or y) through pivot piv."""
+    a = math.radians(deg); c, s = math.cos(a), math.sin(a)
+    x, y, z = v; px, py, pz = piv; dy, dz = y - py, z - pz; dx = x - px
+    if axis == "x":
+        return (x, py + dy * c - dz * s, pz + dy * s + dz * c)
+    return (px + dx * c + dz * s, y, pz - dx * s + dz * c)   # "y"
+
 def part_faces(part):
-    """Faces for any part, with per-part Z-rotation (params rot_deg about pivot)
-    and the global X-mirror applied. Winding is reversed on mirror to keep
-    outward normals."""
+    """Faces for any part, with per-part Z-rotation (rot_deg/pivot), optional
+    tilt about a horizontal axis (tilt_deg/tilt_axis/tilt_pivot — e.g. louvers),
+    and the global X-mirror. Winding is reversed on mirror to keep normals out."""
     faces = _raw_faces(part)
+    tilt = part.params.get("tilt_deg")
+    if tilt:
+        ax = part.params.get("tilt_axis", "y")
+        piv = part.params.get("tilt_pivot", part.origin)
+        faces = [[_rot_axis(v, tilt, ax, piv) for v in f] for f in faces]
     rot = part.params.get("rot_deg")
     if rot:
         px, py = part.params.get("pivot", (0.0, 0.0))
