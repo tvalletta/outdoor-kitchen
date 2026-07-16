@@ -13,8 +13,8 @@ def test_counter_deep_enough_for_griddle():
     assert 29 - K.COUNTER_DEPTH <= 1.5   # at most ~1.5" of front-control overhang
 
 def test_run_extents():
-    assert K.BACK_END_X == 168
-    assert K.LEFT_END_Y == 128
+    assert K.BACK_END_X == 196      # longer back run
+    assert K.LEFT_END_Y == 112      # shorter (thinner) left leg
 
 def test_counters_present_and_tagged():
     parts = K.build_counters()

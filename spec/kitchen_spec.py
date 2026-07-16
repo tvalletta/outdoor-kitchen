@@ -31,21 +31,22 @@ OVEN_ROT = -45                  # mouth faces the room (+X,+Y diagonal)
 OVEN_PIVOT = (OVEN_CX, OVEN_CY)
 # rotated diamond footprint spans roughly X:-1..57, Y:-2..56
 
-# ---- Back wall run (Y=0), east of the oven, left→right ----
+# ---- Back wall run (Y=0), east of the oven, left→right:
+#      oven · grill · side burner · (open counter) · sink — longer overall ----
 BACK_X0 = 56
-GRILL_X0, GRILL_X1 = 60, 93      # 33 seg
-SINK_X0, SINK_X1 = 112, 142      # 30 cab
-BACK_END_X = 168
+GRILL_X0, GRILL_X1 = 72, 105       # 33 seg (15" landing from the oven corner)
+SIDEB_X0, SIDEB_X1 = 109, 122      # 13 seg — side burner grouped next to the grill
+SINK_X0, SINK_X1 = 148, 178        # 30 cab (~26" of open counter before the sink)
+BACK_END_X = 196                   # longer run
 
-# ---- Left return leg (X=0), south of the oven ----
+# ---- Left return leg (X=0), south of the oven — thinned to griddle + short prep ----
 LEFT_Y0 = 56
 GRIDDLE_Y0, GRIDDLE_Y1 = 60, 100   # 40 seg
-SIDEB_Y0, SIDEB_Y1 = 100, 113      # 13 seg
-LEFT_END_Y = 128
+LEFT_END_Y = 112                   # shorter leg → less deep profile
 
-# ---- Island (centered in front of the oven) ----
-ISL_X0, ISL_W = 72, 80
-ISL_Y0, ISL_D = 82, 30
+# ---- Island (in front; pulled in a bit for the thinner profile) ----
+ISL_X0, ISL_W = 78, 80
+ISL_Y0, ISL_D = 76, 30
 ISL_BASE_H = 33
 
 PERGOLA_H = 120
@@ -84,9 +85,9 @@ def build_counters():
                       (-WALL_T, 0, 0), (WALL_T, LEFT_END_Y, WALL_H), "stucco_white"))
     # Lit herb niches in the back wall (dark recesses) — near/behind the sink
     parts.append(box("niche_1", "Back Walls & Niches",
-                      (70, -2, 28), (22, 2, 12), "oven_dark"))
+                      (124, -2, 28), (20, 2, 12), "oven_dark"))
     parts.append(box("niche_2", "Back Walls & Niches",
-                      (112, -2, 28), (24, 2, 12), "oven_dark"))
+                      (150, -2, 28), (28, 2, 12), "oven_dark"))
     return parts
 
 
@@ -100,9 +101,9 @@ def build_appliances():
     gy = (GRIDDLE_Y0 + GRIDDLE_Y1) / 2 - 40 / 2
     parts.append(box("griddle", "Griddle", (0.5, gy, COUNTER_H), (29, 40, 16.3125),
                      "stainless", "Blaze LTE PRO 40in Griddle BLZ-GRIDDLE40 (40x29x16.3)"))
-    # Side burner (left leg)
-    sy = (SIDEB_Y0 + SIDEB_Y1) / 2 - 12.5 / 2
-    parts.append(box("side_burner", "Side Burner", (0.5, sy, COUNTER_H), (19.5, 12.5, 4.5),
+    # Side burner (back run, grouped next to the grill), faces +Y like the grill
+    sbx = (SIDEB_X0 + SIDEB_X1) / 2 - 12.5 / 2
+    parts.append(box("side_burner", "Side Burner", (sbx, 0.5, COUNTER_H), (12.5, 19.5, 4.5),
                      "stainless", "Blaze LTE+ Side Burner BLZ-SB1 (12.5x19.5x4.5)"))
     # --- Farmhouse sink: apron protrudes down/forward on the counter face ---
     sx0 = SINK_X0 + 1
@@ -120,11 +121,11 @@ def build_appliances():
                       (2, 2, 16.625), "stainless",
                       "Kohler Simplice K-596-VS (spout 9.6H reach 9)",
                       {"radius": 1.0}))
-    # Fire pit: perpendicular to the island (long axis along Y), aligned just off
-    # the island's left end, in the foreground-left — as in the photo.
-    parts.append(box("fire_pit", "Fire Pit", (45, 118, 0), (27, 60, 17),
+    # Fire pit: perpendicular to the island, aligned just off the island's left
+    # end (which moved to X=78), foreground-left — as in the photo.
+    parts.append(box("fire_pit", "Fire Pit", (51, 118, 0), (27, 60, 17),
                      "concrete_light", "Elementi Granville 60 OFG121LG (60x27x17)"))
-    parts.append(box("fire_pit_flame", "Fire Pit", (52.85, 127.35, 17), (11.3, 41.3, 6),
+    parts.append(box("fire_pit_flame", "Fire Pit", (58.85, 127.35, 17), (11.3, 41.3, 6),
                      "flame_glow"))
     return parts
 
