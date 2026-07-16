@@ -59,6 +59,10 @@ def export_all(parts, outdir, include_context=True):
         paths["dae"] = dae
     except Exception as e:  # pragma: no cover - depends on optional writer
         paths["dae_error"] = str(e)
+    # STL (Z-up) — geometry only (no color); imports into FREE SketchUp Web
+    stl = os.path.join(outdir, "kitchen.stl")
+    combined.export(stl)
+    paths["stl"] = stl
     # GLB (Y-up + X-mirror) for glTF/web viewers. Mirror by negating X on the
     # baked vertices and flipping winding via invert() so normals stay OUTWARD
     # (a plain reflection matrix leaves normals inward → model-viewer culls them

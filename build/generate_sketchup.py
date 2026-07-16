@@ -56,6 +56,14 @@ def generate_ruby(parts):
     L.append("model.commit_operation")
     L.append("model.active_view.zoom_extents")
     L.append("puts 'Outdoor kitchen model built.'")
+    # Auto-save a native .skp (for uploading into SketchUp Web, which imports .skp)
+    L.append("begin")
+    L.append("  skp = '/Users/valletta/dev/outdoor-kitchen/out/kitchen.skp'")
+    L.append("  model.save(skp)")
+    L.append("  puts 'Saved SketchUp file: ' + skp")
+    L.append("rescue => e")
+    L.append("  puts 'Auto-save failed (' + e.message + '); use File > Save As instead.'")
+    L.append("end")
     return "\n".join(L) + "\n"
 
 def write_ruby(parts, path):

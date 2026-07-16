@@ -1702,3 +1702,10 @@ end
 model.commit_operation
 model.active_view.zoom_extents
 puts 'Outdoor kitchen model built.'
+begin
+  skp = '/Users/valletta/dev/outdoor-kitchen/out/kitchen.skp'
+  model.save(skp)
+  puts 'Saved SketchUp file: ' + skp
+rescue => e
+  puts 'Auto-save failed (' + e.message + '); use File > Save As instead.'
+end
