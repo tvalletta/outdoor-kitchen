@@ -215,12 +215,25 @@ def build_appliances():
                       None, {"radius": 0.9, "length": 5.5, "axis": "z", "nseg": 14}))
     parts.append(box("faucet_lever", "Sink & Faucet", (fx + 1.2, fy - 0.5, COUNTER_H + 4),
                      (3, 1, 1), "stainless"))
-    # Fire pit: perpendicular to the island, aligned just off the island's left
-    # end (which moved to X=78), foreground-left — as in the photo.
-    parts.append(box("fire_pit", "Fire Pit", (51, 118, 0), (27, 60, 17),
+    # ---- Fire pit (perpendicular to the island, foreground-left) ----
+    fpx, fpy = 51, 118
+    parts.append(box("fire_pit", "Fire Pit", (fpx, fpy, 0), (27, 60, 17),
                      "concrete_light", "Elementi Granville 60 OFG121LG (60x27x17)"))
-    parts.append(box("fire_pit_flame", "Fire Pit", (58.85, 127.35, 17), (11.3, 41.3, 6),
-                     "flame_glow"))
+    parts.append(box("fire_pit_trough", "Fire Pit", (fpx + 4, fpy + 6, 9),
+                     (19, 48, 8), "metal_dark"))                 # recessed interior
+    parts.append(box("fire_pit_pan", "Fire Pit", (fpx + 5, fpy + 7, 12),
+                     (17, 46, 1), "stainless"))                  # stainless burner pan
+    n = 0                                                         # lava-rock bed
+    for iy in range(6):
+        for ix in range(3):
+            lx = fpx + 6 + ix * 5.3 + (iy % 2) * 1.6
+            ly = fpy + 9 + iy * 7.6
+            parts.append(box(f"fire_pit_lava{n}", "Fire Pit", (lx, ly, 13),
+                             (3.0, 3.0, 1.6), "lava"))
+            n += 1
+    for j, h in enumerate((8, 12, 9, 13, 10, 12, 8)):            # flame ribbons
+        parts.append(box(f"fire_pit_flame{j}", "Fire Pit",
+                         (fpx + 11, fpy + 10 + j * 6.5, 14), (5, 3, h), "flame_glow"))
     return parts
 
 
@@ -251,16 +264,22 @@ def build_oven():
                      (OVEN_CX - 14.25, OVEN_CY - 14.75, HEARTH_TOP), (28.5, 29.5, 14),
                      "oven_dark")))
     parts.append(_oven_part(box("oven_glow", "Pizza Oven Enclosure",
-                     (OVEN_CX - 12, OVEN_CY - 10, HEARTH_TOP), (24, 20, 3), "flame_glow")))
+                     (OVEN_CX - 12, OVEN_CY - 10, HEARTH_TOP), (24, 20, 3), "ember")))
     # Finished white dome (half-ellipsoid) — rotation-invariant but tagged for consistency
     parts.append(_oven_part(Part("oven_dome", "Pizza Oven Enclosure", "dome",
                      (OVEN_CX, OVEN_CY, HEARTH_TOP), (2 * DOME_RX, 2 * DOME_RY, DOME_H),
                      "stucco_white", None,
                      {"rx": DOME_RX, "ry": DOME_RY, "height": DOME_H,
                       "nlat": 18, "nlong": 36})))
-    # Arched mouth on the front face (18W x 11H, sill at hearth)
+    # Exposed brick arch surround (bigger, sits just behind the dark opening so
+    # the terracotta reads as a frame around the mouth)
+    parts.append(_oven_part(Part("oven_arch", "Pizza Oven Enclosure", "arch_niche",
+                     (OVEN_CX - 10.5, y0 + OVEN_D - 3.5, HEARTH_TOP - 0.5), (21, 2, 0),
+                     "brick", None,
+                     {"w": 21, "depth": 2, "rect_h": 8.5, "arch_h": 5})))
+    # Arched mouth (dark opening, proud of the brick arch), 18W x 11H, sill at hearth
     parts.append(_oven_part(Part("oven_mouth", "Pizza Oven Enclosure", "arch_niche",
-                     (OVEN_CX - 9, y0 + OVEN_D - 3, HEARTH_TOP), (18, 4, 0),
+                     (OVEN_CX - 9, y0 + OVEN_D - 2.5, HEARTH_TOP), (18, 4, 0),
                      "oven_dark", None,
                      {"w": 18, "depth": 4, "rect_h": 7, "arch_h": 4})))
     # Front hearth landing ledge
@@ -271,6 +290,22 @@ def build_oven():
                      (OVEN_CX, OVEN_CY + 4, 63), (10, 10, CHIMNEY_TOP - 63),
                      "stucco_white", "6in flue in tapered stucco stack",
                      {"w0": 12, "d0": 12, "w1": 8, "d1": 8, "height": CHIMNEY_TOP - 63})))
+    # Chimney cap / spark arrestor
+    parts.append(_oven_part(box("oven_chimney_cap", "Chimney",
+                     (OVEN_CX - 5.5, OVEN_CY + 4 - 5.5, CHIMNEY_TOP), (11, 11, 2.5),
+                     "stucco_white")))
+    # Firewood stacked in the base storage niche
+    for i in range(3):
+        parts.append(_oven_part(Part(f"oven_firewood{i}", "Pizza Oven Enclosure", "cylinder",
+                         (OVEN_CX - 6 + i * 4, y0 + OVEN_D - 4, 9 + (i % 2) * 3.4),
+                         (3.4, 3.4, 7), "wood_log", None,
+                         {"radius": 1.7, "length": 7, "axis": "y", "nseg": 8})))
+    # A couple of logs in the oven cavity (on the ember bed)
+    for i in range(2):
+        parts.append(_oven_part(Part(f"oven_log{i}", "Pizza Oven Enclosure", "cylinder",
+                         (OVEN_CX - 6 + i * 5, OVEN_CY - 7, HEARTH_TOP + 3),
+                         (2.6, 2.6, 11), "wood_log", None,
+                         {"radius": 1.3, "length": 11, "axis": "y", "nseg": 8})))
     return parts
 
 

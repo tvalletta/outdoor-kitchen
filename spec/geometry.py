@@ -19,6 +19,8 @@ MATERIALS = {
     "metal_dark":     (55, 58, 62),     # grill/griddle grates, dark metal
     "wood_log":       (120, 84, 52),    # firewood logs
     "ember":          (255, 90, 20),    # hot glow inside the oven / fire
+    "brick":          (172, 108, 84),   # oven mouth brick arch (terracotta)
+    "lava":           (60, 52, 50),     # fire-pit lava rock
 }
 
 TAGS = [
