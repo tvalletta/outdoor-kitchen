@@ -29,6 +29,12 @@ All product dimensions verified against manufacturer manuals/spec sheets on 2026
 - BrickWood Ovens stucco on front & chimney: https://www.brickwood.info/t/applying-stucco-on-the-front-of-the-oven-and-chimney-covering-the-firebrick/1683
 - Gozney Dome Gen 2 (exterior/interior delta sanity check): https://us.gozney.com/products/dome-gen-2
 
+## Louvered pergola (v1.1)
+- Costco SKU (Lugano 10x12, PRGRT-1012GY): https://www.costco.com/p/-/paragon-lugano-louvered-aluminum-pergola/4000272647
+- Paragon Outdoor Lugano product page: https://paragon-outdoor.com/products/lugano-louvered-pergola
+- 12x20 assembly manual (dimensioned footing drawing): https://images.thdstatic.com/catalog/pdfImages/33/3342b2e0-284a-4f77-a802-bf1f2bc27fd9.pdf
+- 10x12: 122"W x 146"D x 101"H, 4 posts, single louver zone, 0-135° louvers, slate gray, 327.6 lb
+
 ## Design standards
 - NKBA Kitchen Planning Guidelines: https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf
 - Concrete Network (heights, countertop thickness): https://www.concretenetwork.com/outdoor-kitchens/standard-heights.html
