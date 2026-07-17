@@ -2360,12 +2360,12 @@ begin
   g.name = 'lug_base0'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[117.5000,-14.5000,0.0000],[117.5000,-6.5000,0.0000],[125.5000,-6.5000,0.0000],[125.5000,-14.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[125.5000,-6.5000,1.0000],[117.5000,-6.5000,1.0000],[117.5000,-14.5000,1.0000],[125.5000,-14.5000,1.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[125.5000,-14.5000,1.0000],[117.5000,-14.5000,1.0000],[117.5000,-14.5000,0.0000],[125.5000,-14.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[117.5000,-6.5000,1.0000],[125.5000,-6.5000,1.0000],[125.5000,-6.5000,0.0000],[117.5000,-6.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[117.5000,-14.5000,1.0000],[117.5000,-6.5000,1.0000],[117.5000,-6.5000,0.0000],[117.5000,-14.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[125.5000,-6.5000,1.0000],[125.5000,-14.5000,1.0000],[125.5000,-14.5000,0.0000],[125.5000,-6.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[187.5000,-14.5000,0.0000],[187.5000,-6.5000,0.0000],[195.5000,-6.5000,0.0000],[195.5000,-14.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[195.5000,-6.5000,1.0000],[187.5000,-6.5000,1.0000],[187.5000,-14.5000,1.0000],[195.5000,-14.5000,1.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[195.5000,-14.5000,1.0000],[187.5000,-14.5000,1.0000],[187.5000,-14.5000,0.0000],[195.5000,-14.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[187.5000,-6.5000,1.0000],[195.5000,-6.5000,1.0000],[195.5000,-6.5000,0.0000],[187.5000,-6.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[187.5000,-14.5000,1.0000],[187.5000,-6.5000,1.0000],[187.5000,-6.5000,0.0000],[187.5000,-14.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[195.5000,-6.5000,1.0000],[195.5000,-14.5000,1.0000],[195.5000,-14.5000,0.0000],[195.5000,-6.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
 rescue => e
   puts 'skip lug_base0: ' + e.message
 end
@@ -2374,12 +2374,12 @@ begin
   g.name = 'lug_post0'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[119.0000,-13.0000,0.0000],[119.0000,-8.0000,0.0000],[124.0000,-8.0000,0.0000],[124.0000,-13.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[124.0000,-8.0000,93.0000],[119.0000,-8.0000,93.0000],[119.0000,-13.0000,93.0000],[124.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[124.0000,-13.0000,93.0000],[119.0000,-13.0000,93.0000],[119.0000,-13.0000,0.0000],[124.0000,-13.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[119.0000,-8.0000,93.0000],[124.0000,-8.0000,93.0000],[124.0000,-8.0000,0.0000],[119.0000,-8.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[119.0000,-13.0000,93.0000],[119.0000,-8.0000,93.0000],[119.0000,-8.0000,0.0000],[119.0000,-13.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[124.0000,-8.0000,93.0000],[124.0000,-13.0000,93.0000],[124.0000,-13.0000,0.0000],[124.0000,-8.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[189.0000,-13.0000,0.0000],[189.0000,-8.0000,0.0000],[194.0000,-8.0000,0.0000],[194.0000,-13.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[194.0000,-8.0000,93.0000],[189.0000,-8.0000,93.0000],[189.0000,-13.0000,93.0000],[194.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[194.0000,-13.0000,93.0000],[189.0000,-13.0000,93.0000],[189.0000,-13.0000,0.0000],[194.0000,-13.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[189.0000,-8.0000,93.0000],[194.0000,-8.0000,93.0000],[194.0000,-8.0000,0.0000],[189.0000,-8.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[189.0000,-13.0000,93.0000],[189.0000,-8.0000,93.0000],[189.0000,-8.0000,0.0000],[189.0000,-13.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[194.0000,-8.0000,93.0000],[194.0000,-13.0000,93.0000],[194.0000,-13.0000,0.0000],[194.0000,-8.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
 rescue => e
   puts 'skip lug_post0: ' + e.message
 end
@@ -2388,12 +2388,12 @@ begin
   g.name = 'lug_base1'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[117.5000,126.5000,0.0000],[117.5000,134.5000,0.0000],[125.5000,134.5000,0.0000],[125.5000,126.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[125.5000,134.5000,1.0000],[117.5000,134.5000,1.0000],[117.5000,126.5000,1.0000],[125.5000,126.5000,1.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[125.5000,126.5000,1.0000],[117.5000,126.5000,1.0000],[117.5000,126.5000,0.0000],[125.5000,126.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[117.5000,134.5000,1.0000],[125.5000,134.5000,1.0000],[125.5000,134.5000,0.0000],[117.5000,134.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[117.5000,126.5000,1.0000],[117.5000,134.5000,1.0000],[117.5000,134.5000,0.0000],[117.5000,126.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[125.5000,134.5000,1.0000],[125.5000,126.5000,1.0000],[125.5000,126.5000,0.0000],[125.5000,134.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[187.5000,126.5000,0.0000],[187.5000,134.5000,0.0000],[195.5000,134.5000,0.0000],[195.5000,126.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[195.5000,134.5000,1.0000],[187.5000,134.5000,1.0000],[187.5000,126.5000,1.0000],[195.5000,126.5000,1.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[195.5000,126.5000,1.0000],[187.5000,126.5000,1.0000],[187.5000,126.5000,0.0000],[195.5000,126.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[187.5000,134.5000,1.0000],[195.5000,134.5000,1.0000],[195.5000,134.5000,0.0000],[187.5000,134.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[187.5000,126.5000,1.0000],[187.5000,134.5000,1.0000],[187.5000,134.5000,0.0000],[187.5000,126.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[195.5000,134.5000,1.0000],[195.5000,126.5000,1.0000],[195.5000,126.5000,0.0000],[195.5000,134.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
 rescue => e
   puts 'skip lug_base1: ' + e.message
 end
@@ -2402,12 +2402,12 @@ begin
   g.name = 'lug_post1'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[119.0000,128.0000,0.0000],[119.0000,133.0000,0.0000],[124.0000,133.0000,0.0000],[124.0000,128.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[124.0000,133.0000,93.0000],[119.0000,133.0000,93.0000],[119.0000,128.0000,93.0000],[124.0000,128.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[124.0000,128.0000,93.0000],[119.0000,128.0000,93.0000],[119.0000,128.0000,0.0000],[124.0000,128.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[119.0000,133.0000,93.0000],[124.0000,133.0000,93.0000],[124.0000,133.0000,0.0000],[119.0000,133.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[119.0000,128.0000,93.0000],[119.0000,133.0000,93.0000],[119.0000,133.0000,0.0000],[119.0000,128.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[124.0000,133.0000,93.0000],[124.0000,128.0000,93.0000],[124.0000,128.0000,0.0000],[124.0000,133.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[189.0000,128.0000,0.0000],[189.0000,133.0000,0.0000],[194.0000,133.0000,0.0000],[194.0000,128.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[194.0000,133.0000,93.0000],[189.0000,133.0000,93.0000],[189.0000,128.0000,93.0000],[194.0000,128.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[194.0000,128.0000,93.0000],[189.0000,128.0000,93.0000],[189.0000,128.0000,0.0000],[194.0000,128.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[189.0000,133.0000,93.0000],[194.0000,133.0000,93.0000],[194.0000,133.0000,0.0000],[189.0000,133.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[189.0000,128.0000,93.0000],[189.0000,133.0000,93.0000],[189.0000,133.0000,0.0000],[189.0000,128.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[194.0000,133.0000,93.0000],[194.0000,128.0000,93.0000],[194.0000,128.0000,0.0000],[194.0000,133.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
 rescue => e
   puts 'skip lug_post1: ' + e.message
 end
@@ -2416,12 +2416,12 @@ begin
   g.name = 'lug_base2'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[0.0000,-14.5000,0.0000],[0.0000,-6.5000,0.0000],[8.0000,-6.5000,0.0000],[8.0000,-14.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[8.0000,-6.5000,1.0000],[0.0000,-6.5000,1.0000],[0.0000,-14.5000,1.0000],[8.0000,-14.5000,1.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[8.0000,-14.5000,1.0000],[0.0000,-14.5000,1.0000],[0.0000,-14.5000,0.0000],[8.0000,-14.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[0.0000,-6.5000,1.0000],[8.0000,-6.5000,1.0000],[8.0000,-6.5000,0.0000],[0.0000,-6.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[0.0000,-14.5000,1.0000],[0.0000,-6.5000,1.0000],[0.0000,-6.5000,0.0000],[0.0000,-14.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[8.0000,-6.5000,1.0000],[8.0000,-14.5000,1.0000],[8.0000,-14.5000,0.0000],[8.0000,-6.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[70.0000,-14.5000,0.0000],[70.0000,-6.5000,0.0000],[78.0000,-6.5000,0.0000],[78.0000,-14.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[78.0000,-6.5000,1.0000],[70.0000,-6.5000,1.0000],[70.0000,-14.5000,1.0000],[78.0000,-14.5000,1.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[78.0000,-14.5000,1.0000],[70.0000,-14.5000,1.0000],[70.0000,-14.5000,0.0000],[78.0000,-14.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[70.0000,-6.5000,1.0000],[78.0000,-6.5000,1.0000],[78.0000,-6.5000,0.0000],[70.0000,-6.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[70.0000,-14.5000,1.0000],[70.0000,-6.5000,1.0000],[70.0000,-6.5000,0.0000],[70.0000,-14.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[78.0000,-6.5000,1.0000],[78.0000,-14.5000,1.0000],[78.0000,-14.5000,0.0000],[78.0000,-6.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
 rescue => e
   puts 'skip lug_base2: ' + e.message
 end
@@ -2430,12 +2430,12 @@ begin
   g.name = 'lug_post2'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[1.5000,-13.0000,0.0000],[1.5000,-8.0000,0.0000],[6.5000,-8.0000,0.0000],[6.5000,-13.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[6.5000,-8.0000,93.0000],[1.5000,-8.0000,93.0000],[1.5000,-13.0000,93.0000],[6.5000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[6.5000,-13.0000,93.0000],[1.5000,-13.0000,93.0000],[1.5000,-13.0000,0.0000],[6.5000,-13.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[1.5000,-8.0000,93.0000],[6.5000,-8.0000,93.0000],[6.5000,-8.0000,0.0000],[1.5000,-8.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[1.5000,-13.0000,93.0000],[1.5000,-8.0000,93.0000],[1.5000,-8.0000,0.0000],[1.5000,-13.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[6.5000,-8.0000,93.0000],[6.5000,-13.0000,93.0000],[6.5000,-13.0000,0.0000],[6.5000,-8.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[71.5000,-13.0000,0.0000],[71.5000,-8.0000,0.0000],[76.5000,-8.0000,0.0000],[76.5000,-13.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[76.5000,-8.0000,93.0000],[71.5000,-8.0000,93.0000],[71.5000,-13.0000,93.0000],[76.5000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[76.5000,-13.0000,93.0000],[71.5000,-13.0000,93.0000],[71.5000,-13.0000,0.0000],[76.5000,-13.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[71.5000,-8.0000,93.0000],[76.5000,-8.0000,93.0000],[76.5000,-8.0000,0.0000],[71.5000,-8.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[71.5000,-13.0000,93.0000],[71.5000,-8.0000,93.0000],[71.5000,-8.0000,0.0000],[71.5000,-13.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[76.5000,-8.0000,93.0000],[76.5000,-13.0000,93.0000],[76.5000,-13.0000,0.0000],[76.5000,-8.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
 rescue => e
   puts 'skip lug_post2: ' + e.message
 end
@@ -2444,12 +2444,12 @@ begin
   g.name = 'lug_base3'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[0.0000,126.5000,0.0000],[0.0000,134.5000,0.0000],[8.0000,134.5000,0.0000],[8.0000,126.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[8.0000,134.5000,1.0000],[0.0000,134.5000,1.0000],[0.0000,126.5000,1.0000],[8.0000,126.5000,1.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[8.0000,126.5000,1.0000],[0.0000,126.5000,1.0000],[0.0000,126.5000,0.0000],[8.0000,126.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[0.0000,134.5000,1.0000],[8.0000,134.5000,1.0000],[8.0000,134.5000,0.0000],[0.0000,134.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[0.0000,126.5000,1.0000],[0.0000,134.5000,1.0000],[0.0000,134.5000,0.0000],[0.0000,126.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[8.0000,134.5000,1.0000],[8.0000,126.5000,1.0000],[8.0000,126.5000,0.0000],[8.0000,134.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[70.0000,126.5000,0.0000],[70.0000,134.5000,0.0000],[78.0000,134.5000,0.0000],[78.0000,126.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[78.0000,134.5000,1.0000],[70.0000,134.5000,1.0000],[70.0000,126.5000,1.0000],[78.0000,126.5000,1.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[78.0000,126.5000,1.0000],[70.0000,126.5000,1.0000],[70.0000,126.5000,0.0000],[78.0000,126.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[70.0000,134.5000,1.0000],[78.0000,134.5000,1.0000],[78.0000,134.5000,0.0000],[70.0000,134.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[70.0000,126.5000,1.0000],[70.0000,134.5000,1.0000],[70.0000,134.5000,0.0000],[70.0000,126.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[78.0000,134.5000,1.0000],[78.0000,126.5000,1.0000],[78.0000,126.5000,0.0000],[78.0000,134.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
 rescue => e
   puts 'skip lug_base3: ' + e.message
 end
@@ -2458,12 +2458,12 @@ begin
   g.name = 'lug_post3'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[1.5000,128.0000,0.0000],[1.5000,133.0000,0.0000],[6.5000,133.0000,0.0000],[6.5000,128.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[6.5000,133.0000,93.0000],[1.5000,133.0000,93.0000],[1.5000,128.0000,93.0000],[6.5000,128.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[6.5000,128.0000,93.0000],[1.5000,128.0000,93.0000],[1.5000,128.0000,0.0000],[6.5000,128.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[1.5000,133.0000,93.0000],[6.5000,133.0000,93.0000],[6.5000,133.0000,0.0000],[1.5000,133.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[1.5000,128.0000,93.0000],[1.5000,133.0000,93.0000],[1.5000,133.0000,0.0000],[1.5000,128.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[6.5000,133.0000,93.0000],[6.5000,128.0000,93.0000],[6.5000,128.0000,0.0000],[6.5000,133.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[71.5000,128.0000,0.0000],[71.5000,133.0000,0.0000],[76.5000,133.0000,0.0000],[76.5000,128.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[76.5000,133.0000,93.0000],[71.5000,133.0000,93.0000],[71.5000,128.0000,93.0000],[76.5000,128.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[76.5000,128.0000,93.0000],[71.5000,128.0000,93.0000],[71.5000,128.0000,0.0000],[76.5000,128.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[71.5000,133.0000,93.0000],[76.5000,133.0000,93.0000],[76.5000,133.0000,0.0000],[71.5000,133.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[71.5000,128.0000,93.0000],[71.5000,133.0000,93.0000],[71.5000,133.0000,0.0000],[71.5000,128.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[76.5000,133.0000,93.0000],[76.5000,128.0000,93.0000],[76.5000,128.0000,0.0000],[76.5000,133.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
 rescue => e
   puts 'skip lug_post3: ' + e.message
 end
@@ -2472,12 +2472,12 @@ begin
   g.name = 'lug_base4'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-117.5000,-14.5000,0.0000],[-117.5000,-6.5000,0.0000],[-109.5000,-6.5000,0.0000],[-109.5000,-14.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-109.5000,-6.5000,1.0000],[-117.5000,-6.5000,1.0000],[-117.5000,-14.5000,1.0000],[-109.5000,-14.5000,1.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-109.5000,-14.5000,1.0000],[-117.5000,-14.5000,1.0000],[-117.5000,-14.5000,0.0000],[-109.5000,-14.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-117.5000,-6.5000,1.0000],[-109.5000,-6.5000,1.0000],[-109.5000,-6.5000,0.0000],[-117.5000,-6.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-117.5000,-14.5000,1.0000],[-117.5000,-6.5000,1.0000],[-117.5000,-6.5000,0.0000],[-117.5000,-14.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-109.5000,-6.5000,1.0000],[-109.5000,-14.5000,1.0000],[-109.5000,-14.5000,0.0000],[-109.5000,-6.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-47.5000,-14.5000,0.0000],[-47.5000,-6.5000,0.0000],[-39.5000,-6.5000,0.0000],[-39.5000,-14.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-39.5000,-6.5000,1.0000],[-47.5000,-6.5000,1.0000],[-47.5000,-14.5000,1.0000],[-39.5000,-14.5000,1.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-39.5000,-14.5000,1.0000],[-47.5000,-14.5000,1.0000],[-47.5000,-14.5000,0.0000],[-39.5000,-14.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-47.5000,-6.5000,1.0000],[-39.5000,-6.5000,1.0000],[-39.5000,-6.5000,0.0000],[-47.5000,-6.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-47.5000,-14.5000,1.0000],[-47.5000,-6.5000,1.0000],[-47.5000,-6.5000,0.0000],[-47.5000,-14.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-39.5000,-6.5000,1.0000],[-39.5000,-14.5000,1.0000],[-39.5000,-14.5000,0.0000],[-39.5000,-6.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
 rescue => e
   puts 'skip lug_base4: ' + e.message
 end
@@ -2486,12 +2486,12 @@ begin
   g.name = 'lug_post4'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-116.0000,-13.0000,0.0000],[-116.0000,-8.0000,0.0000],[-111.0000,-8.0000,0.0000],[-111.0000,-13.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-111.0000,-8.0000,93.0000],[-116.0000,-8.0000,93.0000],[-116.0000,-13.0000,93.0000],[-111.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-111.0000,-13.0000,93.0000],[-116.0000,-13.0000,93.0000],[-116.0000,-13.0000,0.0000],[-111.0000,-13.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-116.0000,-8.0000,93.0000],[-111.0000,-8.0000,93.0000],[-111.0000,-8.0000,0.0000],[-116.0000,-8.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-116.0000,-13.0000,93.0000],[-116.0000,-8.0000,93.0000],[-116.0000,-8.0000,0.0000],[-116.0000,-13.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-111.0000,-8.0000,93.0000],[-111.0000,-13.0000,93.0000],[-111.0000,-13.0000,0.0000],[-111.0000,-8.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-46.0000,-13.0000,0.0000],[-46.0000,-8.0000,0.0000],[-41.0000,-8.0000,0.0000],[-41.0000,-13.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-41.0000,-8.0000,93.0000],[-46.0000,-8.0000,93.0000],[-46.0000,-13.0000,93.0000],[-41.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-41.0000,-13.0000,93.0000],[-46.0000,-13.0000,93.0000],[-46.0000,-13.0000,0.0000],[-41.0000,-13.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-46.0000,-8.0000,93.0000],[-41.0000,-8.0000,93.0000],[-41.0000,-8.0000,0.0000],[-46.0000,-8.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-46.0000,-13.0000,93.0000],[-46.0000,-8.0000,93.0000],[-46.0000,-8.0000,0.0000],[-46.0000,-13.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-41.0000,-8.0000,93.0000],[-41.0000,-13.0000,93.0000],[-41.0000,-13.0000,0.0000],[-41.0000,-8.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
 rescue => e
   puts 'skip lug_post4: ' + e.message
 end
@@ -2500,12 +2500,12 @@ begin
   g.name = 'lug_base5'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-117.5000,126.5000,0.0000],[-117.5000,134.5000,0.0000],[-109.5000,134.5000,0.0000],[-109.5000,126.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-109.5000,134.5000,1.0000],[-117.5000,134.5000,1.0000],[-117.5000,126.5000,1.0000],[-109.5000,126.5000,1.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-109.5000,126.5000,1.0000],[-117.5000,126.5000,1.0000],[-117.5000,126.5000,0.0000],[-109.5000,126.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-117.5000,134.5000,1.0000],[-109.5000,134.5000,1.0000],[-109.5000,134.5000,0.0000],[-117.5000,134.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-117.5000,126.5000,1.0000],[-117.5000,134.5000,1.0000],[-117.5000,134.5000,0.0000],[-117.5000,126.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-109.5000,134.5000,1.0000],[-109.5000,126.5000,1.0000],[-109.5000,126.5000,0.0000],[-109.5000,134.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-47.5000,126.5000,0.0000],[-47.5000,134.5000,0.0000],[-39.5000,134.5000,0.0000],[-39.5000,126.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-39.5000,134.5000,1.0000],[-47.5000,134.5000,1.0000],[-47.5000,126.5000,1.0000],[-39.5000,126.5000,1.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-39.5000,126.5000,1.0000],[-47.5000,126.5000,1.0000],[-47.5000,126.5000,0.0000],[-39.5000,126.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-47.5000,134.5000,1.0000],[-39.5000,134.5000,1.0000],[-39.5000,134.5000,0.0000],[-47.5000,134.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-47.5000,126.5000,1.0000],[-47.5000,134.5000,1.0000],[-47.5000,134.5000,0.0000],[-47.5000,126.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-39.5000,134.5000,1.0000],[-39.5000,126.5000,1.0000],[-39.5000,126.5000,0.0000],[-39.5000,134.5000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
 rescue => e
   puts 'skip lug_base5: ' + e.message
 end
@@ -2514,12 +2514,12 @@ begin
   g.name = 'lug_post5'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-116.0000,128.0000,0.0000],[-116.0000,133.0000,0.0000],[-111.0000,133.0000,0.0000],[-111.0000,128.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-111.0000,133.0000,93.0000],[-116.0000,133.0000,93.0000],[-116.0000,128.0000,93.0000],[-111.0000,128.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-111.0000,128.0000,93.0000],[-116.0000,128.0000,93.0000],[-116.0000,128.0000,0.0000],[-111.0000,128.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-116.0000,133.0000,93.0000],[-111.0000,133.0000,93.0000],[-111.0000,133.0000,0.0000],[-116.0000,133.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-116.0000,128.0000,93.0000],[-116.0000,133.0000,93.0000],[-116.0000,133.0000,0.0000],[-116.0000,128.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-111.0000,133.0000,93.0000],[-111.0000,128.0000,93.0000],[-111.0000,128.0000,0.0000],[-111.0000,133.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-46.0000,128.0000,0.0000],[-46.0000,133.0000,0.0000],[-41.0000,133.0000,0.0000],[-41.0000,128.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-41.0000,133.0000,93.0000],[-46.0000,133.0000,93.0000],[-46.0000,128.0000,93.0000],[-41.0000,128.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-41.0000,128.0000,93.0000],[-46.0000,128.0000,93.0000],[-46.0000,128.0000,0.0000],[-41.0000,128.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-46.0000,133.0000,93.0000],[-41.0000,133.0000,93.0000],[-41.0000,133.0000,0.0000],[-46.0000,133.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-46.0000,128.0000,93.0000],[-46.0000,133.0000,93.0000],[-46.0000,133.0000,0.0000],[-46.0000,128.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-41.0000,133.0000,93.0000],[-41.0000,128.0000,93.0000],[-41.0000,128.0000,0.0000],[-41.0000,133.0000,0.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
 rescue => e
   puts 'skip lug_post5: ' + e.message
 end
@@ -2528,12 +2528,12 @@ begin
   g.name = 'lug_beam_back'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-116.0000,-13.0000,93.0000],[-116.0000,-8.0000,93.0000],[124.0000,-8.0000,93.0000],[124.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[124.0000,-8.0000,101.0000],[-116.0000,-8.0000,101.0000],[-116.0000,-13.0000,101.0000],[124.0000,-13.0000,101.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[124.0000,-13.0000,101.0000],[-116.0000,-13.0000,101.0000],[-116.0000,-13.0000,93.0000],[124.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-116.0000,-8.0000,101.0000],[124.0000,-8.0000,101.0000],[124.0000,-8.0000,93.0000],[-116.0000,-8.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-116.0000,-13.0000,101.0000],[-116.0000,-8.0000,101.0000],[-116.0000,-8.0000,93.0000],[-116.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[124.0000,-8.0000,101.0000],[124.0000,-13.0000,101.0000],[124.0000,-13.0000,93.0000],[124.0000,-8.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-46.0000,-13.0000,93.0000],[-46.0000,-8.0000,93.0000],[194.0000,-8.0000,93.0000],[194.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[194.0000,-8.0000,101.0000],[-46.0000,-8.0000,101.0000],[-46.0000,-13.0000,101.0000],[194.0000,-13.0000,101.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[194.0000,-13.0000,101.0000],[-46.0000,-13.0000,101.0000],[-46.0000,-13.0000,93.0000],[194.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-46.0000,-8.0000,101.0000],[194.0000,-8.0000,101.0000],[194.0000,-8.0000,93.0000],[-46.0000,-8.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-46.0000,-13.0000,101.0000],[-46.0000,-8.0000,101.0000],[-46.0000,-8.0000,93.0000],[-46.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[194.0000,-8.0000,101.0000],[194.0000,-13.0000,101.0000],[194.0000,-13.0000,93.0000],[194.0000,-8.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
 rescue => e
   puts 'skip lug_beam_back: ' + e.message
 end
@@ -2542,12 +2542,12 @@ begin
   g.name = 'lug_beam_front'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-116.0000,128.0000,93.0000],[-116.0000,133.0000,93.0000],[124.0000,133.0000,93.0000],[124.0000,128.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[124.0000,133.0000,101.0000],[-116.0000,133.0000,101.0000],[-116.0000,128.0000,101.0000],[124.0000,128.0000,101.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[124.0000,128.0000,101.0000],[-116.0000,128.0000,101.0000],[-116.0000,128.0000,93.0000],[124.0000,128.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-116.0000,133.0000,101.0000],[124.0000,133.0000,101.0000],[124.0000,133.0000,93.0000],[-116.0000,133.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-116.0000,128.0000,101.0000],[-116.0000,133.0000,101.0000],[-116.0000,133.0000,93.0000],[-116.0000,128.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[124.0000,133.0000,101.0000],[124.0000,128.0000,101.0000],[124.0000,128.0000,93.0000],[124.0000,133.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-46.0000,128.0000,93.0000],[-46.0000,133.0000,93.0000],[194.0000,133.0000,93.0000],[194.0000,128.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[194.0000,133.0000,101.0000],[-46.0000,133.0000,101.0000],[-46.0000,128.0000,101.0000],[194.0000,128.0000,101.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[194.0000,128.0000,101.0000],[-46.0000,128.0000,101.0000],[-46.0000,128.0000,93.0000],[194.0000,128.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-46.0000,133.0000,101.0000],[194.0000,133.0000,101.0000],[194.0000,133.0000,93.0000],[-46.0000,133.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-46.0000,128.0000,101.0000],[-46.0000,133.0000,101.0000],[-46.0000,133.0000,93.0000],[-46.0000,128.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[194.0000,133.0000,101.0000],[194.0000,128.0000,101.0000],[194.0000,128.0000,93.0000],[194.0000,133.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
 rescue => e
   puts 'skip lug_beam_front: ' + e.message
 end
@@ -2556,12 +2556,12 @@ begin
   g.name = 'lug_beam_left'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[119.0000,-13.0000,93.0000],[119.0000,133.0000,93.0000],[124.0000,133.0000,93.0000],[124.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[124.0000,133.0000,101.0000],[119.0000,133.0000,101.0000],[119.0000,-13.0000,101.0000],[124.0000,-13.0000,101.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[124.0000,-13.0000,101.0000],[119.0000,-13.0000,101.0000],[119.0000,-13.0000,93.0000],[124.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[119.0000,133.0000,101.0000],[124.0000,133.0000,101.0000],[124.0000,133.0000,93.0000],[119.0000,133.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[119.0000,-13.0000,101.0000],[119.0000,133.0000,101.0000],[119.0000,133.0000,93.0000],[119.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[124.0000,133.0000,101.0000],[124.0000,-13.0000,101.0000],[124.0000,-13.0000,93.0000],[124.0000,133.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[189.0000,-13.0000,93.0000],[189.0000,133.0000,93.0000],[194.0000,133.0000,93.0000],[194.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[194.0000,133.0000,101.0000],[189.0000,133.0000,101.0000],[189.0000,-13.0000,101.0000],[194.0000,-13.0000,101.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[194.0000,-13.0000,101.0000],[189.0000,-13.0000,101.0000],[189.0000,-13.0000,93.0000],[194.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[189.0000,133.0000,101.0000],[194.0000,133.0000,101.0000],[194.0000,133.0000,93.0000],[189.0000,133.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[189.0000,-13.0000,101.0000],[189.0000,133.0000,101.0000],[189.0000,133.0000,93.0000],[189.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[194.0000,133.0000,101.0000],[194.0000,-13.0000,101.0000],[194.0000,-13.0000,93.0000],[194.0000,133.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
 rescue => e
   puts 'skip lug_beam_left: ' + e.message
 end
@@ -2570,12 +2570,12 @@ begin
   g.name = 'lug_beam_right'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-116.0000,-13.0000,93.0000],[-116.0000,133.0000,93.0000],[-111.0000,133.0000,93.0000],[-111.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-111.0000,133.0000,101.0000],[-116.0000,133.0000,101.0000],[-116.0000,-13.0000,101.0000],[-111.0000,-13.0000,101.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-111.0000,-13.0000,101.0000],[-116.0000,-13.0000,101.0000],[-116.0000,-13.0000,93.0000],[-111.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-116.0000,133.0000,101.0000],[-111.0000,133.0000,101.0000],[-111.0000,133.0000,93.0000],[-116.0000,133.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-116.0000,-13.0000,101.0000],[-116.0000,133.0000,101.0000],[-116.0000,133.0000,93.0000],[-116.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[-111.0000,133.0000,101.0000],[-111.0000,-13.0000,101.0000],[-111.0000,-13.0000,93.0000],[-111.0000,133.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-46.0000,-13.0000,93.0000],[-46.0000,133.0000,93.0000],[-41.0000,133.0000,93.0000],[-41.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-41.0000,133.0000,101.0000],[-46.0000,133.0000,101.0000],[-46.0000,-13.0000,101.0000],[-41.0000,-13.0000,101.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-41.0000,-13.0000,101.0000],[-46.0000,-13.0000,101.0000],[-46.0000,-13.0000,93.0000],[-41.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-46.0000,133.0000,101.0000],[-41.0000,133.0000,101.0000],[-41.0000,133.0000,93.0000],[-46.0000,133.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-46.0000,-13.0000,101.0000],[-46.0000,133.0000,101.0000],[-46.0000,133.0000,93.0000],[-46.0000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[-41.0000,133.0000,101.0000],[-41.0000,-13.0000,101.0000],[-41.0000,-13.0000,93.0000],[-41.0000,133.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
 rescue => e
   puts 'skip lug_beam_right: ' + e.message
 end
@@ -2584,12 +2584,12 @@ begin
   g.name = 'lug_beam_mid'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[1.5000,-13.0000,93.0000],[1.5000,133.0000,93.0000],[6.5000,133.0000,93.0000],[6.5000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[6.5000,133.0000,101.0000],[1.5000,133.0000,101.0000],[1.5000,-13.0000,101.0000],[6.5000,-13.0000,101.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[6.5000,-13.0000,101.0000],[1.5000,-13.0000,101.0000],[1.5000,-13.0000,93.0000],[6.5000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[1.5000,133.0000,101.0000],[6.5000,133.0000,101.0000],[6.5000,133.0000,93.0000],[1.5000,133.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[1.5000,-13.0000,101.0000],[1.5000,133.0000,101.0000],[1.5000,133.0000,93.0000],[1.5000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
-  begin; fc = ge.add_face([[6.5000,133.0000,101.0000],[6.5000,-13.0000,101.0000],[6.5000,-13.0000,93.0000],[6.5000,133.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[71.5000,-13.0000,93.0000],[71.5000,133.0000,93.0000],[76.5000,133.0000,93.0000],[76.5000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[76.5000,133.0000,101.0000],[71.5000,133.0000,101.0000],[71.5000,-13.0000,101.0000],[76.5000,-13.0000,101.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[76.5000,-13.0000,101.0000],[71.5000,-13.0000,101.0000],[71.5000,-13.0000,93.0000],[76.5000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[71.5000,133.0000,101.0000],[76.5000,133.0000,101.0000],[76.5000,133.0000,93.0000],[71.5000,133.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[71.5000,-13.0000,101.0000],[71.5000,133.0000,101.0000],[71.5000,133.0000,93.0000],[71.5000,-13.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
+  begin; fc = ge.add_face([[76.5000,133.0000,101.0000],[76.5000,-13.0000,101.0000],[76.5000,-13.0000,93.0000],[76.5000,133.0000,93.0000]]); fc.material = defs['alu_frame']; fc.back_material = defs['alu_frame']; rescue; end
 rescue => e
   puts 'skip lug_beam_mid: ' + e.message
 end
@@ -2598,12 +2598,12 @@ begin
   g.name = 'lug_louver0'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[113.9301,-8.0000,92.6565],[113.9301,128.0000,92.6565],[118.0258,128.0000,95.5244],[118.0258,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[117.4523,128.0000,96.3435],[113.3565,128.0000,93.4756],[113.3565,-8.0000,93.4756],[117.4523,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[117.4523,-8.0000,96.3435],[113.3565,-8.0000,93.4756],[113.9301,-8.0000,92.6565],[118.0258,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[113.3565,128.0000,93.4756],[117.4523,128.0000,96.3435],[118.0258,128.0000,95.5244],[113.9301,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[113.3565,-8.0000,93.4756],[113.3565,128.0000,93.4756],[113.9301,128.0000,92.6565],[113.9301,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[117.4523,128.0000,96.3435],[117.4523,-8.0000,96.3435],[118.0258,-8.0000,95.5244],[118.0258,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[183.9301,-8.0000,92.6565],[183.9301,128.0000,92.6565],[188.0258,128.0000,95.5244],[188.0258,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[187.4523,128.0000,96.3435],[183.3565,128.0000,93.4756],[183.3565,-8.0000,93.4756],[187.4523,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[187.4523,-8.0000,96.3435],[183.3565,-8.0000,93.4756],[183.9301,-8.0000,92.6565],[188.0258,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[183.3565,128.0000,93.4756],[187.4523,128.0000,96.3435],[188.0258,128.0000,95.5244],[183.9301,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[183.3565,-8.0000,93.4756],[183.3565,128.0000,93.4756],[183.9301,128.0000,92.6565],[183.9301,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[187.4523,128.0000,96.3435],[187.4523,-8.0000,96.3435],[188.0258,-8.0000,95.5244],[188.0258,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver0: ' + e.message
 end
@@ -2612,12 +2612,12 @@ begin
   g.name = 'lug_louver1'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[107.3124,-8.0000,92.6565],[107.3124,128.0000,92.6565],[111.4082,128.0000,95.5244],[111.4082,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[110.8346,128.0000,96.3435],[106.7389,128.0000,93.4756],[106.7389,-8.0000,93.4756],[110.8346,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[110.8346,-8.0000,96.3435],[106.7389,-8.0000,93.4756],[107.3124,-8.0000,92.6565],[111.4082,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[106.7389,128.0000,93.4756],[110.8346,128.0000,96.3435],[111.4082,128.0000,95.5244],[107.3124,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[106.7389,-8.0000,93.4756],[106.7389,128.0000,93.4756],[107.3124,128.0000,92.6565],[107.3124,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[110.8346,128.0000,96.3435],[110.8346,-8.0000,96.3435],[111.4082,-8.0000,95.5244],[111.4082,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[177.3124,-8.0000,92.6565],[177.3124,128.0000,92.6565],[181.4082,128.0000,95.5244],[181.4082,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[180.8346,128.0000,96.3435],[176.7389,128.0000,93.4756],[176.7389,-8.0000,93.4756],[180.8346,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[180.8346,-8.0000,96.3435],[176.7389,-8.0000,93.4756],[177.3124,-8.0000,92.6565],[181.4082,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[176.7389,128.0000,93.4756],[180.8346,128.0000,96.3435],[181.4082,128.0000,95.5244],[177.3124,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[176.7389,-8.0000,93.4756],[176.7389,128.0000,93.4756],[177.3124,128.0000,92.6565],[177.3124,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[180.8346,128.0000,96.3435],[180.8346,-8.0000,96.3435],[181.4082,-8.0000,95.5244],[181.4082,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver1: ' + e.message
 end
@@ -2626,12 +2626,12 @@ begin
   g.name = 'lug_louver2'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[100.6948,-8.0000,92.6565],[100.6948,128.0000,92.6565],[104.7906,128.0000,95.5244],[104.7906,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[104.2170,128.0000,96.3435],[100.1212,128.0000,93.4756],[100.1212,-8.0000,93.4756],[104.2170,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[104.2170,-8.0000,96.3435],[100.1212,-8.0000,93.4756],[100.6948,-8.0000,92.6565],[104.7906,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[100.1212,128.0000,93.4756],[104.2170,128.0000,96.3435],[104.7906,128.0000,95.5244],[100.6948,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[100.1212,-8.0000,93.4756],[100.1212,128.0000,93.4756],[100.6948,128.0000,92.6565],[100.6948,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[104.2170,128.0000,96.3435],[104.2170,-8.0000,96.3435],[104.7906,-8.0000,95.5244],[104.7906,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[170.6948,-8.0000,92.6565],[170.6948,128.0000,92.6565],[174.7906,128.0000,95.5244],[174.7906,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[174.2170,128.0000,96.3435],[170.1212,128.0000,93.4756],[170.1212,-8.0000,93.4756],[174.2170,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[174.2170,-8.0000,96.3435],[170.1212,-8.0000,93.4756],[170.6948,-8.0000,92.6565],[174.7906,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[170.1212,128.0000,93.4756],[174.2170,128.0000,96.3435],[174.7906,128.0000,95.5244],[170.6948,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[170.1212,-8.0000,93.4756],[170.1212,128.0000,93.4756],[170.6948,128.0000,92.6565],[170.6948,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[174.2170,128.0000,96.3435],[174.2170,-8.0000,96.3435],[174.7906,-8.0000,95.5244],[174.7906,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver2: ' + e.message
 end
@@ -2640,12 +2640,12 @@ begin
   g.name = 'lug_louver3'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[94.0771,-8.0000,92.6565],[94.0771,128.0000,92.6565],[98.1729,128.0000,95.5244],[98.1729,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[97.5993,128.0000,96.3435],[93.5036,128.0000,93.4756],[93.5036,-8.0000,93.4756],[97.5993,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[97.5993,-8.0000,96.3435],[93.5036,-8.0000,93.4756],[94.0771,-8.0000,92.6565],[98.1729,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[93.5036,128.0000,93.4756],[97.5993,128.0000,96.3435],[98.1729,128.0000,95.5244],[94.0771,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[93.5036,-8.0000,93.4756],[93.5036,128.0000,93.4756],[94.0771,128.0000,92.6565],[94.0771,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[97.5993,128.0000,96.3435],[97.5993,-8.0000,96.3435],[98.1729,-8.0000,95.5244],[98.1729,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[164.0771,-8.0000,92.6565],[164.0771,128.0000,92.6565],[168.1729,128.0000,95.5244],[168.1729,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[167.5993,128.0000,96.3435],[163.5036,128.0000,93.4756],[163.5036,-8.0000,93.4756],[167.5993,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[167.5993,-8.0000,96.3435],[163.5036,-8.0000,93.4756],[164.0771,-8.0000,92.6565],[168.1729,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[163.5036,128.0000,93.4756],[167.5993,128.0000,96.3435],[168.1729,128.0000,95.5244],[164.0771,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[163.5036,-8.0000,93.4756],[163.5036,128.0000,93.4756],[164.0771,128.0000,92.6565],[164.0771,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[167.5993,128.0000,96.3435],[167.5993,-8.0000,96.3435],[168.1729,-8.0000,95.5244],[168.1729,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver3: ' + e.message
 end
@@ -2654,12 +2654,12 @@ begin
   g.name = 'lug_louver4'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[87.4595,-8.0000,92.6565],[87.4595,128.0000,92.6565],[91.5553,128.0000,95.5244],[91.5553,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[90.9817,128.0000,96.3435],[86.8859,128.0000,93.4756],[86.8859,-8.0000,93.4756],[90.9817,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[90.9817,-8.0000,96.3435],[86.8859,-8.0000,93.4756],[87.4595,-8.0000,92.6565],[91.5553,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[86.8859,128.0000,93.4756],[90.9817,128.0000,96.3435],[91.5553,128.0000,95.5244],[87.4595,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[86.8859,-8.0000,93.4756],[86.8859,128.0000,93.4756],[87.4595,128.0000,92.6565],[87.4595,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[90.9817,128.0000,96.3435],[90.9817,-8.0000,96.3435],[91.5553,-8.0000,95.5244],[91.5553,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[157.4595,-8.0000,92.6565],[157.4595,128.0000,92.6565],[161.5553,128.0000,95.5244],[161.5553,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[160.9817,128.0000,96.3435],[156.8859,128.0000,93.4756],[156.8859,-8.0000,93.4756],[160.9817,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[160.9817,-8.0000,96.3435],[156.8859,-8.0000,93.4756],[157.4595,-8.0000,92.6565],[161.5553,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[156.8859,128.0000,93.4756],[160.9817,128.0000,96.3435],[161.5553,128.0000,95.5244],[157.4595,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[156.8859,-8.0000,93.4756],[156.8859,128.0000,93.4756],[157.4595,128.0000,92.6565],[157.4595,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[160.9817,128.0000,96.3435],[160.9817,-8.0000,96.3435],[161.5553,-8.0000,95.5244],[161.5553,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver4: ' + e.message
 end
@@ -2668,12 +2668,12 @@ begin
   g.name = 'lug_louver5'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[80.8418,-8.0000,92.6565],[80.8418,128.0000,92.6565],[84.9376,128.0000,95.5244],[84.9376,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[84.3640,128.0000,96.3435],[80.2683,128.0000,93.4756],[80.2683,-8.0000,93.4756],[84.3640,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[84.3640,-8.0000,96.3435],[80.2683,-8.0000,93.4756],[80.8418,-8.0000,92.6565],[84.9376,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[80.2683,128.0000,93.4756],[84.3640,128.0000,96.3435],[84.9376,128.0000,95.5244],[80.8418,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[80.2683,-8.0000,93.4756],[80.2683,128.0000,93.4756],[80.8418,128.0000,92.6565],[80.8418,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[84.3640,128.0000,96.3435],[84.3640,-8.0000,96.3435],[84.9376,-8.0000,95.5244],[84.9376,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[150.8418,-8.0000,92.6565],[150.8418,128.0000,92.6565],[154.9376,128.0000,95.5244],[154.9376,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[154.3640,128.0000,96.3435],[150.2683,128.0000,93.4756],[150.2683,-8.0000,93.4756],[154.3640,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[154.3640,-8.0000,96.3435],[150.2683,-8.0000,93.4756],[150.8418,-8.0000,92.6565],[154.9376,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[150.2683,128.0000,93.4756],[154.3640,128.0000,96.3435],[154.9376,128.0000,95.5244],[150.8418,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[150.2683,-8.0000,93.4756],[150.2683,128.0000,93.4756],[150.8418,128.0000,92.6565],[150.8418,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[154.3640,128.0000,96.3435],[154.3640,-8.0000,96.3435],[154.9376,-8.0000,95.5244],[154.9376,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver5: ' + e.message
 end
@@ -2682,12 +2682,12 @@ begin
   g.name = 'lug_louver6'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[74.2242,-8.0000,92.6565],[74.2242,128.0000,92.6565],[78.3200,128.0000,95.5244],[78.3200,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[77.7464,128.0000,96.3435],[73.6506,128.0000,93.4756],[73.6506,-8.0000,93.4756],[77.7464,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[77.7464,-8.0000,96.3435],[73.6506,-8.0000,93.4756],[74.2242,-8.0000,92.6565],[78.3200,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[73.6506,128.0000,93.4756],[77.7464,128.0000,96.3435],[78.3200,128.0000,95.5244],[74.2242,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[73.6506,-8.0000,93.4756],[73.6506,128.0000,93.4756],[74.2242,128.0000,92.6565],[74.2242,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[77.7464,128.0000,96.3435],[77.7464,-8.0000,96.3435],[78.3200,-8.0000,95.5244],[78.3200,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[144.2242,-8.0000,92.6565],[144.2242,128.0000,92.6565],[148.3200,128.0000,95.5244],[148.3200,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[147.7464,128.0000,96.3435],[143.6506,128.0000,93.4756],[143.6506,-8.0000,93.4756],[147.7464,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[147.7464,-8.0000,96.3435],[143.6506,-8.0000,93.4756],[144.2242,-8.0000,92.6565],[148.3200,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[143.6506,128.0000,93.4756],[147.7464,128.0000,96.3435],[148.3200,128.0000,95.5244],[144.2242,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[143.6506,-8.0000,93.4756],[143.6506,128.0000,93.4756],[144.2242,128.0000,92.6565],[144.2242,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[147.7464,128.0000,96.3435],[147.7464,-8.0000,96.3435],[148.3200,-8.0000,95.5244],[148.3200,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver6: ' + e.message
 end
@@ -2696,12 +2696,12 @@ begin
   g.name = 'lug_louver7'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[67.6066,-8.0000,92.6565],[67.6066,128.0000,92.6565],[71.7023,128.0000,95.5244],[71.7023,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[71.1287,128.0000,96.3435],[67.0330,128.0000,93.4756],[67.0330,-8.0000,93.4756],[71.1287,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[71.1287,-8.0000,96.3435],[67.0330,-8.0000,93.4756],[67.6066,-8.0000,92.6565],[71.7023,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[67.0330,128.0000,93.4756],[71.1287,128.0000,96.3435],[71.7023,128.0000,95.5244],[67.6066,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[67.0330,-8.0000,93.4756],[67.0330,128.0000,93.4756],[67.6066,128.0000,92.6565],[67.6066,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[71.1287,128.0000,96.3435],[71.1287,-8.0000,96.3435],[71.7023,-8.0000,95.5244],[71.7023,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[137.6066,-8.0000,92.6565],[137.6066,128.0000,92.6565],[141.7023,128.0000,95.5244],[141.7023,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[141.1287,128.0000,96.3435],[137.0330,128.0000,93.4756],[137.0330,-8.0000,93.4756],[141.1287,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[141.1287,-8.0000,96.3435],[137.0330,-8.0000,93.4756],[137.6066,-8.0000,92.6565],[141.7023,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[137.0330,128.0000,93.4756],[141.1287,128.0000,96.3435],[141.7023,128.0000,95.5244],[137.6066,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[137.0330,-8.0000,93.4756],[137.0330,128.0000,93.4756],[137.6066,128.0000,92.6565],[137.6066,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[141.1287,128.0000,96.3435],[141.1287,-8.0000,96.3435],[141.7023,-8.0000,95.5244],[141.7023,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver7: ' + e.message
 end
@@ -2710,12 +2710,12 @@ begin
   g.name = 'lug_louver8'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[60.9889,-8.0000,92.6565],[60.9889,128.0000,92.6565],[65.0847,128.0000,95.5244],[65.0847,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[64.5111,128.0000,96.3435],[60.4153,128.0000,93.4756],[60.4153,-8.0000,93.4756],[64.5111,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[64.5111,-8.0000,96.3435],[60.4153,-8.0000,93.4756],[60.9889,-8.0000,92.6565],[65.0847,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[60.4153,128.0000,93.4756],[64.5111,128.0000,96.3435],[65.0847,128.0000,95.5244],[60.9889,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[60.4153,-8.0000,93.4756],[60.4153,128.0000,93.4756],[60.9889,128.0000,92.6565],[60.9889,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[64.5111,128.0000,96.3435],[64.5111,-8.0000,96.3435],[65.0847,-8.0000,95.5244],[65.0847,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[130.9889,-8.0000,92.6565],[130.9889,128.0000,92.6565],[135.0847,128.0000,95.5244],[135.0847,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[134.5111,128.0000,96.3435],[130.4153,128.0000,93.4756],[130.4153,-8.0000,93.4756],[134.5111,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[134.5111,-8.0000,96.3435],[130.4153,-8.0000,93.4756],[130.9889,-8.0000,92.6565],[135.0847,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[130.4153,128.0000,93.4756],[134.5111,128.0000,96.3435],[135.0847,128.0000,95.5244],[130.9889,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[130.4153,-8.0000,93.4756],[130.4153,128.0000,93.4756],[130.9889,128.0000,92.6565],[130.9889,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[134.5111,128.0000,96.3435],[134.5111,-8.0000,96.3435],[135.0847,-8.0000,95.5244],[135.0847,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver8: ' + e.message
 end
@@ -2724,12 +2724,12 @@ begin
   g.name = 'lug_louver9'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[54.3713,-8.0000,92.6565],[54.3713,128.0000,92.6565],[58.4670,128.0000,95.5244],[58.4670,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[57.8934,128.0000,96.3435],[53.7977,128.0000,93.4756],[53.7977,-8.0000,93.4756],[57.8934,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[57.8934,-8.0000,96.3435],[53.7977,-8.0000,93.4756],[54.3713,-8.0000,92.6565],[58.4670,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[53.7977,128.0000,93.4756],[57.8934,128.0000,96.3435],[58.4670,128.0000,95.5244],[54.3713,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[53.7977,-8.0000,93.4756],[53.7977,128.0000,93.4756],[54.3713,128.0000,92.6565],[54.3713,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[57.8934,128.0000,96.3435],[57.8934,-8.0000,96.3435],[58.4670,-8.0000,95.5244],[58.4670,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[124.3713,-8.0000,92.6565],[124.3713,128.0000,92.6565],[128.4670,128.0000,95.5244],[128.4670,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[127.8934,128.0000,96.3435],[123.7977,128.0000,93.4756],[123.7977,-8.0000,93.4756],[127.8934,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[127.8934,-8.0000,96.3435],[123.7977,-8.0000,93.4756],[124.3713,-8.0000,92.6565],[128.4670,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[123.7977,128.0000,93.4756],[127.8934,128.0000,96.3435],[128.4670,128.0000,95.5244],[124.3713,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[123.7977,-8.0000,93.4756],[123.7977,128.0000,93.4756],[124.3713,128.0000,92.6565],[124.3713,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[127.8934,128.0000,96.3435],[127.8934,-8.0000,96.3435],[128.4670,-8.0000,95.5244],[128.4670,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver9: ' + e.message
 end
@@ -2738,12 +2738,12 @@ begin
   g.name = 'lug_louver10'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[47.7536,-8.0000,92.6565],[47.7536,128.0000,92.6565],[51.8494,128.0000,95.5244],[51.8494,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[51.2758,128.0000,96.3435],[47.1800,128.0000,93.4756],[47.1800,-8.0000,93.4756],[51.2758,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[51.2758,-8.0000,96.3435],[47.1800,-8.0000,93.4756],[47.7536,-8.0000,92.6565],[51.8494,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[47.1800,128.0000,93.4756],[51.2758,128.0000,96.3435],[51.8494,128.0000,95.5244],[47.7536,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[47.1800,-8.0000,93.4756],[47.1800,128.0000,93.4756],[47.7536,128.0000,92.6565],[47.7536,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[51.2758,128.0000,96.3435],[51.2758,-8.0000,96.3435],[51.8494,-8.0000,95.5244],[51.8494,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[117.7536,-8.0000,92.6565],[117.7536,128.0000,92.6565],[121.8494,128.0000,95.5244],[121.8494,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[121.2758,128.0000,96.3435],[117.1800,128.0000,93.4756],[117.1800,-8.0000,93.4756],[121.2758,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[121.2758,-8.0000,96.3435],[117.1800,-8.0000,93.4756],[117.7536,-8.0000,92.6565],[121.8494,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[117.1800,128.0000,93.4756],[121.2758,128.0000,96.3435],[121.8494,128.0000,95.5244],[117.7536,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[117.1800,-8.0000,93.4756],[117.1800,128.0000,93.4756],[117.7536,128.0000,92.6565],[117.7536,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[121.2758,128.0000,96.3435],[121.2758,-8.0000,96.3435],[121.8494,-8.0000,95.5244],[121.8494,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver10: ' + e.message
 end
@@ -2752,12 +2752,12 @@ begin
   g.name = 'lug_louver11'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[41.1360,-8.0000,92.6565],[41.1360,128.0000,92.6565],[45.2317,128.0000,95.5244],[45.2317,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[44.6582,128.0000,96.3435],[40.5624,128.0000,93.4756],[40.5624,-8.0000,93.4756],[44.6582,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[44.6582,-8.0000,96.3435],[40.5624,-8.0000,93.4756],[41.1360,-8.0000,92.6565],[45.2317,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[40.5624,128.0000,93.4756],[44.6582,128.0000,96.3435],[45.2317,128.0000,95.5244],[41.1360,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[40.5624,-8.0000,93.4756],[40.5624,128.0000,93.4756],[41.1360,128.0000,92.6565],[41.1360,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[44.6582,128.0000,96.3435],[44.6582,-8.0000,96.3435],[45.2317,-8.0000,95.5244],[45.2317,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[111.1360,-8.0000,92.6565],[111.1360,128.0000,92.6565],[115.2317,128.0000,95.5244],[115.2317,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[114.6582,128.0000,96.3435],[110.5624,128.0000,93.4756],[110.5624,-8.0000,93.4756],[114.6582,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[114.6582,-8.0000,96.3435],[110.5624,-8.0000,93.4756],[111.1360,-8.0000,92.6565],[115.2317,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[110.5624,128.0000,93.4756],[114.6582,128.0000,96.3435],[115.2317,128.0000,95.5244],[111.1360,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[110.5624,-8.0000,93.4756],[110.5624,128.0000,93.4756],[111.1360,128.0000,92.6565],[111.1360,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[114.6582,128.0000,96.3435],[114.6582,-8.0000,96.3435],[115.2317,-8.0000,95.5244],[115.2317,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver11: ' + e.message
 end
@@ -2766,12 +2766,12 @@ begin
   g.name = 'lug_louver12'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[34.5183,-8.0000,92.6565],[34.5183,128.0000,92.6565],[38.6141,128.0000,95.5244],[38.6141,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[38.0405,128.0000,96.3435],[33.9447,128.0000,93.4756],[33.9447,-8.0000,93.4756],[38.0405,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[38.0405,-8.0000,96.3435],[33.9447,-8.0000,93.4756],[34.5183,-8.0000,92.6565],[38.6141,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[33.9447,128.0000,93.4756],[38.0405,128.0000,96.3435],[38.6141,128.0000,95.5244],[34.5183,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[33.9447,-8.0000,93.4756],[33.9447,128.0000,93.4756],[34.5183,128.0000,92.6565],[34.5183,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[38.0405,128.0000,96.3435],[38.0405,-8.0000,96.3435],[38.6141,-8.0000,95.5244],[38.6141,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[104.5183,-8.0000,92.6565],[104.5183,128.0000,92.6565],[108.6141,128.0000,95.5244],[108.6141,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[108.0405,128.0000,96.3435],[103.9447,128.0000,93.4756],[103.9447,-8.0000,93.4756],[108.0405,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[108.0405,-8.0000,96.3435],[103.9447,-8.0000,93.4756],[104.5183,-8.0000,92.6565],[108.6141,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[103.9447,128.0000,93.4756],[108.0405,128.0000,96.3435],[108.6141,128.0000,95.5244],[104.5183,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[103.9447,-8.0000,93.4756],[103.9447,128.0000,93.4756],[104.5183,128.0000,92.6565],[104.5183,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[108.0405,128.0000,96.3435],[108.0405,-8.0000,96.3435],[108.6141,-8.0000,95.5244],[108.6141,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver12: ' + e.message
 end
@@ -2780,12 +2780,12 @@ begin
   g.name = 'lug_louver13'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[27.9007,-8.0000,92.6565],[27.9007,128.0000,92.6565],[31.9964,128.0000,95.5244],[31.9964,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[31.4229,128.0000,96.3435],[27.3271,128.0000,93.4756],[27.3271,-8.0000,93.4756],[31.4229,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[31.4229,-8.0000,96.3435],[27.3271,-8.0000,93.4756],[27.9007,-8.0000,92.6565],[31.9964,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[27.3271,128.0000,93.4756],[31.4229,128.0000,96.3435],[31.9964,128.0000,95.5244],[27.9007,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[27.3271,-8.0000,93.4756],[27.3271,128.0000,93.4756],[27.9007,128.0000,92.6565],[27.9007,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[31.4229,128.0000,96.3435],[31.4229,-8.0000,96.3435],[31.9964,-8.0000,95.5244],[31.9964,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[97.9007,-8.0000,92.6565],[97.9007,128.0000,92.6565],[101.9964,128.0000,95.5244],[101.9964,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[101.4229,128.0000,96.3435],[97.3271,128.0000,93.4756],[97.3271,-8.0000,93.4756],[101.4229,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[101.4229,-8.0000,96.3435],[97.3271,-8.0000,93.4756],[97.9007,-8.0000,92.6565],[101.9964,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[97.3271,128.0000,93.4756],[101.4229,128.0000,96.3435],[101.9964,128.0000,95.5244],[97.9007,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[97.3271,-8.0000,93.4756],[97.3271,128.0000,93.4756],[97.9007,128.0000,92.6565],[97.9007,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[101.4229,128.0000,96.3435],[101.4229,-8.0000,96.3435],[101.9964,-8.0000,95.5244],[101.9964,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver13: ' + e.message
 end
@@ -2794,12 +2794,12 @@ begin
   g.name = 'lug_louver14'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[21.2830,-8.0000,92.6565],[21.2830,128.0000,92.6565],[25.3788,128.0000,95.5244],[25.3788,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[24.8052,128.0000,96.3435],[20.7094,128.0000,93.4756],[20.7094,-8.0000,93.4756],[24.8052,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[24.8052,-8.0000,96.3435],[20.7094,-8.0000,93.4756],[21.2830,-8.0000,92.6565],[25.3788,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[20.7094,128.0000,93.4756],[24.8052,128.0000,96.3435],[25.3788,128.0000,95.5244],[21.2830,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[20.7094,-8.0000,93.4756],[20.7094,128.0000,93.4756],[21.2830,128.0000,92.6565],[21.2830,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[24.8052,128.0000,96.3435],[24.8052,-8.0000,96.3435],[25.3788,-8.0000,95.5244],[25.3788,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[91.2830,-8.0000,92.6565],[91.2830,128.0000,92.6565],[95.3788,128.0000,95.5244],[95.3788,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[94.8052,128.0000,96.3435],[90.7094,128.0000,93.4756],[90.7094,-8.0000,93.4756],[94.8052,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[94.8052,-8.0000,96.3435],[90.7094,-8.0000,93.4756],[91.2830,-8.0000,92.6565],[95.3788,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[90.7094,128.0000,93.4756],[94.8052,128.0000,96.3435],[95.3788,128.0000,95.5244],[91.2830,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[90.7094,-8.0000,93.4756],[90.7094,128.0000,93.4756],[91.2830,128.0000,92.6565],[91.2830,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[94.8052,128.0000,96.3435],[94.8052,-8.0000,96.3435],[95.3788,-8.0000,95.5244],[95.3788,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver14: ' + e.message
 end
@@ -2808,12 +2808,12 @@ begin
   g.name = 'lug_louver15'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[14.6654,-8.0000,92.6565],[14.6654,128.0000,92.6565],[18.7611,128.0000,95.5244],[18.7611,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[18.1876,128.0000,96.3435],[14.0918,128.0000,93.4756],[14.0918,-8.0000,93.4756],[18.1876,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[18.1876,-8.0000,96.3435],[14.0918,-8.0000,93.4756],[14.6654,-8.0000,92.6565],[18.7611,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[14.0918,128.0000,93.4756],[18.1876,128.0000,96.3435],[18.7611,128.0000,95.5244],[14.6654,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[14.0918,-8.0000,93.4756],[14.0918,128.0000,93.4756],[14.6654,128.0000,92.6565],[14.6654,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[18.1876,128.0000,96.3435],[18.1876,-8.0000,96.3435],[18.7611,-8.0000,95.5244],[18.7611,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[84.6654,-8.0000,92.6565],[84.6654,128.0000,92.6565],[88.7611,128.0000,95.5244],[88.7611,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[88.1876,128.0000,96.3435],[84.0918,128.0000,93.4756],[84.0918,-8.0000,93.4756],[88.1876,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[88.1876,-8.0000,96.3435],[84.0918,-8.0000,93.4756],[84.6654,-8.0000,92.6565],[88.7611,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[84.0918,128.0000,93.4756],[88.1876,128.0000,96.3435],[88.7611,128.0000,95.5244],[84.6654,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[84.0918,-8.0000,93.4756],[84.0918,128.0000,93.4756],[84.6654,128.0000,92.6565],[84.6654,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[88.1876,128.0000,96.3435],[88.1876,-8.0000,96.3435],[88.7611,-8.0000,95.5244],[88.7611,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver15: ' + e.message
 end
@@ -2822,12 +2822,12 @@ begin
   g.name = 'lug_louver16'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[8.0477,-8.0000,92.6565],[8.0477,128.0000,92.6565],[12.1435,128.0000,95.5244],[12.1435,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[11.5699,128.0000,96.3435],[7.4742,128.0000,93.4756],[7.4742,-8.0000,93.4756],[11.5699,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[11.5699,-8.0000,96.3435],[7.4742,-8.0000,93.4756],[8.0477,-8.0000,92.6565],[12.1435,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[7.4742,128.0000,93.4756],[11.5699,128.0000,96.3435],[12.1435,128.0000,95.5244],[8.0477,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[7.4742,-8.0000,93.4756],[7.4742,128.0000,93.4756],[8.0477,128.0000,92.6565],[8.0477,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[11.5699,128.0000,96.3435],[11.5699,-8.0000,96.3435],[12.1435,-8.0000,95.5244],[12.1435,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[78.0477,-8.0000,92.6565],[78.0477,128.0000,92.6565],[82.1435,128.0000,95.5244],[82.1435,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[81.5699,128.0000,96.3435],[77.4742,128.0000,93.4756],[77.4742,-8.0000,93.4756],[81.5699,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[81.5699,-8.0000,96.3435],[77.4742,-8.0000,93.4756],[78.0477,-8.0000,92.6565],[82.1435,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[77.4742,128.0000,93.4756],[81.5699,128.0000,96.3435],[82.1435,128.0000,95.5244],[78.0477,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[77.4742,-8.0000,93.4756],[77.4742,128.0000,93.4756],[78.0477,128.0000,92.6565],[78.0477,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[81.5699,128.0000,96.3435],[81.5699,-8.0000,96.3435],[82.1435,-8.0000,95.5244],[82.1435,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver16: ' + e.message
 end
@@ -2836,12 +2836,12 @@ begin
   g.name = 'lug_louver17'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-3.5699,-8.0000,92.6565],[-3.5699,128.0000,92.6565],[0.5258,128.0000,95.5244],[0.5258,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-0.0477,128.0000,96.3435],[-4.1435,128.0000,93.4756],[-4.1435,-8.0000,93.4756],[-0.0477,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-0.0477,-8.0000,96.3435],[-4.1435,-8.0000,93.4756],[-3.5699,-8.0000,92.6565],[0.5258,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-4.1435,128.0000,93.4756],[-0.0477,128.0000,96.3435],[0.5258,128.0000,95.5244],[-3.5699,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-4.1435,-8.0000,93.4756],[-4.1435,128.0000,93.4756],[-3.5699,128.0000,92.6565],[-3.5699,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-0.0477,128.0000,96.3435],[-0.0477,-8.0000,96.3435],[0.5258,-8.0000,95.5244],[0.5258,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[66.4301,-8.0000,92.6565],[66.4301,128.0000,92.6565],[70.5258,128.0000,95.5244],[70.5258,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[69.9523,128.0000,96.3435],[65.8565,128.0000,93.4756],[65.8565,-8.0000,93.4756],[69.9523,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[69.9523,-8.0000,96.3435],[65.8565,-8.0000,93.4756],[66.4301,-8.0000,92.6565],[70.5258,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[65.8565,128.0000,93.4756],[69.9523,128.0000,96.3435],[70.5258,128.0000,95.5244],[66.4301,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[65.8565,-8.0000,93.4756],[65.8565,128.0000,93.4756],[66.4301,128.0000,92.6565],[66.4301,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[69.9523,128.0000,96.3435],[69.9523,-8.0000,96.3435],[70.5258,-8.0000,95.5244],[70.5258,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver17: ' + e.message
 end
@@ -2850,12 +2850,12 @@ begin
   g.name = 'lug_louver18'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-10.1876,-8.0000,92.6565],[-10.1876,128.0000,92.6565],[-6.0918,128.0000,95.5244],[-6.0918,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-6.6654,128.0000,96.3435],[-10.7611,128.0000,93.4756],[-10.7611,-8.0000,93.4756],[-6.6654,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-6.6654,-8.0000,96.3435],[-10.7611,-8.0000,93.4756],[-10.1876,-8.0000,92.6565],[-6.0918,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-10.7611,128.0000,93.4756],[-6.6654,128.0000,96.3435],[-6.0918,128.0000,95.5244],[-10.1876,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-10.7611,-8.0000,93.4756],[-10.7611,128.0000,93.4756],[-10.1876,128.0000,92.6565],[-10.1876,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-6.6654,128.0000,96.3435],[-6.6654,-8.0000,96.3435],[-6.0918,-8.0000,95.5244],[-6.0918,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[59.8124,-8.0000,92.6565],[59.8124,128.0000,92.6565],[63.9082,128.0000,95.5244],[63.9082,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[63.3346,128.0000,96.3435],[59.2389,128.0000,93.4756],[59.2389,-8.0000,93.4756],[63.3346,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[63.3346,-8.0000,96.3435],[59.2389,-8.0000,93.4756],[59.8124,-8.0000,92.6565],[63.9082,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[59.2389,128.0000,93.4756],[63.3346,128.0000,96.3435],[63.9082,128.0000,95.5244],[59.8124,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[59.2389,-8.0000,93.4756],[59.2389,128.0000,93.4756],[59.8124,128.0000,92.6565],[59.8124,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[63.3346,128.0000,96.3435],[63.3346,-8.0000,96.3435],[63.9082,-8.0000,95.5244],[63.9082,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver18: ' + e.message
 end
@@ -2864,12 +2864,12 @@ begin
   g.name = 'lug_louver19'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-16.8052,-8.0000,92.6565],[-16.8052,128.0000,92.6565],[-12.7094,128.0000,95.5244],[-12.7094,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-13.2830,128.0000,96.3435],[-17.3788,128.0000,93.4756],[-17.3788,-8.0000,93.4756],[-13.2830,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-13.2830,-8.0000,96.3435],[-17.3788,-8.0000,93.4756],[-16.8052,-8.0000,92.6565],[-12.7094,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-17.3788,128.0000,93.4756],[-13.2830,128.0000,96.3435],[-12.7094,128.0000,95.5244],[-16.8052,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-17.3788,-8.0000,93.4756],[-17.3788,128.0000,93.4756],[-16.8052,128.0000,92.6565],[-16.8052,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-13.2830,128.0000,96.3435],[-13.2830,-8.0000,96.3435],[-12.7094,-8.0000,95.5244],[-12.7094,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[53.1948,-8.0000,92.6565],[53.1948,128.0000,92.6565],[57.2906,128.0000,95.5244],[57.2906,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[56.7170,128.0000,96.3435],[52.6212,128.0000,93.4756],[52.6212,-8.0000,93.4756],[56.7170,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[56.7170,-8.0000,96.3435],[52.6212,-8.0000,93.4756],[53.1948,-8.0000,92.6565],[57.2906,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[52.6212,128.0000,93.4756],[56.7170,128.0000,96.3435],[57.2906,128.0000,95.5244],[53.1948,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[52.6212,-8.0000,93.4756],[52.6212,128.0000,93.4756],[53.1948,128.0000,92.6565],[53.1948,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[56.7170,128.0000,96.3435],[56.7170,-8.0000,96.3435],[57.2906,-8.0000,95.5244],[57.2906,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver19: ' + e.message
 end
@@ -2878,12 +2878,12 @@ begin
   g.name = 'lug_louver20'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-23.4229,-8.0000,92.6565],[-23.4229,128.0000,92.6565],[-19.3271,128.0000,95.5244],[-19.3271,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-19.9007,128.0000,96.3435],[-23.9964,128.0000,93.4756],[-23.9964,-8.0000,93.4756],[-19.9007,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-19.9007,-8.0000,96.3435],[-23.9964,-8.0000,93.4756],[-23.4229,-8.0000,92.6565],[-19.3271,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-23.9964,128.0000,93.4756],[-19.9007,128.0000,96.3435],[-19.3271,128.0000,95.5244],[-23.4229,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-23.9964,-8.0000,93.4756],[-23.9964,128.0000,93.4756],[-23.4229,128.0000,92.6565],[-23.4229,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-19.9007,128.0000,96.3435],[-19.9007,-8.0000,96.3435],[-19.3271,-8.0000,95.5244],[-19.3271,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[46.5771,-8.0000,92.6565],[46.5771,128.0000,92.6565],[50.6729,128.0000,95.5244],[50.6729,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[50.0993,128.0000,96.3435],[46.0036,128.0000,93.4756],[46.0036,-8.0000,93.4756],[50.0993,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[50.0993,-8.0000,96.3435],[46.0036,-8.0000,93.4756],[46.5771,-8.0000,92.6565],[50.6729,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[46.0036,128.0000,93.4756],[50.0993,128.0000,96.3435],[50.6729,128.0000,95.5244],[46.5771,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[46.0036,-8.0000,93.4756],[46.0036,128.0000,93.4756],[46.5771,128.0000,92.6565],[46.5771,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[50.0993,128.0000,96.3435],[50.0993,-8.0000,96.3435],[50.6729,-8.0000,95.5244],[50.6729,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver20: ' + e.message
 end
@@ -2892,12 +2892,12 @@ begin
   g.name = 'lug_louver21'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-30.0405,-8.0000,92.6565],[-30.0405,128.0000,92.6565],[-25.9447,128.0000,95.5244],[-25.9447,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-26.5183,128.0000,96.3435],[-30.6141,128.0000,93.4756],[-30.6141,-8.0000,93.4756],[-26.5183,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-26.5183,-8.0000,96.3435],[-30.6141,-8.0000,93.4756],[-30.0405,-8.0000,92.6565],[-25.9447,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-30.6141,128.0000,93.4756],[-26.5183,128.0000,96.3435],[-25.9447,128.0000,95.5244],[-30.0405,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-30.6141,-8.0000,93.4756],[-30.6141,128.0000,93.4756],[-30.0405,128.0000,92.6565],[-30.0405,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-26.5183,128.0000,96.3435],[-26.5183,-8.0000,96.3435],[-25.9447,-8.0000,95.5244],[-25.9447,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[39.9595,-8.0000,92.6565],[39.9595,128.0000,92.6565],[44.0553,128.0000,95.5244],[44.0553,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[43.4817,128.0000,96.3435],[39.3859,128.0000,93.4756],[39.3859,-8.0000,93.4756],[43.4817,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[43.4817,-8.0000,96.3435],[39.3859,-8.0000,93.4756],[39.9595,-8.0000,92.6565],[44.0553,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[39.3859,128.0000,93.4756],[43.4817,128.0000,96.3435],[44.0553,128.0000,95.5244],[39.9595,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[39.3859,-8.0000,93.4756],[39.3859,128.0000,93.4756],[39.9595,128.0000,92.6565],[39.9595,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[43.4817,128.0000,96.3435],[43.4817,-8.0000,96.3435],[44.0553,-8.0000,95.5244],[44.0553,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver21: ' + e.message
 end
@@ -2906,12 +2906,12 @@ begin
   g.name = 'lug_louver22'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-36.6582,-8.0000,92.6565],[-36.6582,128.0000,92.6565],[-32.5624,128.0000,95.5244],[-32.5624,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-33.1360,128.0000,96.3435],[-37.2317,128.0000,93.4756],[-37.2317,-8.0000,93.4756],[-33.1360,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-33.1360,-8.0000,96.3435],[-37.2317,-8.0000,93.4756],[-36.6582,-8.0000,92.6565],[-32.5624,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-37.2317,128.0000,93.4756],[-33.1360,128.0000,96.3435],[-32.5624,128.0000,95.5244],[-36.6582,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-37.2317,-8.0000,93.4756],[-37.2317,128.0000,93.4756],[-36.6582,128.0000,92.6565],[-36.6582,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-33.1360,128.0000,96.3435],[-33.1360,-8.0000,96.3435],[-32.5624,-8.0000,95.5244],[-32.5624,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[33.3418,-8.0000,92.6565],[33.3418,128.0000,92.6565],[37.4376,128.0000,95.5244],[37.4376,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[36.8640,128.0000,96.3435],[32.7683,128.0000,93.4756],[32.7683,-8.0000,93.4756],[36.8640,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[36.8640,-8.0000,96.3435],[32.7683,-8.0000,93.4756],[33.3418,-8.0000,92.6565],[37.4376,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[32.7683,128.0000,93.4756],[36.8640,128.0000,96.3435],[37.4376,128.0000,95.5244],[33.3418,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[32.7683,-8.0000,93.4756],[32.7683,128.0000,93.4756],[33.3418,128.0000,92.6565],[33.3418,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[36.8640,128.0000,96.3435],[36.8640,-8.0000,96.3435],[37.4376,-8.0000,95.5244],[37.4376,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver22: ' + e.message
 end
@@ -2920,12 +2920,12 @@ begin
   g.name = 'lug_louver23'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-43.2758,-8.0000,92.6565],[-43.2758,128.0000,92.6565],[-39.1800,128.0000,95.5244],[-39.1800,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-39.7536,128.0000,96.3435],[-43.8494,128.0000,93.4756],[-43.8494,-8.0000,93.4756],[-39.7536,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-39.7536,-8.0000,96.3435],[-43.8494,-8.0000,93.4756],[-43.2758,-8.0000,92.6565],[-39.1800,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-43.8494,128.0000,93.4756],[-39.7536,128.0000,96.3435],[-39.1800,128.0000,95.5244],[-43.2758,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-43.8494,-8.0000,93.4756],[-43.8494,128.0000,93.4756],[-43.2758,128.0000,92.6565],[-43.2758,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-39.7536,128.0000,96.3435],[-39.7536,-8.0000,96.3435],[-39.1800,-8.0000,95.5244],[-39.1800,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[26.7242,-8.0000,92.6565],[26.7242,128.0000,92.6565],[30.8200,128.0000,95.5244],[30.8200,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[30.2464,128.0000,96.3435],[26.1506,128.0000,93.4756],[26.1506,-8.0000,93.4756],[30.2464,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[30.2464,-8.0000,96.3435],[26.1506,-8.0000,93.4756],[26.7242,-8.0000,92.6565],[30.8200,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[26.1506,128.0000,93.4756],[30.2464,128.0000,96.3435],[30.8200,128.0000,95.5244],[26.7242,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[26.1506,-8.0000,93.4756],[26.1506,128.0000,93.4756],[26.7242,128.0000,92.6565],[26.7242,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[30.2464,128.0000,96.3435],[30.2464,-8.0000,96.3435],[30.8200,-8.0000,95.5244],[30.8200,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver23: ' + e.message
 end
@@ -2934,12 +2934,12 @@ begin
   g.name = 'lug_louver24'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-49.8934,-8.0000,92.6565],[-49.8934,128.0000,92.6565],[-45.7977,128.0000,95.5244],[-45.7977,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-46.3713,128.0000,96.3435],[-50.4670,128.0000,93.4756],[-50.4670,-8.0000,93.4756],[-46.3713,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-46.3713,-8.0000,96.3435],[-50.4670,-8.0000,93.4756],[-49.8934,-8.0000,92.6565],[-45.7977,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-50.4670,128.0000,93.4756],[-46.3713,128.0000,96.3435],[-45.7977,128.0000,95.5244],[-49.8934,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-50.4670,-8.0000,93.4756],[-50.4670,128.0000,93.4756],[-49.8934,128.0000,92.6565],[-49.8934,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-46.3713,128.0000,96.3435],[-46.3713,-8.0000,96.3435],[-45.7977,-8.0000,95.5244],[-45.7977,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[20.1066,-8.0000,92.6565],[20.1066,128.0000,92.6565],[24.2023,128.0000,95.5244],[24.2023,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[23.6287,128.0000,96.3435],[19.5330,128.0000,93.4756],[19.5330,-8.0000,93.4756],[23.6287,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[23.6287,-8.0000,96.3435],[19.5330,-8.0000,93.4756],[20.1066,-8.0000,92.6565],[24.2023,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[19.5330,128.0000,93.4756],[23.6287,128.0000,96.3435],[24.2023,128.0000,95.5244],[20.1066,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[19.5330,-8.0000,93.4756],[19.5330,128.0000,93.4756],[20.1066,128.0000,92.6565],[20.1066,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[23.6287,128.0000,96.3435],[23.6287,-8.0000,96.3435],[24.2023,-8.0000,95.5244],[24.2023,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver24: ' + e.message
 end
@@ -2948,12 +2948,12 @@ begin
   g.name = 'lug_louver25'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-56.5111,-8.0000,92.6565],[-56.5111,128.0000,92.6565],[-52.4153,128.0000,95.5244],[-52.4153,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-52.9889,128.0000,96.3435],[-57.0847,128.0000,93.4756],[-57.0847,-8.0000,93.4756],[-52.9889,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-52.9889,-8.0000,96.3435],[-57.0847,-8.0000,93.4756],[-56.5111,-8.0000,92.6565],[-52.4153,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-57.0847,128.0000,93.4756],[-52.9889,128.0000,96.3435],[-52.4153,128.0000,95.5244],[-56.5111,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-57.0847,-8.0000,93.4756],[-57.0847,128.0000,93.4756],[-56.5111,128.0000,92.6565],[-56.5111,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-52.9889,128.0000,96.3435],[-52.9889,-8.0000,96.3435],[-52.4153,-8.0000,95.5244],[-52.4153,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[13.4889,-8.0000,92.6565],[13.4889,128.0000,92.6565],[17.5847,128.0000,95.5244],[17.5847,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[17.0111,128.0000,96.3435],[12.9153,128.0000,93.4756],[12.9153,-8.0000,93.4756],[17.0111,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[17.0111,-8.0000,96.3435],[12.9153,-8.0000,93.4756],[13.4889,-8.0000,92.6565],[17.5847,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[12.9153,128.0000,93.4756],[17.0111,128.0000,96.3435],[17.5847,128.0000,95.5244],[13.4889,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[12.9153,-8.0000,93.4756],[12.9153,128.0000,93.4756],[13.4889,128.0000,92.6565],[13.4889,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[17.0111,128.0000,96.3435],[17.0111,-8.0000,96.3435],[17.5847,-8.0000,95.5244],[17.5847,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver25: ' + e.message
 end
@@ -2962,12 +2962,12 @@ begin
   g.name = 'lug_louver26'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-63.1287,-8.0000,92.6565],[-63.1287,128.0000,92.6565],[-59.0330,128.0000,95.5244],[-59.0330,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-59.6066,128.0000,96.3435],[-63.7023,128.0000,93.4756],[-63.7023,-8.0000,93.4756],[-59.6066,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-59.6066,-8.0000,96.3435],[-63.7023,-8.0000,93.4756],[-63.1287,-8.0000,92.6565],[-59.0330,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-63.7023,128.0000,93.4756],[-59.6066,128.0000,96.3435],[-59.0330,128.0000,95.5244],[-63.1287,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-63.7023,-8.0000,93.4756],[-63.7023,128.0000,93.4756],[-63.1287,128.0000,92.6565],[-63.1287,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-59.6066,128.0000,96.3435],[-59.6066,-8.0000,96.3435],[-59.0330,-8.0000,95.5244],[-59.0330,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[6.8713,-8.0000,92.6565],[6.8713,128.0000,92.6565],[10.9670,128.0000,95.5244],[10.9670,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[10.3934,128.0000,96.3435],[6.2977,128.0000,93.4756],[6.2977,-8.0000,93.4756],[10.3934,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[10.3934,-8.0000,96.3435],[6.2977,-8.0000,93.4756],[6.8713,-8.0000,92.6565],[10.9670,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[6.2977,128.0000,93.4756],[10.3934,128.0000,96.3435],[10.9670,128.0000,95.5244],[6.8713,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[6.2977,-8.0000,93.4756],[6.2977,128.0000,93.4756],[6.8713,128.0000,92.6565],[6.8713,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[10.3934,128.0000,96.3435],[10.3934,-8.0000,96.3435],[10.9670,-8.0000,95.5244],[10.9670,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver26: ' + e.message
 end
@@ -2976,12 +2976,12 @@ begin
   g.name = 'lug_louver27'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-69.7464,-8.0000,92.6565],[-69.7464,128.0000,92.6565],[-65.6506,128.0000,95.5244],[-65.6506,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-66.2242,128.0000,96.3435],[-70.3200,128.0000,93.4756],[-70.3200,-8.0000,93.4756],[-66.2242,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-66.2242,-8.0000,96.3435],[-70.3200,-8.0000,93.4756],[-69.7464,-8.0000,92.6565],[-65.6506,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-70.3200,128.0000,93.4756],[-66.2242,128.0000,96.3435],[-65.6506,128.0000,95.5244],[-69.7464,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-70.3200,-8.0000,93.4756],[-70.3200,128.0000,93.4756],[-69.7464,128.0000,92.6565],[-69.7464,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-66.2242,128.0000,96.3435],[-66.2242,-8.0000,96.3435],[-65.6506,-8.0000,95.5244],[-65.6506,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[0.2536,-8.0000,92.6565],[0.2536,128.0000,92.6565],[4.3494,128.0000,95.5244],[4.3494,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[3.7758,128.0000,96.3435],[-0.3200,128.0000,93.4756],[-0.3200,-8.0000,93.4756],[3.7758,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[3.7758,-8.0000,96.3435],[-0.3200,-8.0000,93.4756],[0.2536,-8.0000,92.6565],[4.3494,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-0.3200,128.0000,93.4756],[3.7758,128.0000,96.3435],[4.3494,128.0000,95.5244],[0.2536,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-0.3200,-8.0000,93.4756],[-0.3200,128.0000,93.4756],[0.2536,128.0000,92.6565],[0.2536,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[3.7758,128.0000,96.3435],[3.7758,-8.0000,96.3435],[4.3494,-8.0000,95.5244],[4.3494,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver27: ' + e.message
 end
@@ -2990,12 +2990,12 @@ begin
   g.name = 'lug_louver28'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-76.3640,-8.0000,92.6565],[-76.3640,128.0000,92.6565],[-72.2683,128.0000,95.5244],[-72.2683,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-72.8418,128.0000,96.3435],[-76.9376,128.0000,93.4756],[-76.9376,-8.0000,93.4756],[-72.8418,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-72.8418,-8.0000,96.3435],[-76.9376,-8.0000,93.4756],[-76.3640,-8.0000,92.6565],[-72.2683,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-76.9376,128.0000,93.4756],[-72.8418,128.0000,96.3435],[-72.2683,128.0000,95.5244],[-76.3640,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-76.9376,-8.0000,93.4756],[-76.9376,128.0000,93.4756],[-76.3640,128.0000,92.6565],[-76.3640,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-72.8418,128.0000,96.3435],[-72.8418,-8.0000,96.3435],[-72.2683,-8.0000,95.5244],[-72.2683,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-6.3640,-8.0000,92.6565],[-6.3640,128.0000,92.6565],[-2.2683,128.0000,95.5244],[-2.2683,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-2.8418,128.0000,96.3435],[-6.9376,128.0000,93.4756],[-6.9376,-8.0000,93.4756],[-2.8418,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-2.8418,-8.0000,96.3435],[-6.9376,-8.0000,93.4756],[-6.3640,-8.0000,92.6565],[-2.2683,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-6.9376,128.0000,93.4756],[-2.8418,128.0000,96.3435],[-2.2683,128.0000,95.5244],[-6.3640,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-6.9376,-8.0000,93.4756],[-6.9376,128.0000,93.4756],[-6.3640,128.0000,92.6565],[-6.3640,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-2.8418,128.0000,96.3435],[-2.8418,-8.0000,96.3435],[-2.2683,-8.0000,95.5244],[-2.2683,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver28: ' + e.message
 end
@@ -3004,12 +3004,12 @@ begin
   g.name = 'lug_louver29'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-82.9817,-8.0000,92.6565],[-82.9817,128.0000,92.6565],[-78.8859,128.0000,95.5244],[-78.8859,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-79.4595,128.0000,96.3435],[-83.5553,128.0000,93.4756],[-83.5553,-8.0000,93.4756],[-79.4595,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-79.4595,-8.0000,96.3435],[-83.5553,-8.0000,93.4756],[-82.9817,-8.0000,92.6565],[-78.8859,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-83.5553,128.0000,93.4756],[-79.4595,128.0000,96.3435],[-78.8859,128.0000,95.5244],[-82.9817,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-83.5553,-8.0000,93.4756],[-83.5553,128.0000,93.4756],[-82.9817,128.0000,92.6565],[-82.9817,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-79.4595,128.0000,96.3435],[-79.4595,-8.0000,96.3435],[-78.8859,-8.0000,95.5244],[-78.8859,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-12.9817,-8.0000,92.6565],[-12.9817,128.0000,92.6565],[-8.8859,128.0000,95.5244],[-8.8859,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-9.4595,128.0000,96.3435],[-13.5553,128.0000,93.4756],[-13.5553,-8.0000,93.4756],[-9.4595,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-9.4595,-8.0000,96.3435],[-13.5553,-8.0000,93.4756],[-12.9817,-8.0000,92.6565],[-8.8859,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-13.5553,128.0000,93.4756],[-9.4595,128.0000,96.3435],[-8.8859,128.0000,95.5244],[-12.9817,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-13.5553,-8.0000,93.4756],[-13.5553,128.0000,93.4756],[-12.9817,128.0000,92.6565],[-12.9817,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-9.4595,128.0000,96.3435],[-9.4595,-8.0000,96.3435],[-8.8859,-8.0000,95.5244],[-8.8859,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver29: ' + e.message
 end
@@ -3018,12 +3018,12 @@ begin
   g.name = 'lug_louver30'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-89.5993,-8.0000,92.6565],[-89.5993,128.0000,92.6565],[-85.5036,128.0000,95.5244],[-85.5036,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-86.0771,128.0000,96.3435],[-90.1729,128.0000,93.4756],[-90.1729,-8.0000,93.4756],[-86.0771,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-86.0771,-8.0000,96.3435],[-90.1729,-8.0000,93.4756],[-89.5993,-8.0000,92.6565],[-85.5036,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-90.1729,128.0000,93.4756],[-86.0771,128.0000,96.3435],[-85.5036,128.0000,95.5244],[-89.5993,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-90.1729,-8.0000,93.4756],[-90.1729,128.0000,93.4756],[-89.5993,128.0000,92.6565],[-89.5993,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-86.0771,128.0000,96.3435],[-86.0771,-8.0000,96.3435],[-85.5036,-8.0000,95.5244],[-85.5036,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-19.5993,-8.0000,92.6565],[-19.5993,128.0000,92.6565],[-15.5036,128.0000,95.5244],[-15.5036,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-16.0771,128.0000,96.3435],[-20.1729,128.0000,93.4756],[-20.1729,-8.0000,93.4756],[-16.0771,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-16.0771,-8.0000,96.3435],[-20.1729,-8.0000,93.4756],[-19.5993,-8.0000,92.6565],[-15.5036,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-20.1729,128.0000,93.4756],[-16.0771,128.0000,96.3435],[-15.5036,128.0000,95.5244],[-19.5993,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-20.1729,-8.0000,93.4756],[-20.1729,128.0000,93.4756],[-19.5993,128.0000,92.6565],[-19.5993,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-16.0771,128.0000,96.3435],[-16.0771,-8.0000,96.3435],[-15.5036,-8.0000,95.5244],[-15.5036,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver30: ' + e.message
 end
@@ -3032,12 +3032,12 @@ begin
   g.name = 'lug_louver31'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-96.2170,-8.0000,92.6565],[-96.2170,128.0000,92.6565],[-92.1212,128.0000,95.5244],[-92.1212,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-92.6948,128.0000,96.3435],[-96.7906,128.0000,93.4756],[-96.7906,-8.0000,93.4756],[-92.6948,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-92.6948,-8.0000,96.3435],[-96.7906,-8.0000,93.4756],[-96.2170,-8.0000,92.6565],[-92.1212,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-96.7906,128.0000,93.4756],[-92.6948,128.0000,96.3435],[-92.1212,128.0000,95.5244],[-96.2170,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-96.7906,-8.0000,93.4756],[-96.7906,128.0000,93.4756],[-96.2170,128.0000,92.6565],[-96.2170,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-92.6948,128.0000,96.3435],[-92.6948,-8.0000,96.3435],[-92.1212,-8.0000,95.5244],[-92.1212,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-26.2170,-8.0000,92.6565],[-26.2170,128.0000,92.6565],[-22.1212,128.0000,95.5244],[-22.1212,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-22.6948,128.0000,96.3435],[-26.7906,128.0000,93.4756],[-26.7906,-8.0000,93.4756],[-22.6948,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-22.6948,-8.0000,96.3435],[-26.7906,-8.0000,93.4756],[-26.2170,-8.0000,92.6565],[-22.1212,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-26.7906,128.0000,93.4756],[-22.6948,128.0000,96.3435],[-22.1212,128.0000,95.5244],[-26.2170,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-26.7906,-8.0000,93.4756],[-26.7906,128.0000,93.4756],[-26.2170,128.0000,92.6565],[-26.2170,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-22.6948,128.0000,96.3435],[-22.6948,-8.0000,96.3435],[-22.1212,-8.0000,95.5244],[-22.1212,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver31: ' + e.message
 end
@@ -3046,12 +3046,12 @@ begin
   g.name = 'lug_louver32'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-102.8346,-8.0000,92.6565],[-102.8346,128.0000,92.6565],[-98.7389,128.0000,95.5244],[-98.7389,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-99.3124,128.0000,96.3435],[-103.4082,128.0000,93.4756],[-103.4082,-8.0000,93.4756],[-99.3124,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-99.3124,-8.0000,96.3435],[-103.4082,-8.0000,93.4756],[-102.8346,-8.0000,92.6565],[-98.7389,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-103.4082,128.0000,93.4756],[-99.3124,128.0000,96.3435],[-98.7389,128.0000,95.5244],[-102.8346,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-103.4082,-8.0000,93.4756],[-103.4082,128.0000,93.4756],[-102.8346,128.0000,92.6565],[-102.8346,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-99.3124,128.0000,96.3435],[-99.3124,-8.0000,96.3435],[-98.7389,-8.0000,95.5244],[-98.7389,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-32.8346,-8.0000,92.6565],[-32.8346,128.0000,92.6565],[-28.7389,128.0000,95.5244],[-28.7389,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-29.3124,128.0000,96.3435],[-33.4082,128.0000,93.4756],[-33.4082,-8.0000,93.4756],[-29.3124,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-29.3124,-8.0000,96.3435],[-33.4082,-8.0000,93.4756],[-32.8346,-8.0000,92.6565],[-28.7389,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-33.4082,128.0000,93.4756],[-29.3124,128.0000,96.3435],[-28.7389,128.0000,95.5244],[-32.8346,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-33.4082,-8.0000,93.4756],[-33.4082,128.0000,93.4756],[-32.8346,128.0000,92.6565],[-32.8346,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-29.3124,128.0000,96.3435],[-29.3124,-8.0000,96.3435],[-28.7389,-8.0000,95.5244],[-28.7389,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver32: ' + e.message
 end
@@ -3060,12 +3060,12 @@ begin
   g.name = 'lug_louver33'
   g.layer = layers['Louvered Pergola']
   ge = g.entities
-  begin; fc = ge.add_face([[-109.4523,-8.0000,92.6565],[-109.4523,128.0000,92.6565],[-105.3565,128.0000,95.5244],[-105.3565,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-105.9301,128.0000,96.3435],[-110.0258,128.0000,93.4756],[-110.0258,-8.0000,93.4756],[-105.9301,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-105.9301,-8.0000,96.3435],[-110.0258,-8.0000,93.4756],[-109.4523,-8.0000,92.6565],[-105.3565,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-110.0258,128.0000,93.4756],[-105.9301,128.0000,96.3435],[-105.3565,128.0000,95.5244],[-109.4523,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-110.0258,-8.0000,93.4756],[-110.0258,128.0000,93.4756],[-109.4523,128.0000,92.6565],[-109.4523,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
-  begin; fc = ge.add_face([[-105.9301,128.0000,96.3435],[-105.9301,-8.0000,96.3435],[-105.3565,-8.0000,95.5244],[-105.3565,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-39.4523,-8.0000,92.6565],[-39.4523,128.0000,92.6565],[-35.3565,128.0000,95.5244],[-35.3565,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-35.9301,128.0000,96.3435],[-40.0258,128.0000,93.4756],[-40.0258,-8.0000,93.4756],[-35.9301,-8.0000,96.3435]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-35.9301,-8.0000,96.3435],[-40.0258,-8.0000,93.4756],[-39.4523,-8.0000,92.6565],[-35.3565,-8.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-40.0258,128.0000,93.4756],[-35.9301,128.0000,96.3435],[-35.3565,128.0000,95.5244],[-39.4523,128.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-40.0258,-8.0000,93.4756],[-40.0258,128.0000,93.4756],[-39.4523,128.0000,92.6565],[-39.4523,-8.0000,92.6565]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
+  begin; fc = ge.add_face([[-35.9301,128.0000,96.3435],[-35.9301,-8.0000,96.3435],[-35.3565,-8.0000,95.5244],[-35.3565,128.0000,95.5244]]); fc.material = defs['alu_louver']; fc.back_material = defs['alu_louver']; rescue; end
 rescue => e
   puts 'skip lug_louver33: ' + e.message
 end

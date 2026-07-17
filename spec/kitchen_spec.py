@@ -327,7 +327,10 @@ def build_island_and_context():
     # --- Paragon Lugano 12x20 louvered pergola (replaces the old stick-frame).
     #     Covers most of the kitchen and extends RIGHT past the sink end (opposite
     #     the oven), forming a covered dining zone. 6 posts, 2 louver zones. ---
-    LUG_X0, LUG_X1 = 60, 300          # 240" width along X (kitchen + right extension)
+    # Shifted left to cover the ENTIRE kitchen (oven included; the chimney passes
+    # up through the louvers). Posts clear the fire pit; the dining table extends
+    # out the right side of the canopy.
+    LUG_X0, LUG_X1 = -10, 230         # 240" width along X
     LUG_Y0, LUG_Y1 = -13, 133         # 146" depth along Y
     LUG_H, BEAM, POST = 93, 8, 5
     mid_x = (LUG_X0 + LUG_X1) / 2 - POST / 2

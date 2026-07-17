@@ -8,6 +8,15 @@ def test_island_footprint_and_aisle():
     top = p["island_top"]
     assert top.origin[2] == 33 and top.size[2] == 3
 
+def test_pergola_posts_clear_the_fire_pit():
+    from spec.geometry import overlaps_xy
+    parts = K.build_appliances() + K.build_island_and_context()
+    fp = next(p for p in parts if p.name == "fire_pit")
+    posts = [p for p in parts if p.name.startswith("lug_post")]
+    assert len(posts) == 6
+    for post in posts:
+        assert not overlaps_xy(post, fp), f"{post.name} lands in the fire pit"
+
 def test_context_tags_present():
     tags = {x.tag for x in K.build_island_and_context()}
     assert "Louvered Pergola" in tags      # replaced the old stick-frame pergola
